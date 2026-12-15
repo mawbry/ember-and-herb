@@ -1,0 +1,12 @@
+// Cloudflare Workers config for the flavor bench prototype.
+// Static assets only for now: the bench computes everything in the browser.
+// A Worker script can be added later (accounts, Pro features) without moving the assets.
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "ember-and-herb-bench",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./public",
+    "not_found_handling": "single-page-application"
+  }
+}

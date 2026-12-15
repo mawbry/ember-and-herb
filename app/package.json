@@ -1,0 +1,14 @@
+{
+  "name": "ember-and-herb-bench",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Ember and Herb flavor bench prototype (Cloudflare Workers static assets)",
+  "scripts": {
+    "data": "python3 scripts/build_bench_data.py",
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy"
+  },
+  "devDependencies": {
+    "wrangler": "^4"
+  }
+}
