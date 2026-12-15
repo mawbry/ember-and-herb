@@ -62,7 +62,12 @@ for w in load("flavor_words"):
 for s in load("flavor_scores"):
     check(s["direction"] in DIRECTIONS and 0 <= s["score"] <= 10, f"bad score {s}")
     check(s["label"] == "editorial estimate", f"score not labelled editorial estimate: {s['subject']}")
+for s in load("flavor_scores"):
+    check(s["score_source"] in ("hand_set", "formula_locked_2026-11-13"), f"unknown score_source {s['score_source']}")
 for p in load("flavor_profiles"):
+    if p["subject"].startswith("capsicum/") and "#" not in p["subject"]:
+        check(p["heat_display"] is not None, f"capsicum without heat_display: {p['subject']}")
+        check((p["heat_display"] == "headline") == bool(p["heat_shu"]), f"heat_display mismatch on {p['subject']}")
     has = p["sourced_word_counts"] or p["editorial_tag_counts"] or p["editorial_scores"]
     check(bool(has) != bool(p["empty_state"]), f"empty_state wrong on {p['subject']}")
 

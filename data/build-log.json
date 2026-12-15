@@ -4,11 +4,11 @@
   "capsicum/apollo-pepper: PepperScale SHU is a single point (3,000,000); stored as is.",
   "capsicum/dragons-breath-pepper: PepperScale SHU is a single point (2,480,000); stored as is.",
   "capsicum/pepper-x: PepperScale SHU is a single point (2,693,000); stored as is.",
-  "capsicum/chipotle-powder: no PepperScale range, so no headline SHU (2 sourced SHU claims on file).",
-  "capsicum/gochugaru: no PepperScale range, so no headline SHU (3 sourced SHU claims on file).",
-  "capsicum/paprika: no PepperScale range, so no headline SHU (2 sourced SHU claims on file).",
-  "capsicum/red-pepper-flakes: no PepperScale range, so no headline SHU (0 sourced SHU claims on file).",
-  "capsicum/smoked-paprika: no PepperScale range, so no headline SHU (0 sourced SHU claims on file).",
+  "capsicum/chipotle-powder: no PepperScale range; bench shows sources differ (2 sourced SHU claims).",
+  "capsicum/gochugaru: no PepperScale range; bench shows sources differ (3 sourced SHU claims).",
+  "capsicum/paprika: no PepperScale range; bench shows sources differ (2 sourced SHU claims).",
+  "capsicum/red-pepper-flakes: no PepperScale range; bench shows no heat figure (0 sourced SHU claims).",
+  "capsicum/smoked-paprika: no PepperScale range; bench shows no heat figure (0 sourced SHU claims).",
   "pairing pepper 'chipotle' has no spine match by profile URL; its pairings are kept with ingredient_id null"
  ],
  "excluded_ckbk_versions": [

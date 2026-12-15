@@ -26,7 +26,7 @@ PepperScale is authoritative on peppers; SPICEography (Spice Lab) supplies herbs
 | `claims.json` | Sourced figures: SHU and compound/oil measurements, each with kind, scope and source. One `is_headline` SHU per PepperScale pepper |
 | `flavor_words.json` | **Evidence layer.** Sourced words (with the page's quote) and PepperScale's editorial tags, each mapped to directions |
 | `flavor_scores.json` | **Score layer.** PepperScale's 0-10 axes mapped to the 14 directions, labelled "editorial estimate" |
-| `flavor_profiles.json` | Read model for the bench: word counts per direction, editorial scores, headline heat, or an empty state |
+| `flavor_profiles.json` | Read model for the bench: word counts per direction, editorial scores and their source, heat (headline, or "sources differ" with the figures), or an empty state |
 | `compounds.json` | Aroma and pungency compounds (canonical spelling) with share, part, quote and source |
 | `aroma_groups.json` | PepperScale groups A-D with their source (book, reviewed, draft) |
 | `formulas.json` | Classic blends (Spice Lab) and commercial sauces (Hot Sauce Lab), with Pro eligibility per version |

@@ -35,11 +35,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000000,
    "max": 1300000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -78,11 +81,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000000,
    "max": 1350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -121,11 +127,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 800000,
    "max": 1000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -164,11 +173,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 923889,
    "max": 1853986,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -207,11 +219,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 800000,
    "max": 1000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -250,11 +265,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 800000,
    "max": 1268250,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -293,11 +311,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -336,11 +357,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -379,11 +403,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 125000,
    "max": 325000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -422,11 +449,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 20000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -465,11 +495,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -508,11 +541,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 10000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -551,11 +587,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -594,11 +633,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -637,11 +679,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 1500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -680,11 +725,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 20000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -723,11 +771,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 10000,
    "max": 10000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -766,11 +817,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 500,
    "max": 2500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -809,11 +863,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 1500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -852,11 +909,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 80000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -895,11 +955,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1200000,
    "max": 2000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -938,11 +1001,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 3000000,
    "max": 3000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -981,11 +1047,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1024,11 +1093,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1067,11 +1139,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 500,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1110,11 +1185,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1153,11 +1231,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 800000,
    "max": 1001304,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1196,11 +1277,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 500,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1239,11 +1323,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1282,11 +1369,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 20000,
    "max": 40000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1325,11 +1415,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 40000,
    "max": 58000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1368,11 +1461,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 5000,
    "max": 10000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1411,11 +1507,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 10000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1454,11 +1553,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1497,11 +1599,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 32000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1540,11 +1645,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 10000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1583,11 +1691,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 10000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1626,11 +1737,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1669,11 +1783,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1712,11 +1829,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1755,11 +1875,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1798,11 +1921,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 500,
    "max": 4000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1841,11 +1967,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 25000,
    "max": 40000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1884,11 +2013,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 50000,
    "max": 70000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1927,11 +2059,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 500,
    "max": 2500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -1970,11 +2105,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2013,11 +2151,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 300000,
    "max": 445000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2056,11 +2197,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2099,11 +2243,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1400000,
    "max": 2200000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2142,11 +2289,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 3000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2185,11 +2335,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2228,11 +2381,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 70000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2271,11 +2427,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 60000,
    "max": 80000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2314,11 +2473,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2500,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2357,11 +2519,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 2500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2400,11 +2565,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 15000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2443,11 +2611,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1,
    "max": 100,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2486,11 +2657,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2529,11 +2703,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 4000,
    "max": 6000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2572,11 +2749,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2615,11 +2795,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2500,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2658,11 +2841,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1500000,
    "max": 2000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2701,11 +2887,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 425000,
    "max": 577000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2744,11 +2933,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2787,11 +2979,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2500,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2830,11 +3025,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 100,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2873,11 +3071,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50000,
    "max": 300000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2916,11 +3117,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100000,
    "max": 300000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -2959,11 +3163,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1300000,
    "max": 1500000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3002,11 +3209,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 125000,
    "max": 325000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3045,11 +3255,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1000000,
    "max": 1598227,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3088,11 +3301,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 2480000,
    "max": 2480000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3131,11 +3347,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 55000,
    "max": 65000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3174,11 +3393,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3217,11 +3439,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 500,
    "max": 4000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3260,11 +3485,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3303,11 +3531,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3346,11 +3577,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 125000,
    "max": 400000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3389,11 +3623,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3432,11 +3669,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3475,11 +3715,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1000,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3518,11 +3761,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3561,11 +3807,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 2500,
    "max": 10000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3604,11 +3853,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3647,11 +3899,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 855000,
    "max": 1041427,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3690,11 +3945,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100000,
    "max": 350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3733,11 +3991,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 2500,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3776,11 +4037,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1000,
    "max": 2000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3819,11 +4083,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3862,11 +4129,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3905,11 +4175,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100000,
    "max": 350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3948,11 +4221,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -3991,11 +4267,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4034,11 +4313,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 700,
    "max": 800,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4077,11 +4359,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 150000,
    "max": 400000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4120,11 +4405,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4163,11 +4451,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 10000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4206,11 +4497,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 10000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4249,11 +4543,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1067286,
    "max": 1250000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4292,11 +4589,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 100,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4335,11 +4635,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 4000,
    "max": 6000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4378,11 +4681,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2500,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4421,11 +4727,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 15000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4464,11 +4773,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4507,11 +4819,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 20000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4550,11 +4865,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 2000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4593,11 +4911,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1400000,
    "max": 2200000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4636,11 +4957,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000000,
    "max": 1200000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4679,11 +5003,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 15000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4722,11 +5049,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 20000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4765,11 +5095,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 15000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4808,11 +5141,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 500,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4851,11 +5187,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 125000,
    "max": 325000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4894,11 +5233,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 50000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4937,11 +5279,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 12000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -4980,11 +5325,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 500,
    "max": 600,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5023,11 +5371,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5066,11 +5417,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5109,11 +5463,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 100,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5152,11 +5509,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2500,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5195,11 +5555,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2500,
    "max": 3000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5238,11 +5601,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1000000,
    "max": 1500000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5281,11 +5647,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 900000,
    "max": 1382118,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5324,11 +5693,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 2500,
    "max": 3000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5367,11 +5739,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5410,11 +5785,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 20000,
    "max": 25000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5453,11 +5831,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5496,11 +5877,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 500,
    "max": 2500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5539,11 +5923,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 15000,
    "max": 20000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5582,11 +5969,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 2500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5625,11 +6015,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 150000,
    "max": 350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5668,11 +6061,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5711,11 +6107,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1100,
    "max": 1200,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5754,11 +6153,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 2693000,
    "max": 2693000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5797,11 +6199,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100,
    "max": 500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5840,11 +6245,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 40000,
    "max": 60000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5883,11 +6291,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5926,11 +6337,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 100000,
    "max": 350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -5969,11 +6383,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 10000,
    "max": 23000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6012,11 +6429,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 100,
    "max": 500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6055,11 +6475,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 500,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6098,11 +6521,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000,
    "max": 1500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6141,11 +6567,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 70000,
    "max": 80000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6184,11 +6613,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 4000,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6227,11 +6659,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 0,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6270,11 +6705,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 2500,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6313,11 +6751,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 5000,
    "max": 10000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6356,11 +6797,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 30000,
    "max": 45000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6399,11 +6843,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 5000,
    "max": 8000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6442,11 +6889,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 350000,
    "max": 577000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6485,11 +6935,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100000,
    "max": 500000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6528,11 +6981,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1500,
    "max": 2500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6571,11 +7027,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6614,11 +7073,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6657,11 +7119,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 5000,
    "max": 30000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6700,11 +7165,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 5000,
    "max": 7000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6743,11 +7211,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1000,
    "max": 5000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6786,11 +7257,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 500,
    "max": 700,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6829,11 +7303,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 40000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6872,11 +7349,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100000,
    "max": 350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6915,11 +7395,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -6958,11 +7441,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 10000,
    "max": 23000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7001,11 +7487,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50,
    "max": 200,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7044,11 +7533,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 80000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7087,11 +7579,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 10000,
    "max": 23000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7130,11 +7625,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 40000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7173,11 +7671,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7216,11 +7717,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 0,
    "max": 100,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7259,11 +7763,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7302,11 +7809,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 50000,
    "max": 100000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7345,11 +7855,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 50000,
    "max": 75000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7388,11 +7901,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1000000,
    "max": 1200000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7431,11 +7947,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 1200000,
    "max": 2000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7474,11 +7993,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 0,
    "max": 500,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7517,11 +8039,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 800000,
    "max": 1463700,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7560,11 +8085,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 1200000,
    "max": 2000000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7603,11 +8131,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 30000,
    "max": 50000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7646,11 +8177,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "formula_locked_2026-11-13",
   "heat_shu": {
    "min": 100000,
    "max": 350000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7689,11 +8223,14 @@
    "Pungent": 0
   },
   "editorial_scores_label": "editorial estimate",
+  "editorial_scores_source": "hand_set",
   "heat_shu": {
    "min": 500,
    "max": 1000,
    "source": "PepperScale"
   },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7717,7 +8254,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7726,7 +8266,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7735,7 +8278,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7744,7 +8290,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7768,7 +8317,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7777,7 +8329,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7801,7 +8356,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7825,7 +8383,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7849,7 +8410,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7873,7 +8437,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7897,7 +8464,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7906,7 +8476,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7930,7 +8503,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7939,7 +8515,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7948,7 +8527,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -7972,7 +8554,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -7996,7 +8581,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8020,7 +8608,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8044,7 +8635,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8068,7 +8662,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8092,7 +8689,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8116,7 +8716,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8140,7 +8743,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8164,7 +8770,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8188,7 +8797,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8197,7 +8809,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8221,7 +8836,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8230,7 +8848,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8254,7 +8875,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8263,7 +8887,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8272,7 +8899,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8296,7 +8926,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8305,7 +8938,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8314,7 +8950,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8338,7 +8977,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8347,7 +8989,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8356,7 +9001,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8365,7 +9013,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8389,7 +9040,33 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": "sources_differ",
+  "heat_claims": [
+   {
+    "min": 5000,
+    "max": 10000,
+    "value_text": "5,000–10,000",
+    "unit": "SHU",
+    "kind": "attributed_range",
+    "scope": "chipotle in general, Mick Vann, The Austin Chronicle, 2012; no samples or method stated",
+    "source_ids": [
+     "src-ea424043a3"
+    ]
+   },
+   {
+    "min": 2500,
+    "max": 8000,
+    "value_text": "2,500–8,000",
+    "unit": "SHU",
+    "kind": "attributed_range",
+    "scope": "chipotle in general, conventional range as published by PepperScale, the same range as fresh jalapeño; no samples or method stated",
+    "source_ids": [
+     "src-72e1e2ea05"
+    ]
+   }
+  ],
   "empty_state": null
  },
  {
@@ -8413,7 +9090,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8437,7 +9117,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8461,7 +9144,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8470,7 +9156,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8494,7 +9183,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8518,7 +9210,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8542,7 +9237,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8566,7 +9264,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8590,7 +9291,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8614,7 +9318,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8638,7 +9345,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8647,7 +9357,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8671,7 +9384,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8680,7 +9396,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8704,7 +9423,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8728,7 +9450,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8752,7 +9477,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8776,7 +9504,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8800,7 +9531,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8809,7 +9543,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8818,7 +9555,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8842,7 +9582,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8851,7 +9594,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8860,7 +9606,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8869,7 +9618,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -8893,7 +9645,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8917,7 +9672,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8941,7 +9699,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8965,7 +9726,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -8989,7 +9753,44 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": "sources_differ",
+  "heat_claims": [
+   {
+    "min": null,
+    "max": 1000,
+    "value_text": "under 1,000",
+    "unit": "SHU",
+    "kind": "attributed_range",
+    "scope": "Kwon et al. abstract; no samples or method stated",
+    "source_ids": [
+     "src-625d4c1918"
+    ]
+   },
+   {
+    "min": 1500,
+    "max": 10000,
+    "value_text": "1,500 to 10,000",
+    "unit": "SHU (about)",
+    "kind": "attributed_range",
+    "scope": "gochugaru as a category, conventional range as published by PepperScale's gochugaru profile; no samples or method stated",
+    "source_ids": [
+     "src-8ae9e84530"
+    ]
+   },
+   {
+    "min": 4000,
+    "max": 8000,
+    "value_text": "4,000 to 8,000",
+    "unit": "SHU",
+    "kind": "attributed_range",
+    "scope": "gochugaru as a category, conventional range as published by PepperScale's gochugaru substitutes guide; no samples or method stated",
+    "source_ids": [
+     "src-67ed6a3efb"
+    ]
+   }
+  ],
   "empty_state": null
  },
  {
@@ -8998,7 +9799,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9022,7 +9826,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9046,7 +9853,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9055,7 +9865,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9064,7 +9877,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9088,7 +9904,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9112,7 +9931,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9136,7 +9958,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9160,7 +9985,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9169,7 +9997,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9193,7 +10024,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9202,7 +10036,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9211,7 +10048,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9235,7 +10075,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9259,7 +10102,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9268,7 +10114,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9277,7 +10126,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9301,7 +10153,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9310,7 +10165,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9334,7 +10192,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9358,7 +10219,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9367,7 +10231,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9391,7 +10258,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9415,7 +10285,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9424,7 +10297,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9433,7 +10309,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9457,7 +10336,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9481,7 +10363,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9505,7 +10390,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9514,7 +10402,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9538,7 +10429,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9562,7 +10456,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9586,7 +10483,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9610,7 +10510,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9634,7 +10537,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9658,7 +10564,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9682,7 +10591,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9691,7 +10603,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9715,7 +10630,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9739,7 +10657,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9763,7 +10684,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9787,7 +10711,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9796,7 +10723,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9805,7 +10735,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9814,7 +10747,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9838,7 +10774,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9862,7 +10801,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9886,7 +10828,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9910,7 +10855,33 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": "sources_differ",
+  "heat_claims": [
+   {
+    "min": 100,
+    "max": 500,
+    "value_text": "100–500",
+    "unit": "SHU (usually no more than)",
+    "kind": "attributed_range",
+    "scope": "regular paprika, general rating as published by PepperScale (Is Paprika Spicy?); no method stated",
+    "source_ids": [
+     "src-59e40060ad"
+    ]
+   },
+   {
+    "min": 500,
+    "max": 1500,
+    "value_text": "500–1,500",
+    "unit": "SHU (typically)",
+    "kind": "attributed_range",
+    "scope": "mild paprika, general rating as published by PepperScale (paprika substitutes guide); no method stated",
+    "source_ids": [
+     "src-aff6f6014f"
+    ]
+   }
+  ],
   "empty_state": null
  },
  {
@@ -9919,7 +10890,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9928,7 +10902,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9937,7 +10914,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9946,7 +10926,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -9970,7 +10953,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -9994,7 +10980,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10003,7 +10992,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": "no_sourced_figure",
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10012,7 +11004,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10021,7 +11016,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10045,7 +11043,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10069,7 +11070,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10078,7 +11082,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10102,7 +11109,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10111,7 +11121,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10120,7 +11133,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10144,7 +11160,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10168,7 +11187,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10177,7 +11199,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10186,7 +11211,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10195,7 +11223,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10219,7 +11250,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10228,7 +11262,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10252,7 +11289,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": "no_sourced_figure",
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10276,7 +11316,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10300,7 +11343,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10324,7 +11370,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10348,7 +11397,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10357,7 +11409,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10381,7 +11436,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10390,7 +11448,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10414,7 +11475,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10423,7 +11487,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10447,7 +11514,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10456,7 +11526,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10465,7 +11538,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10489,7 +11565,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10513,7 +11592,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10522,7 +11604,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10546,7 +11631,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10570,7 +11658,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10579,7 +11670,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10588,7 +11682,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10597,7 +11694,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10621,7 +11721,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10630,7 +11733,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10654,7 +11760,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10678,7 +11787,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10687,7 +11799,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10711,7 +11826,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10735,7 +11853,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10744,7 +11865,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10768,7 +11892,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10792,7 +11919,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10816,7 +11946,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10840,7 +11973,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10849,7 +11985,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": "No sourced flavor notes yet"
  },
  {
@@ -10873,7 +12012,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10897,7 +12039,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10921,7 +12066,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10945,7 +12093,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10969,7 +12120,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  },
  {
@@ -10993,7 +12147,10 @@
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
+  "editorial_scores_source": null,
   "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
   "empty_state": null
  }
 ]

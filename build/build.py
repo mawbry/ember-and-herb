@@ -305,7 +305,7 @@ def main():
                 "subject": iid, "word": t, "layer": "editorial_tag", "quote": None,
                 "source_ids": [use(ps_src["ps-editorial"])], "directions": word_directions(t, True),
             })
-        score_source = "reviewed" if p["id"] in hand_set else "heuristic_locked_2026-11-13"
+        score_source = "hand_set" if p["id"] in hand_set else "formula_locked_2026-11-13"
         for axis, val in p["flavorAxes"].items():
             if axis in CLEAN_AXES:
                 targets, how = [CLEAN_AXES[axis]], "clean"
@@ -431,7 +431,7 @@ def main():
     for ing in out["ingredients"]:
         if ing["kind"] == "capsicum" and ing["home_site"] == "spiceography":
             n = sum(1 for c in out["claims"] if c["subject"] == ing["id"] and c["measure"] == "shu")
-            warn.append(f"{ing['id']}: no PepperScale range, so no headline SHU ({n} sourced SHU claims on file).")
+            warn.append(f"{ing['id']}: no PepperScale range; bench shows {'sources differ' if n >= 2 else 'the sourced figure' if n else 'no heat figure'} ({n} sourced SHU claims).")
 
     # ---------------- Blends ----------------
     blend_dir = os.path.join(SP, "data", "lab", "blends")
@@ -549,13 +549,27 @@ def main():
         for s in scores_by[subj]:
             sc[s["direction"]] = max(sc.get(s["direction"], 0), s["score"])
         heat = next((c for c in out["claims"] if c["subject"] == subj and c["is_headline"]), None)
+        shu = [c for c in out["claims"] if c["subject"] == subj and c["measure"] == "shu" and not c["is_headline"]]
+        ssrc = {s["score_source"] for s in scores_by[subj]}
+        # Capsicum with no PepperScale range: show the sourced figures side by side (Matt, 15 Dec 2026)
+        if heat:
+            heat_display = "headline"
+        elif subj.startswith("capsicum/") and "#" not in subj:
+            heat_display = "sources_differ" if len(shu) >= 2 else ("single_source" if shu else "no_sourced_figure")
+        else:
+            heat_display = None
         out["flavor_profiles"].append({
             "subject": subj,
             "sourced_word_counts": counts(sourced, bonus) if sourced else None,
             "editorial_tag_counts": counts(tagged) if tagged else None,
             "editorial_scores": {d: sc.get(d, 0) for d in DIRECTIONS} if sc else None,
             "editorial_scores_label": "editorial estimate" if sc else None,
+            "editorial_scores_source": ssrc.pop() if len(ssrc) == 1 else None,
             "heat_shu": {"min": heat["min"], "max": heat["max"], "source": "PepperScale"} if heat else None,
+            "heat_display": heat_display,
+            "heat_claims": [{"min": c["min"], "max": c["max"], "value_text": c["value_text"], "unit": c["unit"],
+                             "kind": c["kind"], "scope": c["scope"], "source_ids": c["source_ids"]}
+                            for c in shu] if heat_display in ("sources_differ", "single_source") else None,
             "empty_state": None if (sourced or tagged or sc) else "No sourced flavor notes yet",
         })
 
