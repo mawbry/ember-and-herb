@@ -1,7 +1,7 @@
 # Ember and Herb
 
 Flavor-design web app for hot sauces, rubs, pastes, blends and finishing oils.
-This repo currently holds the **merged flavor dataset** and the script that builds it.
+This repo holds the **merged flavor dataset**, the script that builds it, and the **flavor bench prototype** in `app/` (see `app/README.md`).
 
 ## Build
 

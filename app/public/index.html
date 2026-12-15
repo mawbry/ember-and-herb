@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Ember and Herb · Flavor bench (prototype)</title>
+  <meta name="description" content="Build a hot sauce, rub, paste, blend or finishing oil and read its heat and flavor.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath d='M16 3c3 5 8 8 8 15a8 8 0 0 1-16 0c0-4 2-6 3-8 1 3 2 4 4 4-1-4-1-7 1-11z' fill='%23D9662B'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="hearth">
+    <div class="hearth-inner">
+      <div class="brand">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M16 3c3 5 8 8 8 15a8 8 0 0 1-16 0c0-4 2-6 3-8 1 3 2 4 4 4-1-4-1-7 1-11z" fill="#E9834A"/>
+          <path d="M16 15c2 3 4 4 4 7a4 4 0 0 1-8 0c0-2 1-3 2-4 0 1 1 2 2 2 0-2-1-3 0-5z" fill="#F6C27A"/>
+          <path d="M6 28c4-6 9-7 12-7-4 1-7 4-9 7z" fill="#7FB08F"/>
+        </svg>
+        <div>
+          <h1>Ember <span class="amp">&amp;</span> Herb</h1>
+          <p class="tagline">The flavor bench <span class="proto">prototype</span></p>
+        </div>
+      </div>
+      <nav class="formats" role="tablist" aria-label="What are you making?" id="formats"></nav>
+    </div>
+  </header>
+
+  <main class="bench" id="bench">
+    <section class="panel build" aria-labelledby="build-h">
+      <div class="build-head">
+        <h2 id="build-h" class="sr-only">Your build</h2>
+        <input id="build-name" class="build-name" type="text" value="Untitled build" aria-label="Build name" maxlength="80">
+        <div class="build-actions">
+          <button type="button" id="btn-save" class="btn">Save</button>
+          <button type="button" id="btn-share" class="btn">Copy link</button>
+          <button type="button" id="btn-clear" class="btn btn-quiet">Clear</button>
+        </div>
+      </div>
+      <p class="hint" id="format-hint"></p>
+
+      <div class="picker">
+        <label for="search" class="label">Add an ingredient</label>
+        <div class="search-wrap">
+          <input id="search" type="search" autocomplete="off" placeholder="Try habanero, cumin, smoked paprika…" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
+          <ul id="results" class="results" role="listbox" hidden></ul>
+        </div>
+        <button type="button" id="btn-other" class="link-btn">+ Add something not in the library (vinegar, oil, fruit…)</button>
+      </div>
+
+      <div class="rows-head" aria-hidden="true"><span>Ingredient</span><span>Parts</span><span>Share</span><span></span></div>
+      <ol id="rows" class="rows"></ol>
+      <p id="rows-empty" class="empty">Your bench is empty. Add an ingredient above, or start from a classic below.</p>
+      <p class="hint parts-hint">Parts are relative: 2 parts habanero to 1 part garlic is the same mix in grams or ounces. The heat estimate assumes parts by weight.</p>
+
+      <details class="classics" id="classics">
+        <summary>Start from a classic blend</summary>
+        <div class="classics-body">
+          <label for="blend-select" class="label">Blend</label>
+          <select id="blend-select"></select>
+          <label for="version-select" class="label">Version</label>
+          <select id="version-select"></select>
+          <div id="version-info" class="version-info"></div>
+          <button type="button" id="btn-load" class="btn btn-ember">Load onto the bench</button>
+        </div>
+      </details>
+
+      <details class="saved" id="saved-wrap">
+        <summary>Saved builds <span id="saved-count"></span></summary>
+        <ul id="saved" class="saved-list"></ul>
+        <p class="hint">Saved in this browser only.</p>
+      </details>
+    </section>
+
+    <section class="panel readout" aria-labelledby="readout-h">
+      <h2 id="readout-h" class="sr-only">Readout</h2>
+
+      <article class="card heat" id="heat-card" aria-live="polite"></article>
+
+      <article class="card flavor">
+        <header class="card-head">
+          <h3>Flavor</h3>
+          <button type="button" class="link-btn" id="btn-table" aria-pressed="false">Show as table</button>
+        </header>
+        <p class="coverage" id="coverage"></p>
+        <div class="charts" id="charts">
+          <figure class="chart" id="chart-words">
+            <figcaption>
+              <span class="swatch swatch-herb" aria-hidden="true"></span>
+              <strong>Sourced flavor notes</strong>
+              <span class="sub">Share of the mix with a sourced note in each direction</span>
+            </figcaption>
+            <div class="bars" data-series="words"></div>
+            <div class="axis"><span>0%</span><span>50%</span><span>100%</span></div>
+          </figure>
+          <figure class="chart" id="chart-scores">
+            <figcaption>
+              <span class="swatch swatch-ember" aria-hidden="true"></span>
+              <strong>Pepper scores</strong> <span class="badge">editorial estimate</span>
+              <span class="sub">PepperScale's 0–10 scores, weighted by each pepper's share</span>
+            </figcaption>
+            <div class="bars" data-series="scores"></div>
+            <div class="axis"><span>0</span><span>5</span><span>10</span></div>
+          </figure>
+        </div>
+        <div class="table-view" id="table-view" hidden></div>
+        <p class="fine">The two charts read different things and are never added together. Sourced notes count whether an ingredient's reviewed SPICEography page names a flavor in that direction, not how strong it is. Pepper scores are PepperScale's editorial estimates. Heat is its own scale and never counts toward Pungent.</p>
+      </article>
+
+      <article class="card kin">
+        <header class="card-head"><h3 id="kin-h">Kindred recipes</h3></header>
+        <div id="kin"></div>
+      </article>
+
+      <article class="card credits" id="credits-card" hidden>
+        <header class="card-head"><h3>Credit</h3></header>
+        <div id="credits"></div>
+      </article>
+    </section>
+  </main>
+
+  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <footer class="foot">
+    <p>Pepper data from <a href="https://pepperscale.com/">PepperScale</a>; herb, spice and blend data from <a href="https://www.spiceography.com/">SPICEography</a>. Each ingredient links to its page.</p>
+    <p>This bench reads flavor and heat only. It does not judge whether a recipe is safe to bottle, can or store; take that to a process authority.</p>
+  </footer>
+
+  <script src="/bench.js" type="module"></script>
+</body>
+</html>
