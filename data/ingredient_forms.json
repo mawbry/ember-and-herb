@@ -1,0 +1,83 @@
+[
+ {
+  "id": "capsicum/aji-amarillo#powder",
+  "ingredient_id": "capsicum/aji-amarillo",
+  "form": "powder",
+  "name": "Ají amarillo powder",
+  "home_site": "spiceography",
+  "home_slug": "aji-amarillo-powder",
+  "profile_url": "https://www.spiceography.com/aji-amarillo-powder/"
+ },
+ {
+  "id": "capsicum/ancho-pepper#powder",
+  "ingredient_id": "capsicum/ancho-pepper",
+  "form": "powder",
+  "name": "Ancho powder",
+  "home_site": "spiceography",
+  "home_slug": "ancho-powder",
+  "profile_url": "https://www.spiceography.com/ancho-powder/"
+ },
+ {
+  "id": "capsicum/bell-pepper#powder",
+  "ingredient_id": "capsicum/bell-pepper",
+  "form": "powder",
+  "name": "Bell pepper powder",
+  "home_site": "spiceography",
+  "home_slug": "bell-pepper-powder",
+  "profile_url": "https://www.spiceography.com/bell-pepper-powder/"
+ },
+ {
+  "id": "capsicum/cayenne-pepper#powder",
+  "ingredient_id": "capsicum/cayenne-pepper",
+  "form": "powder",
+  "name": "Cayenne pepper",
+  "home_site": "spiceography",
+  "home_slug": "cayenne-pepper",
+  "profile_url": "https://www.spiceography.com/cayenne-pepper/"
+ },
+ {
+  "id": "capsicum/chile-de-arbol#powder",
+  "ingredient_id": "capsicum/chile-de-arbol",
+  "form": "powder",
+  "name": "Chile de árbol powder",
+  "home_site": "spiceography",
+  "home_slug": "chile-de-arbol-powder",
+  "profile_url": "https://www.spiceography.com/chile-de-arbol-powder/"
+ },
+ {
+  "id": "capsicum/guajillo-pepper#powder",
+  "ingredient_id": "capsicum/guajillo-pepper",
+  "form": "powder",
+  "name": "Guajillo powder",
+  "home_site": "spiceography",
+  "home_slug": "guajillo-powder",
+  "profile_url": "https://www.spiceography.com/guajillo-powder/"
+ },
+ {
+  "id": "capsicum/habanero-pepper#powder",
+  "ingredient_id": "capsicum/habanero-pepper",
+  "form": "powder",
+  "name": "Habanero powder",
+  "home_site": "spiceography",
+  "home_slug": "habanero-powder",
+  "profile_url": "https://www.spiceography.com/habanero-powder/"
+ },
+ {
+  "id": "capsicum/jalapeno-peppers#powder",
+  "ingredient_id": "capsicum/jalapeno-peppers",
+  "form": "powder",
+  "name": "Jalapeño powder",
+  "home_site": "spiceography",
+  "home_slug": "jalapeno-powder",
+  "profile_url": "https://www.spiceography.com/jalapeno-powder/"
+ },
+ {
+  "id": "capsicum/pasilla-pepper#powder",
+  "ingredient_id": "capsicum/pasilla-pepper",
+  "form": "powder",
+  "name": "Pasilla powder",
+  "home_site": "spiceography",
+  "home_slug": "pasilla-powder",
+  "profile_url": "https://www.spiceography.com/pasilla-powder/"
+ }
+]

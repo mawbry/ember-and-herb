@@ -1,0 +1,47 @@
+[
+ {
+  "spiceography": "aji-amarillo-powder",
+  "pepperscale": "aji-amarillo",
+  "form": "powder"
+ },
+ {
+  "spiceography": "ancho-powder",
+  "pepperscale": "ancho-pepper",
+  "form": "powder"
+ },
+ {
+  "spiceography": "bell-pepper-powder",
+  "pepperscale": "bell-pepper",
+  "form": "powder"
+ },
+ {
+  "spiceography": "cayenne-pepper",
+  "pepperscale": "cayenne-pepper",
+  "form": "powder"
+ },
+ {
+  "spiceography": "chile-de-arbol-powder",
+  "pepperscale": "chile-de-arbol",
+  "form": "powder"
+ },
+ {
+  "spiceography": "guajillo-powder",
+  "pepperscale": "guajillo-pepper",
+  "form": "powder"
+ },
+ {
+  "spiceography": "habanero-powder",
+  "pepperscale": "habanero-pepper",
+  "form": "powder"
+ },
+ {
+  "spiceography": "jalapeno-powder",
+  "pepperscale": "jalapeno-peppers",
+  "form": "powder"
+ },
+ {
+  "spiceography": "pasilla-powder",
+  "pepperscale": "pasilla-pepper",
+  "form": "powder"
+ }
+]

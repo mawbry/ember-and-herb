@@ -1,0 +1,897 @@
+[
+ {
+  "subject": "capsicum/7-pot-barrackpore",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/7-pot-brain-strain",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/7-pot-bubblegum",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/7-pot-douglah",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/7-pot-jonah",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/7-pot-primo",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-amarillo",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/aji-charapita",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-chombo",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-colorado",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-dulce",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-fantasy-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-limo",
+  "group": "B",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/aji-omnicolor",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-panca",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aji-pineapple",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aleppo-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/anaheim-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/ancho-pepper",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/apache-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/apocalypse-scorpion-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/apollo-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/aurora-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/banana-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/beaver-dam-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/bell-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/bhut-jolokia-chocolate",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/biquinho-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/bishops-crown-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/black-cobra-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/black-cuban-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/black-hungarian-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/black-pearl-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/black-prince-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/bode-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/bolivian-rainbow-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/brazilian-starfish-pepper",
+  "group": "B",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/buena-mulata-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/bulgarian-carrot-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/byadgi-chili",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cacho-de-cabra",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cajun-belle-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/calabrian-pepper",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/calico-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/california-chile",
+  "group": "C",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/california-wonder-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/caribbean-red-habanero",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/carmen-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/carolina-reaper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/cascabel-pepper",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/cayenne-pepper",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/charleston-hot-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cheiro-roxa",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cherry-bomb-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chilaca-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chile-de-arbol",
+  "group": "D",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chilly-chili",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chiltepin-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chimayo-pepper",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chinese-5-color-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chipotle-meco",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/chocolate-bhutlah",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/chocolate-habanero",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/count-dracula-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cowhorn-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cubanelle-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/cumari-do-para",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/datil-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/death-spiral-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/devils-tongue-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/dorset-naga",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/dragons-breath-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/dundicut-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/elephant-ears-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/espelette-pepper",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/explosive-ember-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/facing-heaven-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/fatalii-pepper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/feher-ozon-paprika-peppers",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/filius-blue-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/fire-and-ice-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/fish-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/fresno-pepper",
+  "group": "A",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/fushimi-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/ghost-pepper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/goat-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/guajillo-pepper",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/guindilla-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/gypsy-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/habanada-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/habanero-pepper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/hatch-peppers",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/hinkelhatz-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/holy-mole-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/hot-paper-lantern",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/hot-pops-yellow-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/hungarian-wax-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/inca-red-drop-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/infinity-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/italian-long-hot-peppers",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/jalafuego-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/jalapeno-peppers",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/japones-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/jimmy-nardello-pepper",
+  "group": "A",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/jwala-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/kashmiri-chili",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/komodo-dragon-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/kraken-scorpion-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/lemon-drop-pepper",
+  "group": "B",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/little-elf-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/loco-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/mad-hatter-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/madame-jeanette-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/malagueta-pepper",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/manzano-pepper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/mariachi-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/medusa-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/melrose-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/mexibell-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/morita-pepper",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/mulato-pepper",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/naga-morich",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/naga-viper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/numex-big-jim",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/numex-centennial",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/numex-pumpkin-spice",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/numex-twilight",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/padron-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/pasilla-de-oaxaca",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/pasilla-pepper",
+  "group": "C",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/peach-habanero",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/peperone-di-senise",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/peppadew-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/pepper-x",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/pepperoncini",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/pequin-pepper",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/peri-peri-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/peruvian-white-habanero",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/peter-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/pimento-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/piquillo-peppers",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/poblano-peppers",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/prairie-fire-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/pretty-in-purple-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/purple-beauty-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/purple-jalapeno-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/purple-tiger-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/purple-ufo-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/puya-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/red-savina-habanero",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/roatan-pumpkin-habanero",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/rocotillo-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/rocoto-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/rooster-spur-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/royal-black-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/sandia-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/sangria-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/santa-fe-grande-pepper",
+  "group": "A",
+  "group_source": "reviewed"
+ },
+ {
+  "subject": "capsicum/satans-kiss-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/scotch-bonnet-pepper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/sedona-sun-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/serrano-peppers",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/shishito-pepper",
+  "group": "A",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/siling-labuyo",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/sport-peppers",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/super-chili-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/tabasco-pepper",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/tangerine-dream-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/thai-dragon-pepper",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/thai-peppers",
+  "group": "D",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/tien-tsin-pepper",
+  "group": "A",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/7-pot-pepper",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/trinidad-moruga-scorpion",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/trinidad-perfume",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/trinidad-scorpion-butch-t",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/trinidad-scorpion-chocolate",
+  "group": "B",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/urfa-biber",
+  "group": "C",
+  "group_source": "draft"
+ },
+ {
+  "subject": "capsicum/wiri-wiri-pepper",
+  "group": "B",
+  "group_source": "book"
+ },
+ {
+  "subject": "capsicum/nora-pepper",
+  "group": "C",
+  "group_source": "draft"
+ }
+]
