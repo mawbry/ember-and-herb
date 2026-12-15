@@ -1,0 +1,169 @@
+{
+ "directions": [
+  "Sweet",
+  "Fruity",
+  "Bright",
+  "Sour",
+  "Green",
+  "Floral",
+  "Warm",
+  "Cooling",
+  "Earthy",
+  "Savory",
+  "Smoky",
+  "Salty",
+  "Bitter",
+  "Pungent"
+ ],
+ "heat": "Separate scale, from SHU claims only; never counted in Pungent.",
+ "word_dictionary": [
+  {
+   "pattern": "^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry)",
+   "directions": [
+    "Warm"
+   ]
+  },
+  {
+   "pattern": "(citrus|lemon|lime|orange|zest|bright|bergamot|grapefruit|tangerine)",
+   "directions": [
+    "Bright"
+   ]
+  },
+  {
+   "pattern": "(floral|flower|\\brose\\b|lavender|perfum|violet|jasmine|soapy|cologne)",
+   "directions": [
+    "Floral"
+   ]
+  },
+  {
+   "pattern": "(sweet|anise|licorice|liquorice|vanilla|honey|caramel|maple|molasses|marshmallow|tonka|almond|marzipan|chocolate|coffee|butterscotch|candy)",
+   "directions": [
+    "Sweet"
+   ]
+  },
+  {
+   "pattern": "(fruit|apple|raisin|berry|berries|tropical|cherry|mango|peach|apricot|plum|prune|pineapple)",
+   "directions": [
+    "Fruity"
+   ]
+  },
+  {
+   "pattern": "(herb|grass|green|leafy|hay|vegeta|celery|parsley|lovage|basil|tarragon|sage|rosemary|thyme|oregano|coriander|chive|fennel|fresh|pine|piny|resin|balsam|cucumber|\\btea\\b|refreshing|crisp)",
+   "directions": [
+    "Green"
+   ]
+  },
+  {
+   "pattern": "(cool|cold|mint|menthol|camphor|eucalypt)",
+   "directions": [
+    "Cooling"
+   ]
+  },
+  {
+   "pattern": "(earth|musk|\\bmusty\\b|woody|nutty|toast|roast|mushroom|leather|tobacco|malty|fetid|fecal|mold|ferment)",
+   "directions": [
+    "Earthy"
+   ]
+  },
+  {
+   "pattern": "(savory|savoury|umami|meaty|brothy|fish|glutamate)",
+   "directions": [
+    "Savory"
+   ]
+  },
+  {
+   "pattern": "(smok|charred|campfire|tarry)",
+   "directions": [
+    "Smoky"
+   ]
+  },
+  {
+   "pattern": "(salt|briny|mineral)",
+   "directions": [
+    "Salty"
+   ]
+  },
+  {
+   "pattern": "(sour|tart|tangy|acid|vinegar)",
+   "directions": [
+    "Sour"
+   ]
+  },
+  {
+   "pattern": "(bitter|astringent|medicinal|medical|harsh|tannic)",
+   "directions": [
+    "Bitter"
+   ]
+  },
+  {
+   "pattern": "(pungen|pepper|sharp|numb|tingl|biting|horseradish|radish|mustard|sulfur|sulphur|eggy|garlic|onion|allium|bite|ginger)",
+   "directions": [
+    "Pungent"
+   ]
+  }
+ ],
+ "heat_words_pungent_only_for_non_capsicum": "(\\bhot\\b|heat|fiery|burn)",
+ "pepperscale_axis_crosswalk": {
+  "sweet": "Sweet",
+  "fruity": "Fruity",
+  "bitter": "Bitter",
+  "smoky": "Smoky",
+  "earthy": "Earthy",
+  "floral": "Floral",
+  "fresh": "Green",
+  "tangy": "Sour if tagged tart/tangy; Bright if tagged citrusy/bright; both if both; Sour if neither"
+ },
+ "heat_bands": [
+  {
+   "id": "none",
+   "min": 0,
+   "label": "No heat"
+  },
+  {
+   "id": "mild",
+   "min": 1,
+   "label": "Mild"
+  },
+  {
+   "id": "medium",
+   "min": 5000,
+   "label": "Medium"
+  },
+  {
+   "id": "hot",
+   "min": 15000,
+   "label": "Hot"
+  },
+  {
+   "id": "very-hot",
+   "min": 50000,
+   "label": "Very hot"
+  },
+  {
+   "id": "extreme",
+   "min": 150000,
+   "label": "Extreme"
+  }
+ ],
+ "sauce_styles": [
+  "Vinegar-forward",
+  "Louisiana",
+  "Fermented",
+  "Smoky",
+  "Tropical fruit",
+  "Fruit-forward",
+  "Citrus-forward",
+  "Sweet heat",
+  "Mustard-based",
+  "Tomato-based",
+  "Garlic-forward",
+  "Herbaceous",
+  "Umami",
+  "Pepper-forward",
+  "Spice-forward",
+  "Extract-driven",
+  "Creamy",
+  "Caribbean",
+  "Mexican"
+ ]
+}
