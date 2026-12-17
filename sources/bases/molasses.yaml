@@ -1,0 +1,17 @@
+id: sweetener/molasses
+name: Molasses
+aliases:
+- treacle
+kind: sweetener
+hot_sauce_lab_id: null
+spiceography_slug: molasses
+neutral: false
+words:
+- word: sweeter
+  quote: Because light molasses still has a significant amount of its sugar, it is sweeter than the other varieties
+  source: sp-molasses
+- word: bitter
+  quote: blackstrap molasses, which has the least sugar of all and tends to taste bitter
+  source: sp-molasses
+held: []
+note: Sweet is from light molasses and Bitter from blackstrap; the row covers molasses in general.

@@ -1,0 +1,17 @@
+id: acid/sherry-vinegar
+name: Sherry vinegar
+aliases:
+- vinagre de Jerez
+kind: acid
+hot_sauce_lab_id: null
+spiceography_slug: sherry-vinegar
+neutral: false
+words:
+- word: nutty
+  quote: Nutty, complex, medium-bodied
+  source: escoffier-vinegar
+- word: tart
+  quote: acetic acid is responsible for the tart and pungent flavors
+  source: harvard-vinegar
+held: []
+note: Sour comes from Harvard's general description of vinegar, not one about this vinegar in particular (same approach Matt approved for tomato paste).

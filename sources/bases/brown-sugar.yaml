@@ -1,0 +1,13 @@
+id: sweetener/brown-sugar
+name: Brown sugar
+aliases:
+- light brown sugar
+kind: sweetener
+hot_sauce_lab_id: null
+spiceography_slug: light-brown-sugar
+neutral: false
+words:
+- word: caramel
+  quote: Molasses gives both types of brown sugar notes of caramel and toffee
+  source: sp-light-brown-sugar
+held: []

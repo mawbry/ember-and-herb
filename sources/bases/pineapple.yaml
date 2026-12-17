@@ -1,0 +1,18 @@
+id: fruit/pineapple
+name: Pineapple
+aliases: []
+kind: fruit
+hot_sauce_lab_id: pineapple
+spiceography_slug: null
+neutral: false
+words:
+- word: bright
+  quote: pineapple adds a bright, tangy twist to meals and snacks
+  source: uf-pineapple
+- word: tangy
+  quote: pineapple adds a bright, tangy twist to meals and snacks
+  source: uf-pineapple
+- word: sweet
+  quote: naturally sweet, making it a satisfying and healthful snack
+  source: uf-pineapple
+held: []

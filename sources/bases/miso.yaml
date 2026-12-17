@@ -1,0 +1,16 @@
+id: paste/miso
+name: Miso
+aliases:
+- miso paste
+kind: paste
+hot_sauce_lab_id: miso
+spiceography_slug: miso
+neutral: false
+words:
+- word: umami
+  quote: Miso gives food a rich umami flavor along with a strong dose of saltiness
+  source: sp-miso
+- word: saltiness
+  quote: Miso gives food a rich umami flavor along with a strong dose of saltiness
+  source: sp-miso
+held: []

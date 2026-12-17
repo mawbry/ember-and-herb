@@ -93,3 +93,194 @@ sp-cane-sugar:
   kind: owned
   license: owned
   license_note: "Matt's own site; page not yet through the SPICEography content review"
+
+# Added for the full base list, 17 Dec 2026
+harvard-vinegar:
+  title: Vinegar (The Nutrition Source, last reviewed October 2019)
+  publisher: Harvard T.H. Chan School of Public Health
+  url: https://nutritionsource.hsph.harvard.edu/vinegar/
+  kind: reference
+  license: facts_only
+  license_note: University page, all rights reserved; facts and a short quote only
+escoffier-vinegar:
+  title: 'A Guide to Cooking with Vinegar: Types, Uses & Flavor Profiles (Sarah Larson, 24 Jun 2025)'
+  publisher: Auguste Escoffier School of Culinary Arts
+  url: https://www.escoffier.edu/blog/culinary-arts/vinegar-varieties/
+  kind: publication
+  license: facts_only
+  license_note: Culinary school blog, all rights reserved; facts and a short quote only
+usu-lemons:
+  title: 'Fruit and Vegetable Guide Series: Lemons (21 Jul 2023)'
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/nutrition/research/lemons.php
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+usgs-water:
+  title: Properties of Water (Water Science School)
+  publisher: U.S. Geological Survey
+  url: https://www.usgs.gov/water-science-school/properties-water
+  kind: government
+  license: public_domain_us_gov
+  license_note: US federal government work
+uf-pineapple:
+  title: Pineapple – A Tropical Treat Full of Flavor and Fun (Brenda Marty-Jimenez, 3 Jul 2025)
+  publisher: UF/IFAS Extension Broward County
+  url: https://blogs.ifas.ufl.edu/browardco/2025/07/03/pineapple-a-tropical-treat-full-of-flavor-and-fun/
+  kind: extension
+  license: facts_only
+  license_note: University extension blog; facts and a short quote only
+uf-papaya:
+  title: 'Papaya: A Tropical Nutrition Powerhouse (Brenda Marty-Jimenez, 3 Jun 2026)'
+  publisher: UF/IFAS Extension Broward County
+  url: https://blogs.ifas.ufl.edu/browardco/?p=14145
+  kind: extension
+  license: facts_only
+  license_note: University extension blog; facts and a short quote only
+uf-mango:
+  title: Mango (Gardening Solutions)
+  publisher: UF/IFAS Extension
+  url: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mango/
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+uf-blueberry:
+  title: UF study shows why 'aromatic' blueberries taste better (Brad Buck, 3 Aug 2022)
+  publisher: UF/IFAS News
+  url: https://blogs.ifas.ufl.edu/news/2022/08/03/uf-study-shows-why-aromatic-blueberries-taste-better/
+  kind: news
+  license: facts_only
+  license_note: University news page; facts and a short quote only
+umass-peaches:
+  title: 'Produce Spotlight: Peaches'
+  publisher: UMass Amherst Center for Agriculture, Food, and the Environment
+  url: https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/produce-spotlight/peaches
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+uf-tamarind:
+  title: 'Tropical and Subtropical Fruit Crops for the Home Landscape: Alternatives to Citrus (Crane, Balerdi & Orfanedes)'
+  publisher: UF/IFAS EDIS
+  url: https://ask.ifas.ufl.edu/publication/MG373
+  kind: extension
+  license: facts_only
+  license_note: University extension publication; facts and a short quote only
+sp-rice-vinegar:
+  title: 'Rice Vinegar: The Most Popular Chinese Vinegar'
+  publisher: SPICEography
+  url: https://www.spiceography.com/rice-vinegar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-white-wine-vinegar:
+  title: 'White Wine Vinegar: Color-Free Wine Vinegar'
+  publisher: SPICEography
+  url: https://www.spiceography.com/white-wine-vinegar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-red-wine-vinegar:
+  title: 'Red Wine Vinegar: An Ancient Wine Byproduct'
+  publisher: SPICEography
+  url: https://www.spiceography.com/red-wine-vinegar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-malt-vinegar:
+  title: 'Malt Vinegar: The UK''s Favorite Vinegar'
+  publisher: SPICEography
+  url: https://www.spiceography.com/malt-vinegar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-toasted-sesame-oil:
+  title: 'Toasted Sesame Oil: Intensely Nutty'
+  publisher: SPICEography
+  url: https://www.spiceography.com/toasted-sesame-oil/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-peanut-oil:
+  title: 'Peanut Oil: Perfect For Deep-Frying'
+  publisher: SPICEography
+  url: https://www.spiceography.com/peanut-oil/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-miso:
+  title: 'Miso: The Rural Japanese Condiment'
+  publisher: SPICEography
+  url: https://www.spiceography.com/miso/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-soy-sauce:
+  title: 'Soy Sauce: The Most Important Chinese Condiment'
+  publisher: SPICEography
+  url: https://www.spiceography.com/soy-sauce/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-fish-sauce:
+  title: 'Fish Sauce: An Ancient Vietnamese Condiment'
+  publisher: SPICEography
+  url: https://www.spiceography.com/fish-sauce/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-worcestershire-sauce:
+  title: 'Worcestershire Sauce: An Anglo-Indian Fermented Fish Sauce'
+  publisher: SPICEography
+  url: https://www.spiceography.com/worcestershire-sauce/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-tamarind:
+  title: 'Tamarind: A Tart Tropical Legume'
+  publisher: SPICEography
+  url: https://www.spiceography.com/tamarind/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-yellow-mustard:
+  title: 'Yellow Mustard: A Classic Ballpark Condiment'
+  publisher: SPICEography
+  url: https://www.spiceography.com/yellow-mustard/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-light-brown-sugar:
+  title: 'Light Brown Sugar: The Milder Version Of Brown Sugar'
+  publisher: SPICEography
+  url: https://www.spiceography.com/light-brown-sugar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-honey:
+  title: 'Honey: Humanity’s Oldest Sweetener'
+  publisher: SPICEography
+  url: https://www.spiceography.com/honey/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-agave-nectar:
+  title: 'Agave Nectar: A Succulent-Based Sweetener'
+  publisher: SPICEography
+  url: https://www.spiceography.com/agave-nectar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-maple-syrup:
+  title: 'Maple Syrup: A Sweetener From North America'
+  publisher: SPICEography
+  url: https://www.spiceography.com/maple-syrup/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-molasses:
+  title: 'Molasses: More Than Just A Sugar Byproduct'
+  publisher: SPICEography
+  url: https://www.spiceography.com/molasses/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review

@@ -1,0 +1,15 @@
+id: acid/lemon-juice
+name: Lemon juice
+aliases:
+- fresh lemon juice
+kind: acid
+hot_sauce_lab_id: lemon-juice
+spiceography_slug: null
+neutral: false
+words:
+- word: acid
+  quote: Lemons are a fruit that is high in acid
+  source: usu-lemons
+held:
+- direction: Bright
+  reason: No source I opened calls lemon juice citrusy or bright in so many words (same gap as lime juice).

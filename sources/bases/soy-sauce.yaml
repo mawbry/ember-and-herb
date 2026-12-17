@@ -1,0 +1,16 @@
+id: sauce/soy-sauce
+name: Soy sauce
+aliases:
+- shoyu
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: soy-sauce
+neutral: false
+words:
+- word: saltiness
+  quote: Soy sauce provides saltiness and umami to a dish
+  source: sp-soy-sauce
+- word: umami
+  quote: Soy sauce provides saltiness and umami to a dish
+  source: sp-soy-sauce
+held: []

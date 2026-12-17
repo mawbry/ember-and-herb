@@ -1,0 +1,15 @@
+id: acid/cane-vinegar
+name: Cane vinegar
+aliases:
+- sugarcane vinegar
+kind: acid
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tart
+  quote: acetic acid is responsible for the tart and pungent flavors
+  source: harvard-vinegar
+held:
+- note: Tatler Asia (2026) describes Ilocano cane vinegar (sukang Iloko) as bitter, smoky-sweet and faintly earthy, but that is one regional style, not cane vinegar in general.
+note: Sour comes from Harvard's general description of vinegar, not one about this vinegar in particular (same approach Matt approved for tomato paste).

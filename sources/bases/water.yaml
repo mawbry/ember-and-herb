@@ -1,0 +1,13 @@
+id: liquid/water
+name: Water
+aliases: []
+kind: liquid
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: true
+words:
+- word: tasteless
+  quote: Pure water is practically colorless, odorless, and tasteless
+  source: usgs-water
+held: []
+note: Tap and mineral water vary; the row means plain water as a diluent.

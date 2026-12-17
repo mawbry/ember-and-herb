@@ -1,0 +1,14 @@
+id: fruit/peach
+name: Peach
+aliases:
+- peaches
+kind: fruit
+hot_sauce_lab_id: peach
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: softness and sweet smell
+  source: umass-peaches
+held: []
+note: The source describes ripe peaches' smell, not their taste.

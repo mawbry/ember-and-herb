@@ -55,3 +55,12 @@ Matt chose a pilot of 8 hand-authored bases in `sources/bases/`: distilled white
 - **Held for Matt:** tomato paste's Savory note (the only source is about fresh tomatoes) and lime juice's Bright note (no source says so in words).
 - **Unreviewed owned pages:** five words come from SPICEography pages that haven't been through the content review (white vinegar, apple cider vinegar, extra-virgin olive oil, vegetable oil, cane sugar). Cane sugar's only note comes from one of them.
 - **Licenses:** the tomato paste article is CC BY 4.0, checked on the page. The lime PROSEA entry has the same unconfirmed Pl@ntUse license as the Spice Lab. The rest are facts only, with one short quote each.
+
+## Full base list (17 Dec 2026)
+
+Matt approved three things after the pilot. Tomato paste gets Savory from the fresh-tomato umami source. Unreviewed SPICEography pages count as owned sources. The other 30 bases follow the same rules. That brings the total to 38 bases and 22 more sources.
+
+- **Category sources:** rice, sherry and cane vinegar get Sour only from Harvard's general vinegar description. Crushed tomatoes share tomato paste's two sources.
+- **Empty state:** shallot, carrot and orange have no source that names their flavor for the item in general, so they show "No sourced flavor notes yet". Each base file's `held:` list says what was found.
+- **Neutral:** water (USGS) and refined peanut oil (SPICEography) join neutral oil.
+- **Narrow sources:** a few notes cover only part of the item. Blueberry's words come from UF's aromatic lines. Peach's note is about its smell. Molasses' Sweet note is about light molasses and its Bitter note is about blackstrap. Each base file's `note` says so.

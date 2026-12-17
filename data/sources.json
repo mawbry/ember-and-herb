@@ -96,6 +96,18 @@
   "found_in": "spiceography:harissa-powder"
  },
  {
+  "id": "src-060bc0d745",
+  "title": "Pineapple – A Tropical Treat Full of Flavor and Fun (Brenda Marty-Jimenez, 3 Jul 2025)",
+  "publisher": "UF/IFAS Extension Broward County",
+  "url": "https://blogs.ifas.ufl.edu/browardco/2025/07/03/pineapple-a-tropical-treat-full-of-flavor-and-fun/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension blog; facts and a short quote only",
+  "found_in": "bases:pineapple.yaml"
+ },
+ {
   "id": "src-069a532171",
   "title": "Apple Cider Vinegar: A Flavorful Potential Superfood",
   "publisher": "SPICEography",
@@ -456,6 +468,18 @@
   "found_in": "spiceography:pickling-spice"
  },
  {
+  "id": "src-17ab5bd745",
+  "title": "Red Wine Vinegar: An Ancient Wine Byproduct",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/red-wine-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:red-wine-vinegar.yaml"
+ },
+ {
   "id": "src-17b2fede7c",
   "title": "Perilla frutescens: A Rich Source of Pharmacological Active Compounds (Hou, Netala, Zhang, Xing, Li and Zhang, Molecules 27(11):3578, 2022)",
   "publisher": "MDPI, Molecules",
@@ -540,6 +564,18 @@
   "found_in": "spiceography:garlic-powder"
  },
  {
+  "id": "src-1b1cb7ace4",
+  "title": "Tropical and Subtropical Fruit Crops for the Home Landscape: Alternatives to Citrus (Crane, Balerdi & Orfanedes)",
+  "publisher": "UF/IFAS EDIS",
+  "url": "https://ask.ifas.ufl.edu/publication/MG373",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension publication; facts and a short quote only",
+  "found_in": "bases:tamarind-paste.yaml"
+ },
+ {
   "id": "src-1bd7ada3ae",
   "title": "Simultaneous determination of anthocyanins, coumarins and phenolic acids in fruits, kernels and liqueur of Prunus mahaleb L. (Ieri, Pinelli & Romani, Food Chemistry 135:2157-2162, 2012)",
   "publisher": "Food Chemistry (Elsevier), via FLORE, University of Florence repository",
@@ -562,6 +598,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:ceylon-cinnamon"
+ },
+ {
+  "id": "src-1c0767360d",
+  "title": "Tomato",
+  "publisher": "Umami Information Center",
+  "url": "https://www.umamiinfo.com/richfood/foodstuff/tomato.php",
+  "kind": "reference",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Copyright claimed by the center; facts and a short quote only",
+  "found_in": "bases:crushed-tomato.yaml"
  },
  {
   "id": "src-1caebc46ae",
@@ -946,6 +994,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:pickling-spice"
+ },
+ {
+  "id": "src-2f8a839626",
+  "title": "Molasses: More Than Just A Sugar Byproduct",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/molasses/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:molasses.yaml"
  },
  {
   "id": "src-2f96c9cb4a",
@@ -1380,6 +1440,18 @@
   "found_in": "spiceography:mint"
  },
  {
+  "id": "src-431fdfb5da",
+  "title": "Tamarind: A Tart Tropical Legume",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/tamarind/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:tamarind-paste.yaml"
+ },
+ {
   "id": "src-43800d624f",
   "title": "Boesenbergia rotunda (PROSEA), H. Ibrahim and A. Nugroho",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -1608,6 +1680,18 @@
   "found_in": "spiceography:lemon-verbena"
  },
  {
+  "id": "src-4d98b5c562",
+  "title": "Fruit and Vegetable Guide Series: Lemons (21 Jul 2023)",
+  "publisher": "Utah State University Extension",
+  "url": "https://extension.usu.edu/nutrition/research/lemons.php",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:lemon-juice.yaml"
+ },
+ {
   "id": "src-4e7e978b0a",
   "title": "The Subversive, Surprising History of Curry Powder (Rohini Chaki, 9 Apr 2019)",
   "publisher": "Atlas Obscura",
@@ -1642,6 +1726,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:black-lava-salt"
+ },
+ {
+  "id": "src-5127257168",
+  "title": "Mango (Gardening Solutions)",
+  "publisher": "UF/IFAS Extension",
+  "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mango/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:mango.yaml"
  },
  {
   "id": "src-516a4ceacc",
@@ -1800,6 +1896,18 @@
   "found_in": "spiceography:khmeli-suneli"
  },
  {
+  "id": "src-5757a8fc94",
+  "title": "Agave Nectar: A Succulent-Based Sweetener",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/agave-nectar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:agave.yaml"
+ },
+ {
   "id": "src-57c04a9871",
   "title": "9 Jewish Yemenite Foods You Must Try (Jessica Halfin, 21 Feb 2018)",
   "publisher": "The Nosher, My Jewish Learning",
@@ -1810,6 +1918,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:hawaij"
+ },
+ {
+  "id": "src-58246c817b",
+  "title": "Peanut Oil: Perfect For Deep-Frying",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/peanut-oil/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:peanut-oil.yaml"
  },
  {
   "id": "src-58d1c69566",
@@ -2004,6 +2124,18 @@
   "found_in": "spiceography:curry-leaves"
  },
  {
+  "id": "src-5d4a34da17",
+  "title": "Rice Vinegar: The Most Popular Chinese Vinegar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/rice-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:rice-vinegar.yaml"
+ },
+ {
   "id": "src-5d8c075986",
   "title": "McCormick Lemon & Pepper Seasoning, 3.5 oz (product page)",
   "publisher": "McCormick & Company",
@@ -2148,6 +2280,18 @@
   "found_in": "spiceography:safflower"
  },
  {
+  "id": "src-650cfa6b98",
+  "title": "Light Brown Sugar: The Milder Version Of Brown Sugar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/light-brown-sugar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:brown-sugar.yaml"
+ },
+ {
   "id": "src-656cb12cbf",
   "title": "Composition of essential oil of lemon thyme (Thymus × citriodorus) at different hydrodistillation times (Jurevičiūtė et al., Natural Product Research 33(1):80-88, 2019)",
   "publisher": "Natural Product Research, abstract via IRIS Università di Palermo",
@@ -2182,6 +2326,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:cilantro"
+ },
+ {
+  "id": "src-670aef912d",
+  "title": "Produce Spotlight: Peaches",
+  "publisher": "UMass Amherst Center for Agriculture, Food, and the Environment",
+  "url": "https://www.umass.edu/agriculture-food-environment/nutrition/publications-resources/produce-spotlight/peaches",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:peach.yaml"
  },
  {
   "id": "src-67a693adfa",
@@ -2568,6 +2724,18 @@
   "found_in": "spiceography:creole-seasoning"
  },
  {
+  "id": "src-7a742bf52d",
+  "title": "Papaya: A Tropical Nutrition Powerhouse (Brenda Marty-Jimenez, 3 Jun 2026)",
+  "publisher": "UF/IFAS Extension Broward County",
+  "url": "https://blogs.ifas.ufl.edu/browardco/?p=14145",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension blog; facts and a short quote only",
+  "found_in": "bases:papaya.yaml"
+ },
+ {
   "id": "src-7c18389238",
   "title": "Homemade Chili Crisp (Matt Bray, updated 24 Jul 2026)",
   "publisher": "PepperScale",
@@ -2892,6 +3060,18 @@
   "found_in": "spiceography:borage"
  },
  {
+  "id": "src-8f9bf78a1a",
+  "title": "Vinegar (The Nutrition Source, last reviewed October 2019)",
+  "publisher": "Harvard T.H. Chan School of Public Health",
+  "url": "https://nutritionsource.hsph.harvard.edu/vinegar/",
+  "kind": "reference",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University page, all rights reserved; facts and a short quote only",
+  "found_in": "bases:cane-vinegar.yaml"
+ },
+ {
   "id": "src-903bf48682",
   "title": "Aji Amarillo (product page)",
   "publisher": "Proderna",
@@ -2926,6 +3106,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:apple-mint-the-fruity-mint"
+ },
+ {
+  "id": "src-90a9eba3c8",
+  "title": "Yellow Mustard: A Classic Ballpark Condiment",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/yellow-mustard/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:yellow-mustard.yaml"
  },
  {
   "id": "src-90d7b4b455",
@@ -2976,6 +3168,18 @@
   "found_in": "spiceography:sambar-powder"
  },
  {
+  "id": "src-9145864de2",
+  "title": "UF study shows why 'aromatic' blueberries taste better (Brad Buck, 3 Aug 2022)",
+  "publisher": "UF/IFAS News",
+  "url": "https://blogs.ifas.ufl.edu/news/2022/08/03/uf-study-shows-why-aromatic-blueberries-taste-better/",
+  "kind": "news",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University news page; facts and a short quote only",
+  "found_in": "bases:blueberry.yaml"
+ },
+ {
   "id": "src-91e725f8ca",
   "title": "Apple Pie Spice (product page)",
   "publisher": "King Arthur Baking Company",
@@ -3012,6 +3216,18 @@
   "found_in": "spiceography:chile-de-arbol-powder"
  },
  {
+  "id": "src-923aa5a7b7",
+  "title": "Fish Sauce: An Ancient Vietnamese Condiment",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/fish-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:fish-sauce.yaml"
+ },
+ {
   "id": "src-9240028ae7",
   "title": "Anglesey Sea Salt / Halen Môn, PDO product specification",
   "publisher": "Department for Environment, Food and Rural Affairs (GOV.UK)",
@@ -3046,6 +3262,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:korintje-cinnamon"
+ },
+ {
+  "id": "src-936bb677b8",
+  "title": "Maple Syrup: A Sweetener From North America",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/maple-syrup/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:maple-syrup.yaml"
  },
  {
   "id": "src-94381ca7a1",
@@ -3264,6 +3492,18 @@
   "found_in": "spiceography:peppermint"
  },
  {
+  "id": "src-9ac1a8470b",
+  "title": "Soy Sauce: The Most Important Chinese Condiment",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/soy-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:soy-sauce.yaml"
+ },
+ {
   "id": "src-9ae1c6eef6",
   "title": "Apium graveolens (PROSEA), S. Susiarti and J.S. Siemonsma",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -3310,6 +3550,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:lemon-pepper"
+ },
+ {
+  "id": "src-9c819603c3",
+  "title": "Miso: The Rural Japanese Condiment",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/miso/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:miso.yaml"
  },
  {
   "id": "src-9d1954a38a",
@@ -3766,6 +4018,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:monosodium-glutamate"
+ },
+ {
+  "id": "src-ad793414c6",
+  "title": "Worcestershire Sauce: An Anglo-Indian Fermented Fish Sauce",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/worcestershire-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:worcestershire-sauce.yaml"
  },
  {
   "id": "src-ad8def20de",
@@ -4860,6 +5124,18 @@
   "found_in": "spiceography:timut-pepper"
  },
  {
+  "id": "src-d69a0780be",
+  "title": "Toasted Sesame Oil: Intensely Nutty",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/toasted-sesame-oil/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:toasted-sesame-oil.yaml"
+ },
+ {
   "id": "src-d7530a951e",
   "title": "Quality Assessment of Saffron by UV-Vis Spectroscopy in Accordance with ISO 3632 (application note, 2025)",
   "publisher": "Agilent Technologies",
@@ -5172,6 +5448,18 @@
   "found_in": "spiceography:garlic-chives"
  },
  {
+  "id": "src-e46a646250",
+  "title": "Malt Vinegar: The UK's Favorite Vinegar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/malt-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:malt-vinegar.yaml"
+ },
+ {
   "id": "src-e48d9a664f",
   "title": "Chemical Diversity of Essential Oils from Korean Native Populations of Agastache rugosa (Korean Mint) (Hong, Deepa, Lee, Kim, Sowndhararajan, Kim; Molecules 27(19):6341, 2022)",
   "publisher": "Molecules (MDPI)",
@@ -5220,6 +5508,18 @@
   "found_in": "spiceography:gumbo-file-powder"
  },
  {
+  "id": "src-e79a321634",
+  "title": "White Wine Vinegar: Color-Free Wine Vinegar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/white-wine-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:white-wine-vinegar.yaml"
+ },
+ {
   "id": "src-e79d811089",
   "title": "Effects of piperine, the pungent component of black pepper, at the human vanilloid receptor (TRPV1) (McNamara, Randall, Gunthorpe, British Journal of Pharmacology 144(6):781–790, 2005)",
   "publisher": "British Journal of Pharmacology (via PubMed Central)",
@@ -5230,6 +5530,18 @@
   "license": "public_domain_us_gov",
   "license_note": "US federal government work",
   "found_in": "spiceography:black-pepper"
+ },
+ {
+  "id": "src-e7f3db0e47",
+  "title": "A Guide to Cooking with Vinegar: Types, Uses & Flavor Profiles (Sarah Larson, 24 Jun 2025)",
+  "publisher": "Auguste Escoffier School of Culinary Arts",
+  "url": "https://www.escoffier.edu/blog/culinary-arts/vinegar-varieties/",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Culinary school blog, all rights reserved; facts and a short quote only",
+  "found_in": "bases:malt-vinegar.yaml"
  },
  {
   "id": "src-e82a924c31",
@@ -5290,6 +5602,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:baharat-seasoning"
+ },
+ {
+  "id": "src-e8b769a79b",
+  "title": "Properties of Water (Water Science School)",
+  "publisher": "U.S. Geological Survey",
+  "url": "https://www.usgs.gov/water-science-school/properties-water",
+  "kind": "government",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "public_domain_us_gov",
+  "license_note": "US federal government work",
+  "found_in": "bases:water.yaml"
  },
  {
   "id": "src-e8ca543925",
@@ -5553,7 +5877,7 @@
   "owned_by_matt": false,
   "license": "cc_by",
   "license_note": "CC BY 4.0, checked on the article page",
-  "found_in": "bases:tomato-paste.yaml"
+  "found_in": "bases:crushed-tomato.yaml"
  },
  {
   "id": "src-eeb96241a5",
@@ -5590,6 +5914,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:tikka-masala"
+ },
+ {
+  "id": "src-f044dde15e",
+  "title": "Honey: Humanity’s Oldest Sweetener",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/honey/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:honey.yaml"
  },
  {
   "id": "src-f0a795c27e",

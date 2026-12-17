@@ -1,0 +1,15 @@
+id: paste/yellow-mustard
+name: Prepared yellow mustard
+aliases:
+- yellow mustard
+- ballpark mustard
+kind: paste
+hot_sauce_lab_id: mustard
+spiceography_slug: yellow-mustard
+neutral: false
+words:
+- word: tart
+  quote: It does contain vinegar, which can give it a concentrated tart note
+  source: sp-yellow-mustard
+held: []
+note: The page says yellow mustard lacks the kick of brown mustard, so no Pungent note is recorded.

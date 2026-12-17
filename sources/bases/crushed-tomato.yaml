@@ -1,0 +1,19 @@
+id: paste/crushed-tomato
+name: Crushed tomatoes
+aliases:
+- tomato
+- canned tomatoes
+- tomato puree
+kind: paste
+hot_sauce_lab_id: tomato
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet-sour
+  quote: sweet-sour flavor of tomatoes or tomato products
+  source: foods-2020-tomato-paste
+- word: meaty
+  quote: Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates
+  source: umami-info-tomato
+held: []
+note: Same two sources as tomato paste. The umami source is about fresh tomatoes (Matt approved using it, 17 Dec 2026).

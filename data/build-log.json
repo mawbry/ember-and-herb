@@ -200,17 +200,30 @@
  ],
  "base_words_held_for_review": [
   {
+   "subject": "acid/cane-vinegar",
+   "note": "Tatler Asia (2026) describes Ilocano cane vinegar (sukang Iloko) as bitter, smoky-sweet and faintly earthy, but that is one regional style, not cane vinegar in general."
+  },
+  {
+   "subject": "vegetable/carrot",
+   "note": "The sources I found describe carrot flavor only by cultivar or as a defect (harsh, bitter when stressed). Empty state for now."
+  },
+  {
+   "subject": "acid/lemon-juice",
+   "direction": "Bright",
+   "reason": "No source I opened calls lemon juice citrusy or bright in so many words (same gap as lime juice)."
+  },
+  {
    "subject": "acid/lime-juice",
    "direction": "Bright",
    "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
   },
   {
-   "subject": "paste/tomato-paste",
-   "direction": "Savory",
-   "word": "meaty",
-   "quote": "Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates",
-   "source": "umami-info-tomato",
-   "reason": "This describes fresh tomatoes, not paste. Most cooks would expect paste to read savory, but I didn't find a source that says so about paste itself. Your call whether a tomato source is close enough."
+   "subject": "fruit/orange",
+   "note": "Colorado State's orange page describes single varieties only (blood oranges sweet, navel juice slightly bitter). Empty state for now."
+  },
+  {
+   "subject": "allium/shallot",
+   "note": "Texas A&M AgriLife only says shallots have a flavor distinct from onions. No source I opened names the flavor, so the row shows the empty state."
   }
  ]
 }

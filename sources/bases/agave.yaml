@@ -1,0 +1,14 @@
+id: sweetener/agave
+name: Agave nectar
+aliases:
+- agave syrup
+- agave
+kind: sweetener
+hot_sauce_lab_id: agave
+spiceography_slug: agave-nectar
+neutral: false
+words:
+- word: sweet
+  quote: All agave nectar is primarily sweet
+  source: sp-agave-nectar
+held: []
