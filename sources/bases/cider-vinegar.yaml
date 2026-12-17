@@ -1,0 +1,24 @@
+id: acid/cider-vinegar
+name: Apple cider vinegar
+aliases: [cider vinegar, ACV]
+kind: acid
+hot_sauce_lab_id: cider-vinegar
+spiceography_slug: apple-cider-vinegar
+neutral: false
+words:
+  - word: tart
+    quote: "Cider vinegar is derived from apples and is light golden in color with a tart fruit flavor."
+    source: psu-vinegar
+  - word: fruit
+    quote: "Cider vinegar is derived from apples and is light golden in color with a tart fruit flavor."
+    source: psu-vinegar
+  - word: fruity
+    quote: "The taste is extremely fruity and immediately brings ripe green apples to mind."
+    source: sp-apple-cider-vinegar
+  - word: acidic
+    quote: "Apple cider vinegar combines a moderately acidic taste with a strong apple flavor."
+    source: sp-apple-cider-vinegar
+held: []
+note: >-
+  Penn State also says it "has a milder flavor than distilled white vinegar".
+  The bench counts words, not strength, so that comparison isn't shown.

@@ -1,0 +1,19 @@
+id: allium/onion
+name: Onion
+aliases: [yellow onion, white onion, fresh onion]
+kind: allium
+hot_sauce_lab_id: onion
+spiceography_slug: null
+neutral: false
+words:
+  - word: pungency
+    quote: "Pungency is due to the presence of sulfur-containing thiol compounds"
+    source: csu-onion
+  - word: sweetness
+    quote: "The high carbohydrate content confers a sweetness to onions that is accentuated when cooked"
+    source: csu-onion
+held: []
+note: >-
+  The source says onion's sweetness grows when it's cooked, and that onions
+  grown in fall and winter are more pungent. The bench doesn't model cooking,
+  so both notes show for raw or cooked onion alike.

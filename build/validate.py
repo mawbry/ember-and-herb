@@ -71,6 +71,31 @@ for p in load("flavor_profiles"):
     has = p["sourced_word_counts"] or p["editorial_tag_counts"] or p["editorial_scores"]
     check(bool(has) != bool(p["empty_state"]), f"empty_state wrong on {p['subject']}")
 
+# Bases: sourced words only, paid-use license, no safety or acidity data
+BASE_BANNED = re.compile(r"(\bph\b|\bacidity\b|percent acid|% acid|shelf|canning|\bcanned safely|preserv|botul|spoil|storage|safe to|food safety)", re.I)
+src_by_id = {s["id"]: s for s in load("sources")}
+base_ids = {i["id"] for i in ing.values() if i.get("is_base")}
+PAID_OK = {"owned", "cc_by", "cc_by_typical", "facts_only", "public_domain_us_gov", "cc_unconfirmed"}
+for w in load("flavor_words"):
+    if w["subject"] in base_ids:
+        check(w["layer"] == "sourced", f"base word not sourced: {w['subject']} {w['word']}")
+        for sid in w["source_ids"]:
+            check(src_by_id[sid]["license"] in PAID_OK, f"base word with non-paid-use source: {w['subject']} {w['word']}")
+        check(not BASE_BANNED.search(w["quote"] or ""), f"base quote mentions safety/acidity: {w['subject']}")
+for s in load("flavor_scores"):
+    check(s["subject"] not in base_ids, f"base has a 0-10 score: {s['subject']}")
+for c in claims:
+    check(c["subject"] not in base_ids, f"base has a claim: {c['subject']}")
+bases_dir = os.path.join(HERE, "sources", "bases")
+if os.path.isdir(bases_dir):
+    for fn in os.listdir(bases_dir):
+        if fn.endswith(".yaml"):
+            check(not BASE_BANNED.search(open(os.path.join(bases_dir, fn), encoding="utf-8").read()),
+                  f"sources/bases/{fn} mentions pH, acidity, shelf life, canning or safety")
+for p in load("flavor_profiles"):
+    if p.get("neutral"):
+        check(p["subject"] in base_ids, f"neutral flag on a non-base: {p['subject']}")
+
 # Rights gates
 amount_versions = 0
 for f in load("formulas"):

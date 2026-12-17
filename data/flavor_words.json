@@ -8973,5 +8973,230 @@
   "directions": [
    "Bitter"
   ]
+ },
+ {
+  "subject": "sweetener/cane-sugar",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "It has been processed to remove anything that would add a flavor aside from sweetness.",
+  "source_ids": [
+   "src-f788d370ad"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/cider-vinegar",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Cider vinegar is derived from apples and is light golden in color with a tart fruit flavor.",
+  "source_ids": [
+   "src-5a1c34c84b"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/cider-vinegar",
+  "word": "fruit",
+  "layer": "sourced",
+  "quote": "Cider vinegar is derived from apples and is light golden in color with a tart fruit flavor.",
+  "source_ids": [
+   "src-5a1c34c84b"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "acid/cider-vinegar",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "The taste is extremely fruity and immediately brings ripe green apples to mind.",
+  "source_ids": [
+   "src-069a532171"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "acid/cider-vinegar",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Apple cider vinegar combines a moderately acidic taste with a strong apple flavor.",
+  "source_ids": [
+   "src-069a532171"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/distilled-vinegar",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Distilled white vinegar is a clear, colorless liquid derived from grain alcohol that has a sharp, pungent flavor.",
+  "source_ids": [
+   "src-5a1c34c84b"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "acid/distilled-vinegar",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "Distilled white vinegar is a clear, colorless liquid derived from grain alcohol that has a sharp, pungent flavor.",
+  "source_ids": [
+   "src-5a1c34c84b"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "acid/distilled-vinegar",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Its flavor is acidic, with no other added flavors.",
+  "source_ids": [
+   "src-af56897f06"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "oil/extra-virgin-olive-oil",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Fruity Set of olfactory sensations characteristic of the oil which depends on the variety and comes from sound, fresh olives",
+  "source_ids": [
+   "src-cebfc27554"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "oil/extra-virgin-olive-oil",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Bitter Characteristic primary taste of oil obtained from green olives or olives turning colour.",
+  "source_ids": [
+   "src-cebfc27554"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "oil/extra-virgin-olive-oil",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "Pungent Biting tactile sensation characteristic of oils produced at the start of the crop year",
+  "source_ids": [
+   "src-cebfc27554"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "oil/extra-virgin-olive-oil",
+  "word": "herbaceous",
+  "layer": "sourced",
+  "quote": "Depending on the type of olive used, the extra virgin oil can have a herbaceous flavor with notes of fruit and pepper.",
+  "source_ids": [
+   "src-14ea689549"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "acid/lime-juice",
+  "word": "acid",
+  "layer": "sourced",
+  "quote": "The rich flavour and acid taste make lime a favourite for hot and spicy dishes",
+  "source_ids": [
+   "src-77cdd83667"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/lime-juice",
+  "word": "tangy",
+  "layer": "sourced",
+  "quote": "Limes can be a salt substitute and will add a tangy flavor.",
+  "source_ids": [
+   "src-9da6f8070e"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "oil/neutral-oil",
+  "word": "neutral",
+  "layer": "sourced",
+  "quote": "The neutral taste and light texture let other ingredients shine through.",
+  "source_ids": [
+   "src-a382b59473"
+  ],
+  "directions": []
+ },
+ {
+  "subject": "oil/neutral-oil",
+  "word": "neutral",
+  "layer": "sourced",
+  "quote": "Vegetable oil is formulated to have a neutral flavor, which means that you are not supposed to taste the oil at all.",
+  "source_ids": [
+   "src-9a9c4961e4"
+  ],
+  "directions": []
+ },
+ {
+  "subject": "allium/onion",
+  "word": "pungency",
+  "layer": "sourced",
+  "quote": "Pungency is due to the presence of sulfur-containing thiol compounds",
+  "source_ids": [
+   "src-9d5b322d97"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "allium/onion",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "The high carbohydrate content confers a sweetness to onions that is accentuated when cooked",
+  "source_ids": [
+   "src-9d5b322d97"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "paste/tomato-paste",
+  "word": "sweet-sour",
+  "layer": "sourced",
+  "quote": "sweet-sour flavor of tomatoes or tomato products",
+  "source_ids": [
+   "src-ee613d3a26"
+  ],
+  "directions": [
+   "Sweet",
+   "Sour"
+  ]
  }
 ]

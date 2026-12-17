@@ -4,7 +4,7 @@
 
 const FORMATS = [
   { id: "hot-sauce", label: "Hot sauce",
-    hint: "Start with your peppers. Add vinegar, fruit, water and anything else outside the library as other ingredients, so the heat estimate accounts for them." },
+    hint: "Start with your peppers, then add your base: vinegar, lime juice, oil, tomato paste, onion and sugar are in the library. Add anything else (fruit, water) as another ingredient so the heat estimate accounts for it." },
   { id: "rub", label: "Rub",
     hint: "A dry mix for the outside of meat, fish or vegetables. Peppers and spices from the library chart directly." },
   { id: "paste", label: "Paste",
@@ -18,6 +18,7 @@ const FORMATS = [
 const KIND_LABEL = {
   capsicum: "Chile pepper", herb: "Herb", spice: "Spice", seed: "Seed", salt: "Salt",
   peppercorn: "Peppercorn", root: "Root", allium: "Allium", fruit: "Fruit", flower: "Flower", other: "Other",
+  acid: "Base · acid", oil: "Base · oil", paste: "Base · paste", sweetener: "Base · sweetener",
 };
 // Sequential ember ramp, light to dark, one step per heat band.
 const BAND_COLORS = ["#F1E4D0", "#F6C27A", "#EFA04F", "#D9662B", "#B2441B", "#7E2A12"];
@@ -100,13 +101,14 @@ function compute() {
   // Flavor, two separate layers.
   const words = Object.fromEntries(DIRS.map((d) => [d, { v: 0, from: [] }]));
   const scores = Object.fromEntries(DIRS.map((d) => [d, { v: 0, from: [] }]));
-  let covWords = 0, covScores = 0, covNone = 0;
-  const noData = [];
+  let covWords = 0, covScores = 0, covNeutral = 0, covNone = 0;
+  const noData = [], neutral = [];
   for (const it of live) {
     const ing = itemInfo(it);
     const s = share.get(it.key);
     if (ing && ing.words) covWords += s;
     else if (ing && ing.scores) covScores += s;
+    else if (ing && ing.neutral) { covNeutral += s; neutral.push(ing.name); }
     else { covNone += s; noData.push(ing ? ing.name : it.name); }
     if (!ing) continue;
     for (const d of DIRS) {
@@ -121,7 +123,7 @@ function compute() {
     }
   }
   return { live, total, share, heat: { min: hmin, max: hmax, left, parentUsed, bite, hasCustom, peppers },
-    words, scores, cov: { words: covWords, scores: covScores, none: covNone, noData } };
+    words, scores, cov: { words: covWords, scores: covScores, neutral: covNeutral, none: covNone, noData, neutralNames: neutral } };
 }
 
 // ---------- rendering: formats ----------
@@ -150,13 +152,16 @@ function renderRows(c) {
   const ol = $("#rows");
   fill(ol, ...state.items.map((it) => {
     const ing = itemInfo(it);
-    const name = ing
+    const name = ing && ing.url
       ? el("a", { href: ing.url, target: "_blank", rel: "noopener", text: ing.name, title: `Open on ${ing.site === "pepperscale" ? "PepperScale" : "SPICEography"}` })
-      : el("span", { class: "nm", text: it.name });
+      : el("span", { class: "nm", text: ing ? ing.name : it.name });
     const meta = el("div", { class: "row-meta" },
       el("span", { text: ing ? KIND_LABEL[ing.kind] || ing.kind : "Other ingredient" }),
       heatChip(ing),
       ing && ing.empty ? el("span", { text: ing.empty }) : null,
+      ing && ing.neutral ? el("span", { text: "Neutral: dilutes the mix, adds no flavor direction" }) : null,
+      ing && ing.credit && ing.credit.length ? el("span", {}, "Notes from ",
+        ing.credit.flatMap((c, i) => [i ? ", " : "", el("a", { href: c.url, target: "_blank", rel: "noopener", text: c.publisher })])) : null,
       it.note ? el("span", { class: "warn", text: `source: "${it.note}"` }) : null,
     );
     const input = el("input", {
@@ -309,12 +314,14 @@ function renderCoverage(c) {
   const parts = [];
   if (c.cov.words) parts.push(`${fmtPct(c.cov.words)} has sourced notes`);
   if (c.cov.scores) parts.push(`${fmtPct(c.cov.scores)} has pepper scores`);
+  if (c.cov.neutral) parts.push(`${fmtPct(c.cov.neutral)} is neutral and adds no flavor direction (${c.cov.neutralNames.join(", ")})`);
   if (c.cov.none) parts.push(`${fmtPct(c.cov.none)} has no flavor data yet (${c.cov.noData.join(", ")})`);
   fill(p, 
     el("span", { text: `Of this mix, ${parts.join("; ")}.` }),
     el("span", { class: "bar", "aria-hidden": "true" },
       c.cov.words ? el("span", { style: `width:${c.cov.words * 100}%;background:var(--herb)` }) : null,
       c.cov.scores ? el("span", { style: `width:${c.cov.scores * 100}%;background:var(--ember)` }) : null,
+      c.cov.neutral ? el("span", { style: `width:${c.cov.neutral * 100}%;background:var(--herb-soft)` }) : null,
       c.cov.none ? el("span", { style: `width:${c.cov.none * 100}%;background:var(--line)` }) : null,
     ),
   );

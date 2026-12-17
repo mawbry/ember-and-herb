@@ -2,9 +2,11 @@
 """
 Ember and Herb merged flavor dataset builder.
 
-Reads PepperScale and SPICEography (read-only) and writes the merged dataset
-to data/, plus BUILD-REPORT.md. Nothing is invented here: every value comes
-from a file in one of the two repos. The only derived values are
+Reads PepperScale and SPICEography (read-only), plus the hand-authored base
+files in sources/bases/ (vinegars, oils, pastes, sweeteners...), and writes the
+merged dataset to data/. Nothing is invented here: every value comes from a
+file in one of the two repos or from a base file, where each word carries its
+quote and source. The only derived values are
   - the 14-direction mapping of flavor words (DIRECTIONS dictionary below),
   - the per-direction word counts (0-3, same rule as the Spice Lab gauge),
   - the crosswalk of PepperScale's 8 axes onto the 14 directions.
@@ -25,8 +27,12 @@ Approved decisions this build follows (Matt, 14-15 Dec 2026):
   - No food-safety or shelf-life data: safety limits, contaminant figures,
     storage and shelf-life rows are not imported.
 
+Bases (Matt, 17 Dec 2026): sourced words only, no 0-10 scores, no SHU, no
+pH, acidity, shelf-life or canning data. A base marked `neutral` (a source
+calls it neutral) dilutes the mix and adds no flavor direction.
+
 Usage:
-  python3 build/build.py --pepperscale PATH --spiceography PATH [--out DIR]
+  python3 build/build.py --pepperscale PATH --spiceography PATH [--bases DIR] [--out DIR]
 """
 
 import argparse
@@ -224,7 +230,7 @@ class Sources:
         key = url or (src.get("title", "") + "|" + src.get("publisher", ""))
         if key not in self.by_key:
             sid = "src-" + hashlib.sha1(key.encode()).hexdigest()[:10]
-            lic, note = license_for(src)
+            lic, note = (src["license"], src.get("license_note")) if src.get("license") else license_for(src)
             self.by_key[key] = {
                 "id": sid, "title": src.get("title"), "publisher": src.get("publisher"),
                 "url": url or None, "kind": src.get("kind"), "accessed": str(src.get("accessed")) if src.get("accessed") else None,
@@ -247,6 +253,7 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--pepperscale", required=True)
     ap.add_argument("--spiceography", required=True)
+    ap.add_argument("--bases", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "sources", "bases"))
     ap.add_argument("--out", default=os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "data"))
     a = ap.parse_args()
 
@@ -394,6 +401,42 @@ def main():
                 "quote": c["quote"], "source_ids": resolve(slug, c["source_ids"], f"{slug} compound {c['name']}"),
             })
 
+    # ---------------- Bases (hand-authored, sources/bases/) ----------------
+    base_held = []
+    if os.path.isdir(a.bases):
+        bsrc_path = os.path.join(a.bases, "_sources.yaml")
+        inputs["bases:_sources.yaml"] = bsrc_path
+        bsrc = yaml.safe_load(open(bsrc_path, encoding="utf-8"))
+        known = {i["id"] for i in out["ingredients"]}
+        for fn in sorted(os.listdir(a.bases)):
+            if not fn.endswith(".yaml") or fn.startswith("_"):
+                continue
+            inputs[f"bases:{fn}"] = os.path.join(a.bases, fn)
+            b = yaml.safe_load(open(os.path.join(a.bases, fn), encoding="utf-8"))
+            if b["id"] in known:
+                warn.append(f"base {b['id']}: id already in the library; skipped")
+                continue
+            slug = b.get("spiceography_slug")
+            out["ingredients"].append({
+                "id": b["id"], "name": b["name"], "aliases": b.get("aliases") or [], "kind": b["kind"],
+                "is_product": False, "genus": None, "species": None, "family": None, "origin": None,
+                "ornamental": False, "home_site": "ember-and-herb", "home_slug": fn[:-5],
+                "profile_url": f"https://www.spiceography.com/{slug}/" if slug else None, "pod_form": None,
+                "is_base": True, "neutral": bool(b.get("neutral")),
+                "hot_sauce_lab_id": b.get("hot_sauce_lab_id"),
+            })
+            for w in b.get("words") or []:
+                if w["source"] not in bsrc:
+                    warn.append(f"base {b['id']}: unknown source {w['source']}; word '{w['word']}' dropped")
+                    continue
+                out["flavor_words"].append({
+                    "subject": b["id"], "word": w["word"].lower().strip(), "layer": "sourced",
+                    "quote": w["quote"], "source_ids": [src.add(bsrc[w["source"]], f"bases:{fn}")],
+                    "directions": word_directions(w["word"], False),
+                })
+            for h in b.get("held") or []:
+                base_held.append({"subject": b["id"], **h})
+
     # ---------------- Potency claims ----------------
     pot_dir = os.path.join(SP, "data", "potency")
     skipped = Counter()
@@ -532,6 +575,7 @@ def main():
     for c in out["compounds"]:
         comp_by[c["subject"]].append(c)
     subjects = [i["id"] for i in out["ingredients"]] + [f["id"] for f in out["ingredient_forms"]]
+    neutral_ids = {i["id"]: True for i in out["ingredients"] if i.get("neutral")}
     for subj in subjects:
         sourced = {w["word"] for w in words_by[subj] if w["layer"] == "sourced"}
         tagged = {w["word"] for w in words_by[subj] if w["layer"] == "editorial_tag"}
@@ -571,6 +615,7 @@ def main():
                              "kind": c["kind"], "scope": c["scope"], "source_ids": c["source_ids"]}
                             for c in shu] if heat_display in ("sources_differ", "single_source") else None,
             "empty_state": None if (sourced or tagged or sc) else "No sourced flavor notes yet",
+            "neutral": neutral_ids.get(subj, False),
         })
 
     # ---------------- Write ----------------
@@ -601,6 +646,7 @@ def main():
         "warnings": warn, "excluded_ckbk_versions": excluded_versions, "amount_versions_kept_free": amount_versions,
         "potency_rows_skipped": dict(skipped), "potency_files_without_ingredient": unresolved_pot,
         "axes_hand_set": sorted(hand_set & {p["id"] for p in spine}),
+        "base_words_held_for_review": base_held,
     }
     json.dump(report, open(os.path.join(a.out, "build-log.json"), "w"), indent=1, ensure_ascii=False)
     print(json.dumps(manifest["counts"], indent=1))

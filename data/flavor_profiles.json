@@ -43,7 +43,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/7-pot-brain-strain",
@@ -89,7 +90,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/7-pot-bubblegum",
@@ -135,7 +137,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/7-pot-douglah",
@@ -181,7 +184,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/7-pot-jonah",
@@ -227,7 +231,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/7-pot-primo",
@@ -273,7 +278,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-amarillo",
@@ -319,7 +325,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-charapita",
@@ -365,7 +372,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-chombo",
@@ -411,7 +419,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-colorado",
@@ -457,7 +466,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-dulce",
@@ -503,7 +513,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-fantasy-pepper",
@@ -549,7 +560,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-limo",
@@ -595,7 +607,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-omnicolor",
@@ -641,7 +654,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-panca",
@@ -687,7 +701,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-pineapple",
@@ -733,7 +748,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aleppo-pepper",
@@ -779,7 +795,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/anaheim-pepper",
@@ -825,7 +842,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/ancho-pepper",
@@ -871,7 +889,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/apache-pepper",
@@ -917,7 +936,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/apocalypse-scorpion-pepper",
@@ -963,7 +983,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/apollo-pepper",
@@ -1009,7 +1030,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aurora-pepper",
@@ -1055,7 +1077,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/banana-pepper",
@@ -1101,7 +1124,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/beaver-dam-pepper",
@@ -1147,7 +1171,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bell-pepper",
@@ -1193,7 +1218,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bhut-jolokia-chocolate",
@@ -1239,7 +1265,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/biquinho-pepper",
@@ -1285,7 +1312,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bishops-crown-pepper",
@@ -1331,7 +1359,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/black-cobra-pepper",
@@ -1377,7 +1406,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/black-cuban-pepper",
@@ -1423,7 +1453,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/black-hungarian-pepper",
@@ -1469,7 +1500,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/black-pearl-pepper",
@@ -1515,7 +1547,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/black-prince-pepper",
@@ -1561,7 +1594,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bode-pepper",
@@ -1607,7 +1641,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bolivian-rainbow-pepper",
@@ -1653,7 +1688,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/brazilian-starfish-pepper",
@@ -1699,7 +1735,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/buena-mulata-pepper",
@@ -1745,7 +1782,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bulgarian-carrot-pepper",
@@ -1791,7 +1829,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/byadgi-chili",
@@ -1837,7 +1876,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cacho-de-cabra",
@@ -1883,7 +1923,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cajun-belle-pepper",
@@ -1929,7 +1970,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/calabrian-pepper",
@@ -1975,7 +2017,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/calico-pepper",
@@ -2021,7 +2064,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/california-chile",
@@ -2067,7 +2111,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/california-wonder-pepper",
@@ -2113,7 +2158,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/caribbean-red-habanero",
@@ -2159,7 +2205,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/carmen-pepper",
@@ -2205,7 +2252,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/carolina-reaper",
@@ -2251,7 +2299,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cascabel-pepper",
@@ -2297,7 +2346,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cayenne-pepper",
@@ -2343,7 +2393,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/charleston-hot-pepper",
@@ -2389,7 +2440,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cheiro-roxa",
@@ -2435,7 +2487,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cherry-bomb-pepper",
@@ -2481,7 +2534,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chilaca-pepper",
@@ -2527,7 +2581,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chile-de-arbol",
@@ -2573,7 +2628,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chilly-chili",
@@ -2619,7 +2675,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chiltepin-pepper",
@@ -2665,7 +2722,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chimayo-pepper",
@@ -2711,7 +2769,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chinese-5-color-pepper",
@@ -2757,7 +2816,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chipotle-meco",
@@ -2803,7 +2863,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chocolate-bhutlah",
@@ -2849,7 +2910,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chocolate-habanero",
@@ -2895,7 +2957,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/count-dracula-pepper",
@@ -2941,7 +3004,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cowhorn-pepper",
@@ -2987,7 +3051,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cubanelle-pepper",
@@ -3033,7 +3098,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/cumari-do-para",
@@ -3079,7 +3145,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/datil-pepper",
@@ -3125,7 +3192,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/death-spiral-pepper",
@@ -3171,7 +3239,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/devils-tongue-pepper",
@@ -3217,7 +3286,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/dorset-naga",
@@ -3263,7 +3333,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/dragons-breath-pepper",
@@ -3309,7 +3380,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/dundicut-pepper",
@@ -3355,7 +3427,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/elephant-ears-pepper",
@@ -3401,7 +3474,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/espelette-pepper",
@@ -3447,7 +3521,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/explosive-ember-pepper",
@@ -3493,7 +3568,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/facing-heaven-pepper",
@@ -3539,7 +3615,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/fatalii-pepper",
@@ -3585,7 +3662,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/feher-ozon-paprika-peppers",
@@ -3631,7 +3709,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/filius-blue-pepper",
@@ -3677,7 +3756,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/fire-and-ice-pepper",
@@ -3723,7 +3803,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/fish-pepper",
@@ -3769,7 +3850,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/fresno-pepper",
@@ -3815,7 +3897,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/fushimi-pepper",
@@ -3861,7 +3944,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/ghost-pepper",
@@ -3907,7 +3991,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/goat-pepper",
@@ -3953,7 +4038,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/guajillo-pepper",
@@ -3999,7 +4085,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/guindilla-pepper",
@@ -4045,7 +4132,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/gypsy-pepper",
@@ -4091,7 +4179,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/habanada-pepper",
@@ -4137,7 +4226,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/habanero-pepper",
@@ -4183,7 +4273,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/hatch-peppers",
@@ -4229,7 +4320,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/hinkelhatz-pepper",
@@ -4275,7 +4367,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/holy-mole-pepper",
@@ -4321,7 +4414,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/hot-paper-lantern",
@@ -4367,7 +4461,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/hot-pops-yellow-pepper",
@@ -4413,7 +4508,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/hungarian-wax-pepper",
@@ -4459,7 +4555,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/inca-red-drop-pepper",
@@ -4505,7 +4602,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/infinity-pepper",
@@ -4551,7 +4649,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/italian-long-hot-peppers",
@@ -4597,7 +4696,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/jalafuego-pepper",
@@ -4643,7 +4743,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/jalapeno-peppers",
@@ -4689,7 +4790,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/japones-pepper",
@@ -4735,7 +4837,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/jimmy-nardello-pepper",
@@ -4781,7 +4884,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/jwala-pepper",
@@ -4827,7 +4931,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/kashmiri-chili",
@@ -4873,7 +4978,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/komodo-dragon-pepper",
@@ -4919,7 +5025,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/kraken-scorpion-pepper",
@@ -4965,7 +5072,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/lemon-drop-pepper",
@@ -5011,7 +5119,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/little-elf-pepper",
@@ -5057,7 +5166,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/loco-pepper",
@@ -5103,7 +5213,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/mad-hatter-pepper",
@@ -5149,7 +5260,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/madame-jeanette-pepper",
@@ -5195,7 +5307,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/malagueta-pepper",
@@ -5241,7 +5354,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/manzano-pepper",
@@ -5287,7 +5401,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/mariachi-pepper",
@@ -5333,7 +5448,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/medusa-pepper",
@@ -5379,7 +5495,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/melrose-pepper",
@@ -5425,7 +5542,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/mexibell-pepper",
@@ -5471,7 +5589,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/morita-pepper",
@@ -5517,7 +5636,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/mulato-pepper",
@@ -5563,7 +5683,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/naga-morich",
@@ -5609,7 +5730,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/naga-viper",
@@ -5655,7 +5777,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/numex-big-jim",
@@ -5701,7 +5824,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/numex-centennial",
@@ -5747,7 +5871,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/numex-pumpkin-spice",
@@ -5793,7 +5918,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/numex-twilight",
@@ -5839,7 +5965,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/padron-pepper",
@@ -5885,7 +6012,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pasilla-de-oaxaca",
@@ -5931,7 +6059,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pasilla-pepper",
@@ -5977,7 +6106,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/peach-habanero",
@@ -6023,7 +6153,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/peperone-di-senise",
@@ -6069,7 +6200,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/peppadew-pepper",
@@ -6115,7 +6247,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pepper-x",
@@ -6161,7 +6294,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pepperoncini",
@@ -6207,7 +6341,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pequin-pepper",
@@ -6253,7 +6388,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/peri-peri-pepper",
@@ -6299,7 +6435,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/peruvian-white-habanero",
@@ -6345,7 +6482,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/peter-pepper",
@@ -6391,7 +6529,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pimento-pepper",
@@ -6437,7 +6576,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/piquillo-peppers",
@@ -6483,7 +6623,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/poblano-peppers",
@@ -6529,7 +6670,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/prairie-fire-pepper",
@@ -6575,7 +6717,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pretty-in-purple-pepper",
@@ -6621,7 +6764,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/purple-beauty-pepper",
@@ -6667,7 +6811,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/purple-jalapeno-pepper",
@@ -6713,7 +6858,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/purple-tiger-pepper",
@@ -6759,7 +6905,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/purple-ufo-pepper",
@@ -6805,7 +6952,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/puya-pepper",
@@ -6851,7 +6999,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/red-savina-habanero",
@@ -6897,7 +7046,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/roatan-pumpkin-habanero",
@@ -6943,7 +7093,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/rocotillo-pepper",
@@ -6989,7 +7140,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/rocoto-pepper",
@@ -7035,7 +7187,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/rooster-spur-pepper",
@@ -7081,7 +7234,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/royal-black-pepper",
@@ -7127,7 +7281,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/sandia-pepper",
@@ -7173,7 +7328,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/sangria-pepper",
@@ -7219,7 +7375,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/santa-fe-grande-pepper",
@@ -7265,7 +7422,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/satans-kiss-pepper",
@@ -7311,7 +7469,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/scotch-bonnet-pepper",
@@ -7357,7 +7516,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/sedona-sun-pepper",
@@ -7403,7 +7563,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/serrano-peppers",
@@ -7449,7 +7610,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/shishito-pepper",
@@ -7495,7 +7657,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/siling-labuyo",
@@ -7541,7 +7704,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/sport-peppers",
@@ -7587,7 +7751,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/super-chili-pepper",
@@ -7633,7 +7798,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/tabasco-pepper",
@@ -7679,7 +7845,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/tangerine-dream-pepper",
@@ -7725,7 +7892,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/thai-dragon-pepper",
@@ -7771,7 +7939,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/thai-peppers",
@@ -7817,7 +7986,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/tien-tsin-pepper",
@@ -7863,7 +8033,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/7-pot-pepper",
@@ -7909,7 +8080,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/trinidad-moruga-scorpion",
@@ -7955,7 +8127,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/trinidad-perfume",
@@ -8001,7 +8174,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/trinidad-scorpion-butch-t",
@@ -8047,7 +8221,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/trinidad-scorpion-chocolate",
@@ -8093,7 +8268,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/urfa-biber",
@@ -8139,7 +8315,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/wiri-wiri-pepper",
@@ -8185,7 +8362,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/nora-pepper",
@@ -8231,7 +8409,8 @@
   },
   "heat_display": "headline",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/achiote-powder",
@@ -8258,7 +8437,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/alaea-salt",
@@ -8270,7 +8450,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/alligator-pepper",
@@ -8282,7 +8463,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/allspice",
@@ -8294,7 +8476,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "fruit/anardana",
@@ -8321,7 +8504,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/angelica",
@@ -8333,7 +8517,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/anglesey-sea-salt",
@@ -8360,7 +8545,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/anise-seed",
@@ -8387,7 +8573,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/annatto-seeds",
@@ -8414,7 +8601,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/apple-mint-the-fruity-mint",
@@ -8441,7 +8629,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/asafoetida",
@@ -8468,7 +8657,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "fruit/barberry",
@@ -8480,7 +8670,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/basil",
@@ -8507,7 +8698,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/bay-leaves",
@@ -8519,7 +8711,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/bergamot",
@@ -8531,7 +8724,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/black-cardamom",
@@ -8558,7 +8752,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "allium/black-garlic",
@@ -8585,7 +8780,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/black-lava-salt",
@@ -8612,7 +8808,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/black-mustard-seeds",
@@ -8639,7 +8836,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "peppercorn/black-pepper",
@@ -8666,7 +8864,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/black-salt",
@@ -8693,7 +8892,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/black-sesame-seeds",
@@ -8720,7 +8920,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/borage",
@@ -8747,7 +8948,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/bronze-fennel",
@@ -8774,7 +8976,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/brown-mustard-seeds",
@@ -8801,7 +9004,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/caraway-seeds",
@@ -8813,7 +9017,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/cardamom",
@@ -8840,7 +9045,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/carom-seeds",
@@ -8852,7 +9058,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/cassia-buds",
@@ -8879,7 +9086,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/cassia-cinnamon",
@@ -8891,7 +9099,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "fruit/cedar-berries",
@@ -8903,7 +9112,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "other/celery-flakes",
@@ -8930,7 +9140,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/celery-leaves",
@@ -8942,7 +9153,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "seed/celery-powder",
@@ -8954,7 +9166,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "seed/celery-seeds",
@@ -8981,7 +9194,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/celtic-sea-salt",
@@ -8993,7 +9207,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/ceylon-cinnamon",
@@ -9005,7 +9220,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/chervil",
@@ -9017,7 +9233,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "capsicum/chipotle-powder",
@@ -9067,7 +9284,8 @@
     ]
    }
   ],
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "allium/chives",
@@ -9094,7 +9312,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/chocolate-mint",
@@ -9121,7 +9340,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/cilantro",
@@ -9148,7 +9368,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/cinnamon-basil",
@@ -9160,7 +9381,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/cinnamon",
@@ -9187,7 +9409,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/cloves",
@@ -9214,7 +9437,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/coriander",
@@ -9241,7 +9465,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/costmary",
@@ -9268,7 +9493,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "peppercorn/cubeb-pepper",
@@ -9295,7 +9521,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/culantro",
@@ -9322,7 +9549,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/cumin",
@@ -9349,7 +9577,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/curing-salt",
@@ -9361,7 +9590,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/curry-leaves",
@@ -9388,7 +9618,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/dill",
@@ -9400,7 +9631,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/epazote",
@@ -9427,7 +9659,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "flower/fennel-pollen",
@@ -9454,7 +9687,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/fennel-seed",
@@ -9481,7 +9715,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/fenugreek",
@@ -9508,7 +9743,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "root/fingerroot",
@@ -9535,7 +9771,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/fleur-de-sel",
@@ -9547,7 +9784,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "root/galangal",
@@ -9559,7 +9797,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "allium/garlic-chives",
@@ -9586,7 +9825,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "allium/garlic-powder",
@@ -9598,7 +9838,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/garlic-salt",
@@ -9610,7 +9851,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "allium/garlic-scapes",
@@ -9622,7 +9864,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "allium/garlic",
@@ -9649,7 +9892,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/genovese-basil",
@@ -9676,7 +9920,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/ginger-mint",
@@ -9703,7 +9948,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "root/ginger",
@@ -9730,7 +9976,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/gochugaru",
@@ -9791,7 +10038,8 @@
     ]
    }
   ],
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/grains-of-paradise",
@@ -9803,7 +10051,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/green-peppercorns",
@@ -9830,7 +10079,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/gumbo-file-powder",
@@ -9857,7 +10107,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/hawaiian-sea-salt",
@@ -9869,7 +10120,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/himalayan-salt",
@@ -9881,7 +10133,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/holy-basil",
@@ -9908,7 +10161,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "root/horseradish-powder",
@@ -9935,7 +10189,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "root/horseradish",
@@ -9962,7 +10217,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/houttuynia-cordata-the-fish-herb",
@@ -9989,7 +10245,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/huacatay",
@@ -10001,7 +10258,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/hyssop",
@@ -10028,7 +10286,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "fruit/juniper-berries",
@@ -10040,7 +10299,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/kaffir-lime-leaves",
@@ -10052,7 +10312,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/kampot-pepper",
@@ -10079,7 +10340,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/kasuri-methi",
@@ -10106,7 +10368,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "fruit/kokum",
@@ -10118,7 +10381,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/korean-mint",
@@ -10130,7 +10394,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/korintje-cinnamon",
@@ -10157,7 +10422,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/kosher-salt",
@@ -10169,7 +10435,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/lampong-pepper",
@@ -10196,7 +10463,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "flower/lavender",
@@ -10223,7 +10491,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/lemon-balm",
@@ -10235,7 +10504,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/lemon-basil",
@@ -10262,7 +10532,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/lemon-myrtle",
@@ -10289,7 +10560,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/lemon-thyme",
@@ -10301,7 +10573,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/lemon-verbena",
@@ -10313,7 +10586,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/lemongrass",
@@ -10340,7 +10614,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "peppercorn/long-pepper",
@@ -10367,7 +10642,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "fruit/loomi",
@@ -10394,7 +10670,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/lovage",
@@ -10406,7 +10683,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/mace",
@@ -10433,7 +10711,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/mahlab",
@@ -10460,7 +10739,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "peppercorn/malabar-pepper",
@@ -10487,7 +10767,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/maldon-sea-salt",
@@ -10514,7 +10795,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "fruit/mango-powder",
@@ -10541,7 +10823,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/marjoram",
@@ -10568,7 +10851,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
@@ -10595,7 +10879,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/mint",
@@ -10607,7 +10892,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "other/monosodium-glutamate",
@@ -10634,7 +10920,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/moroccan-mint",
@@ -10661,7 +10948,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/mustard-powder",
@@ -10688,7 +10976,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/nigella-seeds",
@@ -10715,7 +11004,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/nutmeg",
@@ -10727,7 +11017,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "allium/onion-powder",
@@ -10739,7 +11030,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/onion-salt",
@@ -10751,7 +11043,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/orange-mint",
@@ -10778,7 +11071,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/oregano",
@@ -10805,7 +11099,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "root/orris-root",
@@ -10832,7 +11127,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/paprika",
@@ -10882,7 +11178,8 @@
     ]
    }
   ],
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/parsley",
@@ -10894,7 +11191,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/peppermint",
@@ -10906,7 +11204,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/pickling-salt",
@@ -10918,7 +11217,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/pineapple-sage",
@@ -10930,7 +11230,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/pink-pepper",
@@ -10957,7 +11258,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/poppy-seeds",
@@ -10984,7 +11286,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/red-pepper-flakes",
@@ -10996,7 +11299,8 @@
   "heat_shu": null,
   "heat_display": "no_sourced_figure",
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/rock-salt",
@@ -11008,7 +11312,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "flower/rose-petals",
@@ -11020,7 +11325,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/rosemary",
@@ -11047,7 +11353,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "flower/safflower",
@@ -11074,7 +11381,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "flower/saffron",
@@ -11086,7 +11394,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/sage",
@@ -11113,7 +11422,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/saigon-cinnamon",
@@ -11125,7 +11435,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/salad-burnet",
@@ -11137,7 +11448,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "root/sand-ginger",
@@ -11164,7 +11476,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "peppercorn/sansho-pepper",
@@ -11191,7 +11504,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/sassafras",
@@ -11203,7 +11517,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/saw-leaf",
@@ -11215,7 +11530,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "salt/sea-salt",
@@ -11227,7 +11543,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "seed/sesame-seeds",
@@ -11254,7 +11571,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/shiso",
@@ -11266,7 +11584,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "capsicum/smoked-paprika",
@@ -11293,7 +11612,8 @@
   "heat_shu": null,
   "heat_display": "no_sourced_figure",
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/smoked-sea-salt",
@@ -11320,7 +11640,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/sorrel",
@@ -11347,7 +11668,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "other/soy-sauce-powder",
@@ -11374,7 +11696,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/spearmint",
@@ -11401,7 +11724,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/star-anise",
@@ -11413,7 +11737,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/sumac",
@@ -11440,7 +11765,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/summer-savory",
@@ -11452,7 +11778,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/sweet-cicely",
@@ -11479,7 +11806,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/sweet-woodruff",
@@ -11491,7 +11819,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/szechuan-pepper",
@@ -11518,7 +11847,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/table-salt",
@@ -11530,7 +11860,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/tarragon",
@@ -11542,7 +11873,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/tellicherry-pepper",
@@ -11569,7 +11901,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/thai-basil",
@@ -11596,7 +11929,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "spice/thai-cardamom",
@@ -11608,7 +11942,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "herb/thyme",
@@ -11635,7 +11970,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "peppercorn/timut-pepper",
@@ -11662,7 +11998,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "salt/truffle-salt",
@@ -11674,7 +12011,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "root/turmeric",
@@ -11686,7 +12024,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "other/vanilla-sugar",
@@ -11698,7 +12037,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "spice/vanilla",
@@ -11725,7 +12065,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "other/vinegar-powder",
@@ -11737,7 +12078,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "root/wasabi",
@@ -11764,7 +12106,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/watermint",
@@ -11791,7 +12134,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "seed/wattleseed",
@@ -11803,7 +12147,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "peppercorn/white-peppercorns",
@@ -11830,7 +12175,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "allium/wild-garlic",
@@ -11857,7 +12203,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "herb/winter-savory",
@@ -11869,7 +12216,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "seed/yellow-mustard-seeds",
@@ -11896,7 +12244,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "root/zedoary",
@@ -11923,7 +12272,232 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "sweetener/cane-sugar",
+  "sourced_word_counts": {
+   "Sweet": 1,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 0,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 0
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "acid/cider-vinegar",
+  "sourced_word_counts": {
+   "Sweet": 0,
+   "Fruity": 2,
+   "Bright": 0,
+   "Sour": 2,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 0
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "acid/distilled-vinegar",
+  "sourced_word_counts": {
+   "Sweet": 0,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 1,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 2
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "oil/extra-virgin-olive-oil",
+  "sourced_word_counts": {
+   "Sweet": 0,
+   "Fruity": 1,
+   "Bright": 0,
+   "Sour": 0,
+   "Green": 1,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 1,
+   "Pungent": 1
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "acid/lime-juice",
+  "sourced_word_counts": {
+   "Sweet": 0,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 2,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 0
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "oil/neutral-oil",
+  "sourced_word_counts": {
+   "Sweet": 0,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 0,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 0
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": true
+ },
+ {
+  "subject": "allium/onion",
+  "sourced_word_counts": {
+   "Sweet": 1,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 0,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 1
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
+ },
+ {
+  "subject": "paste/tomato-paste",
+  "sourced_word_counts": {
+   "Sweet": 1,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 1,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 0,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 0
+  },
+  "editorial_tag_counts": null,
+  "editorial_scores": null,
+  "editorial_scores_label": null,
+  "editorial_scores_source": null,
+  "heat_shu": null,
+  "heat_display": null,
+  "heat_claims": null,
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/aji-amarillo#powder",
@@ -11950,7 +12524,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/ancho-pepper#powder",
@@ -11977,7 +12552,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/bell-pepper#powder",
@@ -11989,7 +12565,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet"
+  "empty_state": "No sourced flavor notes yet",
+  "neutral": false
  },
  {
   "subject": "capsicum/cayenne-pepper#powder",
@@ -12016,7 +12593,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/chile-de-arbol#powder",
@@ -12043,7 +12621,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/guajillo-pepper#powder",
@@ -12070,7 +12649,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/habanero-pepper#powder",
@@ -12097,7 +12677,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/jalapeno-peppers#powder",
@@ -12124,7 +12705,8 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  },
  {
   "subject": "capsicum/pasilla-pepper#powder",
@@ -12151,6 +12733,7 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": null
+  "empty_state": null,
+  "neutral": false
  }
 ]

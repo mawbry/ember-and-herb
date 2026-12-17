@@ -1,0 +1,20 @@
+id: oil/neutral-oil
+name: Neutral oil (canola or vegetable)
+aliases: [canola oil, vegetable oil, neutral oil]
+kind: oil
+hot_sauce_lab_id: null
+spiceography_slug: vegetable-oil
+neutral: true
+words:
+  - word: neutral
+    quote: "The neutral taste and light texture let other ingredients shine through."
+    source: canola-council
+  - word: neutral
+    quote: "Vegetable oil is formulated to have a neutral flavor, which means that you are not supposed to taste the oil at all."
+    source: sp-vegetable-oil
+held: []
+note: >-
+  "Neutral" maps to no direction. The row is marked neutral, so the bench says
+  it dilutes the mix and adds no flavor direction, instead of "no data yet".
+  Grapeseed and other refined oils would need their own sources before they
+  join this row.

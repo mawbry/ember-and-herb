@@ -1,0 +1,25 @@
+id: oil/extra-virgin-olive-oil
+name: Extra-virgin olive oil
+aliases: [EVOO, olive oil]
+kind: oil
+hot_sauce_lab_id: null
+spiceography_slug: extra-virgin-olive-oil
+neutral: false
+words:
+  - word: fruity
+    quote: "Fruity Set of olfactory sensations characteristic of the oil which depends on the variety and comes from sound, fresh olives"
+    source: ioc-sensory
+  - word: bitter
+    quote: "Bitter Characteristic primary taste of oil obtained from green olives or olives turning colour."
+    source: ioc-sensory
+  - word: pungent
+    quote: "Pungent Biting tactile sensation characteristic of oils produced at the start of the crop year"
+    source: ioc-sensory
+  - word: herbaceous
+    quote: "Depending on the type of olive used, the extra virgin oil can have a herbaceous flavor with notes of fruit and pepper."
+    source: sp-extra-virgin-olive-oil
+held: []
+note: >-
+  The IOC method defines fruity, bitter and pungent as the positive attributes
+  tasters score in virgin olive oil. How strong each is varies by oil, and the
+  bench only counts that the note exists.
