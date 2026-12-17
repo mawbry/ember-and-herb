@@ -277,7 +277,7 @@ const hideTip = () => { tooltip().hidden = true; };
 function tipFor(series, d, cell) {
   const head = series === "words"
     ? el("div", {}, el("strong", { text: d }), ` · ${fmtPct(cell.v)} of the mix has a sourced ${d.toLowerCase()} note`)
-    : el("div", {}, el("strong", { text: d }), ` · ${cell.v.toFixed(1)} / 10 `, el("span", { class: "t-sub", text: "editorial estimate" }));
+    : el("div", {}, el("strong", { text: d }), ` · ${cell.v.toFixed(1)} / 10`);
   if (!cell.from.length) return el("div", {}, head, el("div", { class: "t-sub", text: "Nothing in the mix points here." }));
   const list = el("ul", {}, cell.from.sort((a, b) => b.share - a.share).slice(0, 6).map((f) => el("li", {},
     `${f.name} (${fmtPct(f.share)})`,
@@ -295,7 +295,7 @@ function renderBars(series, data, max) {
     const label = series === "words" ? fmtPct(cell.v) : cell.v.toFixed(1);
     const row = el("div", {
       class: `bar-row${cell.v ? "" : " zero"}`, tabindex: "0",
-      "aria-label": series === "words" ? `${d}: ${label} of the mix has a sourced note` : `${d}: ${label} out of 10, editorial estimate`,
+      "aria-label": series === "words" ? `${d}: ${label} of the mix has a sourced note` : `${d}: ${label} out of 10`,
       onmouseenter: (e) => showTip(e, tipFor(series, d, cell)), onmouseleave: hideTip,
       onfocus: (e) => showTip(e, tipFor(series, d, cell)), onblur: hideTip,
     },
@@ -329,7 +329,7 @@ function renderCoverage(c) {
 function renderTable(c) {
   const tv = $("#table-view");
   fill(tv, el("table", {},
-    el("thead", {}, el("tr", {}, el("th", { text: "Direction" }), el("th", { text: "Sourced notes (share of mix)" }), el("th", { text: "Pepper score (0–10, estimate)" }), el("th", { text: "From" }))),
+    el("thead", {}, el("tr", {}, el("th", { text: "Direction" }), el("th", { text: "Sourced notes (share of mix)" }), el("th", { text: "Pepper score (0–10)" }), el("th", { text: "From" }))),
     el("tbody", {}, DIRS.map((d) => {
       const names = [...new Set([...c.words[d].from, ...c.scores[d].from].map((f) => f.name))];
       return el("tr", {},
