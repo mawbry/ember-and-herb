@@ -1,0 +1,15 @@
+id: sweetener/cane-sugar
+name: Cane sugar
+aliases: [sugar, white sugar, granulated sugar]
+kind: sweetener
+hot_sauce_lab_id: cane-sugar
+spiceography_slug: cane-sugar
+neutral: false
+words:
+  - word: sweetness
+    quote: "It has been processed to remove anything that would add a flavor aside from sweetness."
+    source: sp-cane-sugar
+held: []
+note: >-
+  The only source is your own SPICEography page, not yet reviewed. It's hard
+  to get wrong, but an outside source would be easy to add.

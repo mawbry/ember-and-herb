@@ -96,6 +96,18 @@
   "found_in": "spiceography:harissa-powder"
  },
  {
+  "id": "src-069a532171",
+  "title": "Apple Cider Vinegar: A Flavorful Potential Superfood",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/apple-cider-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:cider-vinegar.yaml"
+ },
+ {
   "id": "src-075f69925c",
   "title": "Blue Fenugreek (Trigonella caerulea Desr. ex Lam.), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -346,6 +358,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:aji-amarillo-powder"
+ },
+ {
+  "id": "src-14ea689549",
+  "title": "Extra Virgin Olive Oil: A Healthy Kitchen Staple",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/extra-virgin-olive-oil/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:extra-virgin-olive-oil.yaml"
  },
  {
   "id": "src-157be012df",
@@ -1848,6 +1872,18 @@
   "found_in": "spiceography:paprika"
  },
  {
+  "id": "src-5a1c34c84b",
+  "title": "Advice about Vinegar (Martha Zepp, updated 8 Jul 2026)",
+  "publisher": "Penn State Extension",
+  "url": "https://extension.psu.edu/advice-about-vinegar",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page, all rights reserved; facts and a short quote only",
+  "found_in": "bases:cider-vinegar.yaml"
+ },
+ {
   "id": "src-5a1f78b714",
   "title": "The Dark Pigment in the Sesame (Sesamum indicum L.) Seed Coat: Isolation, Characterization, and Its Potential Precursors (Dossou et al., 28 Feb 2022)",
   "publisher": "Frontiers in Nutrition 9:858673",
@@ -2494,6 +2530,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:celery-flakes"
+ },
+ {
+  "id": "src-77cdd83667",
+  "title": "Citrus aurantiifolia (PROSEA), Ravie Sethpakdee",
+  "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
+  "url": "https://plantuse.plantnet.org/en/Citrus_aurantiifolia_(PROSEA)",
+  "kind": "reference",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "cc_unconfirmed",
+  "license_note": "Pl@ntUse says Creative Commons; version not confirmed (same open item as the Spice Lab)",
+  "found_in": "bases:lime-juice.yaml"
  },
  {
   "id": "src-77fd6326d7",
@@ -3192,6 +3240,18 @@
   "found_in": "spiceography:lemon-myrtle"
  },
  {
+  "id": "src-9a9c4961e4",
+  "title": "Vegetable Oil: Neutral And Versatile",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/vegetable-oil/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:neutral-oil.yaml"
+ },
+ {
   "id": "src-9ab5f6c1a1",
   "title": "Assessment report on Mentha x piperita L., folium and aetheroleum, Revision 1",
   "publisher": "European Medicines Agency, Committee on Herbal Medicinal Products",
@@ -3264,6 +3324,18 @@
   "found_in": "spiceography:cubeb-pepper"
  },
  {
+  "id": "src-9d5b322d97",
+  "title": "Onion - Food Source Information (Cavazos, Matthews, Lauterbach, Cramer, Desch & Sorrell; reviewed by Griffin Carpenter)",
+  "publisher": "Colorado State University, College of Health and Human Sciences",
+  "url": "https://www.chhs.colostate.edu/fsi/food-articles/produce/onion/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Page says all rights reserved; facts and a short quote only",
+  "found_in": "bases:onion.yaml"
+ },
+ {
   "id": "src-9d711738c9",
   "title": "Simply Organic Italian Seasoning, 0.95 oz: ingredients",
   "publisher": "Giant Food Stores (retailer product listing)",
@@ -3286,6 +3358,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:shichimi-togarashi"
+ },
+ {
+  "id": "src-9da6f8070e",
+  "title": "Fruit and Vegetable Guide Series: Limes (Melanie Jewkes, 21 Jul 2023)",
+  "publisher": "Utah State University Extension",
+  "url": "https://extension.usu.edu/nutrition/research/limes.php",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:lime-juice.yaml"
  },
  {
   "id": "src-9e2facc9e5",
@@ -3430,6 +3514,18 @@
   "license": "cc_unconfirmed",
   "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
   "found_in": "spiceography:galangal"
+ },
+ {
+  "id": "src-a382b59473",
+  "title": "Canola oil",
+  "publisher": "Canola Council of Canada",
+  "url": "https://canolacouncil.org/about-canola/oil/",
+  "kind": "industry",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Industry body, all rights reserved; facts and a short quote only",
+  "found_in": "bases:neutral-oil.yaml"
  },
  {
   "id": "src-a3abe978b2",
@@ -3706,6 +3802,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:loomi"
+ },
+ {
+  "id": "src-af56897f06",
+  "title": "White Vinegar: The Most Versatile Vinegar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/white-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:distilled-vinegar.yaml"
  },
  {
   "id": "src-afa55c9340",
@@ -4510,6 +4618,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:holy-basil"
+ },
+ {
+  "id": "src-cebfc27554",
+  "title": "Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, COI/T.20/Doc. No 15/Rev. 11 (June 2024), section 4.3",
+  "publisher": "International Olive Council",
+  "url": "https://internationaloliveoil.org/wp-content/uploads/2024/07/III-2.2.COI-T20-Doc.-15-REV-11-2024_EN.pdf",
+  "kind": "standard",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No copyright notice on the document; defined attribute names used as facts with credit",
+  "found_in": "bases:extra-virgin-olive-oil.yaml"
  },
  {
   "id": "src-cec1d63c61",
@@ -5424,6 +5544,18 @@
   "found_in": "spiceography:sage"
  },
  {
+  "id": "src-ee613d3a26",
+  "title": "Non-Destructive Quality Assessment of Tomato Paste by Using Portable Mid-Infrared Spectroscopy and Multivariate Analysis (Aykas, Rodrigues Borba & Rodriguez-Saona, Foods 9(9):1300, 2020, doi:10.3390/foods9091300)",
+  "publisher": "Foods (MDPI), via PubMed Central",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7554908",
+  "kind": "peer-reviewed",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "cc_by",
+  "license_note": "CC BY 4.0, checked on the article page",
+  "found_in": "bases:tomato-paste.yaml"
+ },
+ {
   "id": "src-eeb96241a5",
   "title": "Black garlic",
   "publisher": "South China Morning Post",
@@ -5614,6 +5746,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:jalapeno-powder"
+ },
+ {
+  "id": "src-f788d370ad",
+  "title": "Cane Sugar: The Original Sugar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/cane-sugar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:cane-sugar.yaml"
  },
  {
   "id": "src-f79bfdcf8c",

@@ -197,5 +197,20 @@
   "tangerine-dream-pepper",
   "tien-tsin-pepper",
   "trinidad-scorpion-chocolate"
+ ],
+ "base_words_held_for_review": [
+  {
+   "subject": "acid/lime-juice",
+   "direction": "Bright",
+   "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
+  },
+  {
+   "subject": "paste/tomato-paste",
+   "direction": "Savory",
+   "word": "meaty",
+   "quote": "Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates",
+   "source": "umami-info-tomato",
+   "reason": "This describes fresh tomatoes, not paste. Most cooks would expect paste to read savory, but I didn't find a source that says so about paste itself. Your call whether a tomato source is close enough."
+  }
  ]
 }

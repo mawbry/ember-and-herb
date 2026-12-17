@@ -126,6 +126,18 @@ def main():
             row["scoreSource"] = "hand_set" if src == "hand_set" else "formula_locked"
         if p.get("empty_state"):
             row["empty"] = p["empty_state"]
+        if p.get("neutral"):
+            row["neutral"] = True
+        if site == "ember-and-herb":
+            # Bases are authored here, so the bench credits their word sources directly.
+            seen, cred = set(), []
+            for w in words:
+                if w["subject"] == iid and w["layer"] == "sourced":
+                    for sid in w["source_ids"]:
+                        if sid not in seen and sid in sources:
+                            seen.add(sid)
+                            cred.append({"publisher": sources[sid]["publisher"], "url": sources[sid]["url"]})
+            row["credit"] = cred
         if parent:
             row["parent"] = parent
         rows.append(row)

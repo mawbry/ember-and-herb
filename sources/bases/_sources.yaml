@@ -1,0 +1,95 @@
+# Sources shared by the base files. Each base cites these by id.
+# license: owned | cc_by | facts_only | cc_unconfirmed | public_domain_us_gov
+# Checked 17 Dec 2026. "facts_only" = no open license found: we keep the fact
+# and one short attributed quote, never longer text.
+psu-vinegar:
+  title: "Advice about Vinegar (Martha Zepp, updated 8 Jul 2026)"
+  publisher: "Penn State Extension"
+  url: "https://extension.psu.edu/advice-about-vinegar"
+  kind: extension
+  license: facts_only
+  license_note: "University extension page, all rights reserved; facts and a short quote only"
+csu-onion:
+  title: "Onion - Food Source Information (Cavazos, Matthews, Lauterbach, Cramer, Desch & Sorrell; reviewed by Griffin Carpenter)"
+  publisher: "Colorado State University, College of Health and Human Sciences"
+  url: "https://www.chhs.colostate.edu/fsi/food-articles/produce/onion/"
+  kind: extension
+  license: facts_only
+  license_note: "Page says all rights reserved; facts and a short quote only"
+usu-limes:
+  title: "Fruit and Vegetable Guide Series: Limes (Melanie Jewkes, 21 Jul 2023)"
+  publisher: "Utah State University Extension"
+  url: "https://extension.usu.edu/nutrition/research/limes.php"
+  kind: extension
+  license: facts_only
+  license_note: "University extension page; facts and a short quote only"
+prosea-lime:
+  title: "Citrus aurantiifolia (PROSEA), Ravie Sethpakdee"
+  publisher: "Plant Resources of South-East Asia, via Pl@ntUse"
+  url: "https://plantuse.plantnet.org/en/Citrus_aurantiifolia_(PROSEA)"
+  kind: reference
+  license: cc_unconfirmed
+  license_note: "Pl@ntUse says Creative Commons; version not confirmed (same open item as the Spice Lab)"
+ioc-sensory:
+  title: "Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, COI/T.20/Doc. No 15/Rev. 11 (June 2024), section 4.3"
+  publisher: "International Olive Council"
+  url: "https://internationaloliveoil.org/wp-content/uploads/2024/07/III-2.2.COI-T20-Doc.-15-REV-11-2024_EN.pdf"
+  kind: standard
+  license: facts_only
+  license_note: "No copyright notice on the document; defined attribute names used as facts with credit"
+canola-council:
+  title: "Canola oil"
+  publisher: "Canola Council of Canada"
+  url: "https://canolacouncil.org/about-canola/oil/"
+  kind: industry
+  license: facts_only
+  license_note: "Industry body, all rights reserved; facts and a short quote only"
+foods-2020-tomato-paste:
+  title: "Non-Destructive Quality Assessment of Tomato Paste by Using Portable Mid-Infrared Spectroscopy and Multivariate Analysis (Aykas, Rodrigues Borba & Rodriguez-Saona, Foods 9(9):1300, 2020, doi:10.3390/foods9091300)"
+  publisher: "Foods (MDPI), via PubMed Central"
+  url: "https://pmc.ncbi.nlm.nih.gov/articles/PMC7554908"
+  kind: peer-reviewed
+  license: cc_by
+  license_note: "CC BY 4.0, checked on the article page"
+umami-info-tomato:
+  title: "Tomato"
+  publisher: "Umami Information Center"
+  url: "https://www.umamiinfo.com/richfood/foodstuff/tomato.php"
+  kind: reference
+  license: facts_only
+  license_note: "Copyright claimed by the center; facts and a short quote only"
+sp-white-vinegar:
+  title: "White Vinegar: The Most Versatile Vinegar"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/white-vinegar/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site; page not yet through the SPICEography content review"
+sp-apple-cider-vinegar:
+  title: "Apple Cider Vinegar: A Flavorful Potential Superfood"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/apple-cider-vinegar/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site; page not yet through the SPICEography content review"
+sp-extra-virgin-olive-oil:
+  title: "Extra Virgin Olive Oil: A Healthy Kitchen Staple"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/extra-virgin-olive-oil/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site; page not yet through the SPICEography content review"
+sp-vegetable-oil:
+  title: "Vegetable Oil: Neutral And Versatile"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/vegetable-oil/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site; page not yet through the SPICEography content review"
+sp-cane-sugar:
+  title: "Cane Sugar: The Original Sugar"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/cane-sugar/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site; page not yet through the SPICEography content review"

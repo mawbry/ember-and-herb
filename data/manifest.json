@@ -1,6 +1,15 @@
 {
- "built": "2026-12-15",
+ "built": "2026-12-17",
  "inputs": {
+  "bases:_sources.yaml": "6e312c0c9161fcd857eab81707b5737482c31cc0c750ed1537e0cf4bf9cc574d",
+  "bases:cane-sugar.yaml": "221bc7bd8039df0b699d9b3d314e2c759048e0acce9791d3fbaa4f457485cf70",
+  "bases:cider-vinegar.yaml": "f47cbae9559b3cbd38bcff591db74ef72366370f26c4f8a9aaaa1b64bf526e9d",
+  "bases:distilled-vinegar.yaml": "d65bb0a723f5d7af4c039a22fdf8e631d9f0e61f62a32c20c04ebd5d909dfc50",
+  "bases:extra-virgin-olive-oil.yaml": "5bae5e9301b1f2c738ea402aa72dd4ca4efab8fad8b7985cb46ec0a656132b6c",
+  "bases:lime-juice.yaml": "df9cfc5b9a495abfce7ac6baa2636351da0768c16fec92d9fc54df4c9ddd11e4",
+  "bases:neutral-oil.yaml": "6da6fe304aadcd8018311c78258d18b22fbc619d6f30abdee86fec9ce0694cc8",
+  "bases:onion.yaml": "6c33924217c989345dda7dfeb7696166110df0ab2d568ad568a2494dc212191f",
+  "bases:tomato-paste.yaml": "ad2cd7ab638a90db67da98b6e1c0bdbedc9167164922c8393ae16dd25a9b29bf",
   "pepperscale:build_spine.py": "923c4b7788f98b9d0d99097d12ce61f44e8737fcb47d8a0515fd067eab51ce0f",
   "pepperscale:pairing peppers.json": "a72513b8a3b6f1ad40b4f7bf104d8dc02cdc135037676700828a00da2cf9cf81",
   "pepperscale:peppers.json": "5fa3972899a95b3f58a1860b7d6c3bba5a6aa53867faf042ca7def4f5c0f10bc",
@@ -424,17 +433,17 @@
   "spiceography:potency/zedoary.json": "2237e836999339fae74029b44364c4450c25018fcd60468648edc3261e85ca8e"
  },
  "counts": {
-  "ingredients": 350,
+  "ingredients": 358,
   "claims": 725,
   "aroma_groups": 179,
-  "flavor_words": 754,
+  "flavor_words": 773,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
   "crosswalk": 9,
   "formulas": 158,
   "pairings": 521,
-  "flavor_profiles": 359,
-  "sources": 490
+  "flavor_profiles": 367,
+  "sources": 502
  }
 }

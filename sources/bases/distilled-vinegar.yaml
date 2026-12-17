@@ -1,0 +1,22 @@
+id: acid/distilled-vinegar
+name: Distilled white vinegar
+aliases: [white vinegar, distilled vinegar, white distilled vinegar]
+kind: acid
+hot_sauce_lab_id: distilled-vinegar
+spiceography_slug: white-vinegar
+neutral: false
+words:
+  - word: sharp
+    quote: "Distilled white vinegar is a clear, colorless liquid derived from grain alcohol that has a sharp, pungent flavor."
+    source: psu-vinegar
+  - word: pungent
+    quote: "Distilled white vinegar is a clear, colorless liquid derived from grain alcohol that has a sharp, pungent flavor."
+    source: psu-vinegar
+  - word: acidic
+    quote: "Its flavor is acidic, with no other added flavors."
+    source: sp-white-vinegar
+held: []
+note: >-
+  "Sharp" and "pungent" both map to Pungent (non-capsaicin bite), so the
+  vinegar shows up in the bench's bite note, not in heat. Sour comes only from
+  the SPICEography page, which hasn't been through content review yet.

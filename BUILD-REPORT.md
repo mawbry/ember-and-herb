@@ -45,3 +45,13 @@ If the PepperScale folder on Matt's Mac has changes that aren't pushed, they are
 - **3 ckbk component lists without amounts** (two dukkah versions and one ras el hanout, via the Oxford Companion) are kept but marked not Pro-eligible until ckbk's terms are known.
 - **License classes in `sources.json` are pattern-based:** owned, CC BY typical (article not checked), CC unconfirmed (Pl@ntUse), facts only, US government, unknown (ckbk). 363 sources fall to "facts only (assumed, not checked)". That suits facts and short attributed quotes, but it is not a per-source license review.
 - **Not imported:** 99 SPICEography potency files belong to blend and regional pages, not specimens. PepperScale grow data, popularity data and the hand-copied tool lists are also left out. The audit lists 9 places where the tool lists drift from the spine. Those still need fixing in PepperScale.
+
+## Bases pilot (17 Dec 2026)
+
+Matt chose a pilot of 8 hand-authored bases in `sources/bases/`: distilled white vinegar, apple cider vinegar, lime juice, extra-virgin olive oil, neutral oil (canola or vegetable), tomato paste, onion and cane sugar. They add 8 ingredients, 19 sourced flavor words and 12 sources. Nothing from PepperScale or SPICEography changed.
+
+- **Sourced words only.** No 0-10 scores and no SHU. Validation fails on any base score or claim, on a base source outside the paid-use license classes, and on any mention of pH, acidity, shelf life, canning or safety in a base file.
+- **Neutral oil** is marked `neutral`, because the Canola Council and SPICEography both call it neutral. The bench shows it as "adds no flavor direction" instead of "no data yet".
+- **Held for Matt:** tomato paste's Savory note (the only source is about fresh tomatoes) and lime juice's Bright note (no source says so in words).
+- **Unreviewed owned pages:** five words come from SPICEography pages that haven't been through the content review (white vinegar, apple cider vinegar, extra-virgin olive oil, vegetable oil, cane sugar). Cane sugar's only note comes from one of them.
+- **Licenses:** the tomato paste article is CC BY 4.0, checked on the page. The lime PROSEA entry has the same unconfirmed Pl@ntUse license as the Spice Lab. The rest are facts only, with one short quote each.
