@@ -8,5 +8,8 @@
   "assets": {
     "directory": "./public",
     "not_found_handling": "single-page-application"
-  }
+  },
+  // Lets Cloudflare build a preview for each branch and pull request
+  // (`npx wrangler preview`). Cloudflare requires this block; it can be empty.
+  "previews": {}
 }
