@@ -52,7 +52,7 @@ import yaml
 # Flavor directions
 # ---------------------------------------------------------------------------
 DIRECTIONS = ["Sweet", "Fruity", "Bright", "Sour", "Green", "Floral", "Warm",
-              "Cooling", "Earthy", "Savory", "Smoky", "Salty", "Bitter", "Pungent"]
+              "Cooling", "Earthy", "Savory", "Rich", "Smoky", "Salty", "Bitter", "Pungent"]
 
 # Word -> direction dictionary. Adapted from the Spice Lab's TERM_AXES
 # (spiceography src/lib/lab.ts) with these changes for the 14 directions:
@@ -63,6 +63,7 @@ DIRECTIONS = ["Sweet", "Fruity", "Bright", "Sour", "Green", "Floral", "Warm",
 #   - capsaicin heat words (hot, heat, fiery, burn) never count in Pungent
 #   - added 18 Dec 2026 (Matt): "tang" (tanginess) -> Sour, "sugar" (burnt-sugar) -> Sweet,
 #     "nutlike"/"barrel" -> Earthy; "burnt" no longer counts as capsaicin heat
+#   - Rich added 18 Dec 2026 as a 15th direction (Matt): creamy, rich, milky, buttery
 TERM_DIRECTIONS = [
     (r"^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry)", ["Warm"]),
     (r"(citrus|lemon|lime|orange|zest|bright|bergamot|grapefruit|tangerine)", ["Bright"]),
@@ -73,6 +74,7 @@ TERM_DIRECTIONS = [
     (r"(cool|cold|mint|menthol|camphor|eucalypt)", ["Cooling"]),
     (r"(earth|musk|\bmusty\b|woody|nutty|toast|roast|mushroom|leather|tobacco|malty|fetid|fecal|mold|ferment|nutlike|nut-like|barrel)", ["Earthy"]),
     (r"(savory|savoury|umami|meaty|brothy|fish|glutamate)", ["Savory"]),
+    (r"(creamy|\brich\b|richness|milky|buttery|\bbutter\b)", ["Rich"]),
     (r"(smok|charred|campfire|tarry)", ["Smoky"]),
     (r"(salt|briny|mineral)", ["Salty"]),
     (r"(sour|tart|tang|acid|vinegar)", ["Sour"]),

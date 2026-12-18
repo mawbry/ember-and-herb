@@ -5580,6 +5580,18 @@
   "found_in": "spiceography:baharat-seasoning"
  },
  {
+  "id": "src-d8ceea0002",
+  "title": "Butter: The Ancient Milk-Based Cooking Fat",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/butter/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:butter.yaml"
+ },
+ {
   "id": "src-d9441837b1",
   "title": "Vadouvan Curry Powder (Leah Colins, 16 Dec 2020)",
   "publisher": "America's Test Kitchen",

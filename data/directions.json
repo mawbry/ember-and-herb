@@ -10,6 +10,7 @@
   "Cooling",
   "Earthy",
   "Savory",
+  "Rich",
   "Smoky",
   "Salty",
   "Bitter",
@@ -69,6 +70,12 @@
    "pattern": "(savory|savoury|umami|meaty|brothy|fish|glutamate)",
    "directions": [
     "Savory"
+   ]
+  },
+  {
+   "pattern": "(creamy|\\brich\\b|richness|milky|buttery|\\bbutter\\b)",
+   "directions": [
+    "Rich"
    ]
   },
   {

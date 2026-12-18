@@ -2491,7 +2491,9 @@
   "source_ids": [
    "src-c3770a6319"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "capsicum/hatch-peppers",
@@ -5019,7 +5021,9 @@
   "source_ids": [
    "src-eeb96241a5"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "salt/black-lava-salt",
@@ -8404,7 +8408,9 @@
   "source_ids": [
    "src-e08104f381"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "spice/vanilla",
@@ -8766,6 +8772,18 @@
   ]
  },
  {
+  "subject": "fat/avocado",
+  "word": "creamy",
+  "layer": "sourced",
+  "quote": "avocado (fat shield plus mild creamy sweetness, contrast and synergy at once)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
   "subject": "acid/balsamic-vinegar",
   "word": "sweet",
   "layer": "sourced",
@@ -8908,6 +8926,42 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "fat/butter",
+  "word": "rich",
+  "layer": "sourced",
+  "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+  "source_ids": [
+   "src-d8ceea0002"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
+  "subject": "fat/butter",
+  "word": "creamy",
+  "layer": "sourced",
+  "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+  "source_ids": [
+   "src-d8ceea0002"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
+  "subject": "fat/butter",
+  "word": "milky",
+  "layer": "sourced",
+  "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+  "source_ids": [
+   "src-d8ceea0002"
+  ],
+  "directions": [
+   "Rich"
   ]
  },
  {
@@ -9513,6 +9567,18 @@
   ],
   "directions": [
    "Earthy"
+  ]
+ },
+ {
+  "subject": "fat/ghee",
+  "word": "buttery",
+  "layer": "sourced",
+  "quote": "Ghee’s flavor profile is primarily rich and buttery with a slight sweetness.",
+  "source_ids": [
+   "src-07f17964a0"
+  ],
+  "directions": [
+   "Rich"
   ]
  },
  {
@@ -10641,7 +10707,9 @@
   "source_ids": [
    "src-dd51d9b2cc"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "fat/sour-cream",

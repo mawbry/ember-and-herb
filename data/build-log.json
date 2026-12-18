@@ -200,12 +200,6 @@
  ],
  "base_words_held_for_review": [
   {
-   "subject": "fat/butter",
-   "source": "sp-butter",
-   "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
-   "reason": "Rich, creamy and milky map to no direction in the current dictionary."
-  },
-  {
    "subject": "acid/cane-vinegar",
    "note": "Tatler Asia (2026) describes Ilocano cane vinegar (sukang Iloko) as bitter, smoky-sweet and faintly earthy, but that is one regional style, not cane vinegar in general."
   },

@@ -7,7 +7,7 @@
   "bases:anchovy.yaml": "a115554884394f9c0c6c5d37b8961a96d77f34512273340e9224705b496b2a1e",
   "bases:apple.yaml": "1442d62a8d697ba32eba8d8accd3c8eda51920c1e8cb58c2ac039f8f9637016c",
   "bases:apricot.yaml": "bc9c3c7ae7b86939da2a8193b2e325f1adb72cc2fbf709190413bd893e4f6432",
-  "bases:avocado.yaml": "f595d1410f30b8fc15115c404fbe156e2d44507fed751a8571033879cd7e1245",
+  "bases:avocado.yaml": "34ceab392b696049557dabc00d7a4c116b41fd9966ec35accfab7a2869156c93",
   "bases:balsamic-vinegar.yaml": "5437c5790b4808145b70ed4a1dacc5b223ec65ab3c8cadbd0d53f271bb31998a",
   "bases:beet.yaml": "4471f6959edcd4d73502733f7f1191424cf2821bfee56d434399b76f815f54cc",
   "bases:black-beans.yaml": "21f206588ca72f2ee183a60335439b53211cdb5475380c00b0a28e5623b71220",
@@ -16,7 +16,7 @@
   "bases:bonito-flakes.yaml": "a1f805078c38180151d56f34c085befad3832b214abfe6088d854b4444bae831",
   "bases:bourbon.yaml": "37e186c2d73866e37e8fd7c14b853a3e6921c473cbd7a059f61b657391305048",
   "bases:brown-sugar.yaml": "5664148ebfeb02973009976c99f8f36bb4f090a2d84082ee0a2b0ccdfcacdbda",
-  "bases:butter.yaml": "d80ab3fbe1b753e91dba87422cb3fede9d82b932994b3fa9ed7d1a19d85fcb3c",
+  "bases:butter.yaml": "37dd67336028742ef5ea9a1c2d78d02277eac7fdd4735fa1f098c23eff821164",
   "bases:butternut-squash.yaml": "067d2e4dfda17f30a2d24e1863eafcb31fe157c350aa9e1300fa3fb3d66fdfba",
   "bases:cane-sugar.yaml": "221bc7bd8039df0b699d9b3d314e2c759048e0acce9791d3fbaa4f457485cf70",
   "bases:cane-vinegar.yaml": "4b92fd8beb311d8fb2039eabf107add6292084df2eeb9f1d93567479485ee3b3",
@@ -44,7 +44,7 @@
   "bases:fino-sherry.yaml": "55e338afc4336d09ab4f0e1f504522abea2ae3498af158d13502ee5ef5580211",
   "bases:fish-sauce.yaml": "fb79c1628a134884c7e52b4419a47af194314dc1a43c0f700e001ae5296c5d77",
   "bases:garlic.yaml": "b798b34e200f28d5a80737ee2279ce51a0ee75ebe9348659ebe050780a5b6cee",
-  "bases:ghee.yaml": "0e387b3271ac6fe246987878470544022e1aa8ff7289bf8f16b6b067fa9083c9",
+  "bases:ghee.yaml": "78ef06d27e5a4845047800c40816f33ff256d3e8bf170791c24f29a8fe98b51f",
   "bases:gochujang.yaml": "dba333e1f783b5b29f6ff066bb48e57994eeb8d3d514911b615039831fe44e91",
   "bases:grapefruit.yaml": "27d2b31e988f454345a2e4d2f819e1c5bdafd979446e5ac034d3f9de0ca77569",
   "bases:green-mango.yaml": "bcd09fd768bd9d5e6494e700a035683321a6f141d2c70c35a9b604fcfc75ec1d",
@@ -542,7 +542,7 @@
   "ingredients": 463,
   "claims": 725,
   "aroma_groups": 179,
-  "flavor_words": 931,
+  "flavor_words": 936,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
@@ -550,6 +550,6 @@
   "formulas": 158,
   "pairings": 521,
   "flavor_profiles": 472,
-  "sources": 574
+  "sources": 575
  }
 }
