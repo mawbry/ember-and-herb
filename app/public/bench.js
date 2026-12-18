@@ -700,8 +700,19 @@ function fillBlendSelect() {
 }
 function fillVersionSelect() {
   const b = DATA.blends.find((x) => x.id === $("#blend-select").value);
-  fill($("#version-select"), ...b.versions.map((v, i) => el("option", { value: String(i), text: v.label })));
+  fill($("#version-select"), ...b.versions.map((v, i) => el("option", { value: String(i), text: v.hasAmounts ? v.label : `${v.label} (ingredients only)` })));
+  $("#version-select").value = String(bestVersion(b));
   renderVersionInfo();
+}
+// Open on the version that fills in the most parts: a recipe with amounts
+// beats a label that only lists ingredients. Ties keep the library's order.
+function bestVersion(b) {
+  let best = 0, bestScore = -1;
+  b.versions.forEach((v, i) => {
+    const score = v.hasAmounts ? v.components.filter((c) => c.q != null).length / Math.max(1, v.components.length) : 0;
+    if (score > bestScore) { best = i; bestScore = score; }
+  });
+  return best;
 }
 function renderVersionInfo() {
   const b = DATA.blends.find((x) => x.id === $("#blend-select").value);
@@ -734,7 +745,14 @@ function loadClassic() {
   }
   state = { format: "blend", name: b.name, items, startedFrom: { blend: b.id, version: vi } };
   persistDraft(); renderAll();
-  if (!v.hasAmounts) toast("This version lists ingredients without amounts. Set parts to taste.");
+  const missing = items.filter((x) => x.parts == null).length;
+  if (!v.hasAmounts) {
+    const other = b.versions.some((x) => x.hasAmounts);
+    toast(other ? "This version lists ingredients without amounts. Pick a version without \"ingredients only\" to get parts, or set them to taste."
+      : "No version of this blend in the library has amounts yet. Set parts to taste.");
+  } else if (missing) {
+    toast(`${missing} ingredient${missing === 1 ? "" : "s"} came as a count or "to taste" (shown under the name). Set ${missing === 1 ? "its" : "their"} parts by hand.`);
+  }
 }
 let pendingReplace = 0;
 function confirmReplace() {

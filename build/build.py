@@ -24,6 +24,8 @@ Approved decisions this build follows (Matt, 14-15 Dec 2026):
   - The 64 blend versions with a named source's exact amounts stay free
     with credit and are left out of Pro.
   - The 5 ckbk-sourced versions with amounts are excluded.
+  - SPICEography "basic version" blends (house: true, Matt 18 Dec 2026) are
+    SPICEography's own proportions, so they are not held out of Pro.
   - No food-safety or shelf-life data: safety limits, contaminant figures,
     storage and shelf-life rows are not imported.
 
@@ -505,15 +507,18 @@ def main():
                             ing_id, how = f"capsicum/{pid}", "name_match"
                             break
                 comps.append({"ingredient_id": ing_id, "link": how, "raw": c["ingredient"], "amount": c.get("amount")})
-            if has_amounts:
+            if has_amounts and not v.get("house"):
                 amount_versions += 1
             pro, why = True, None
-            if has_amounts:
+            house = bool(v.get("house"))
+            if house:
+                pass  # SPICEography's own proportions: Matt's content, so Pro-eligible.
+            elif has_amounts:
                 pro, why = False, "Exact amounts from a named source: free tier with credit and link, not in Pro (Matt, 15 Dec 2026)"
             elif via_ckbk:
                 pro, why = False, "Came through ckbk; terms not confirmed (component list only, no amounts)"
             versions.append({
-                "label": v["label"], "source_ids": resolve(slug, v["source_ids"], f"blend {slug} '{v['label']}'"),
+                "label": v["label"], "house": house, "source_ids": resolve(slug, v["source_ids"], f"blend {slug} '{v['label']}'"),
                 "has_amounts": has_amounts, "via_ckbk": via_ckbk, "tier": "free" if not pro else "free_and_pro",
                 "pro_eligible": pro, "pro_block_reason": why, "note": v.get("note"), "components": comps,
             })

@@ -9,6 +9,7 @@
   "versions": [
    {
     "label": "Goya Adobo All-Purpose Seasoning with Pepper",
+    "house": false,
     "source_ids": [
      "src-9907aa0272"
     ],
@@ -59,6 +60,7 @@
    },
    {
     "label": "Chef Mario Juan's house adobo (as described by TASTE)",
+    "house": false,
     "source_ids": [
      "src-d9578c0839"
     ],
@@ -115,6 +117,7 @@
    },
    {
     "label": "Usual components of most commercial blends (TASTE)",
+    "house": false,
     "source_ids": [
      "src-d9578c0839"
     ],
@@ -150,6 +153,52 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-9907aa0272",
+     "src-d9578c0839"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "salt/table-salt",
+      "link": "specimen",
+      "raw": "fine salt",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "allium/garlic-powder",
+      "link": "specimen",
+      "raw": "garlic powder",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "ground black pepper",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "herb/oregano",
+      "link": "specimen",
+      "raw": "dried oregano",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -163,6 +212,7 @@
   "versions": [
    {
     "label": "Tina Wasserman (ReformJudaism.org)",
+    "house": false,
     "source_ids": [
      "src-c307badaad"
     ],
@@ -201,6 +251,7 @@
    },
    {
     "label": "Homa, Persian Mama rice advieh (advieh berenj)",
+    "house": false,
     "source_ids": [
      "src-5564dbb357"
     ],
@@ -255,6 +306,7 @@
   "versions": [
    {
     "label": "McCormick Apple Pie Spice",
+    "house": false,
     "source_ids": [
      "src-e866ece48b"
     ],
@@ -287,6 +339,7 @@
    },
    {
     "label": "The Spice House Apple Pie Spice",
+    "house": false,
     "source_ids": [
      "src-cc58af6cfc"
     ],
@@ -337,6 +390,7 @@
    },
    {
     "label": "King Arthur Baking Apple Pie Spice",
+    "house": false,
     "source_ids": [
      "src-91e725f8ca"
     ],
@@ -369,6 +423,7 @@
    },
    {
     "label": "Amelia Simmons's Apple Pie, American Cookery (1796)",
+    "house": false,
     "source_ids": [
      "src-fdab59d734"
     ],
@@ -410,6 +465,41 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-e866ece48b",
+     "src-cc58af6cfc",
+     "src-91e725f8ca"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "ground cinnamon",
+      "amount": "4 tsp"
+     },
+     {
+      "ingredient_id": "spice/nutmeg",
+      "link": "specimen",
+      "raw": "ground nutmeg",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/allspice",
+      "link": "specimen",
+      "raw": "ground allspice",
+      "amount": "1 tsp"
+     }
+    ]
    }
   ]
  },
@@ -423,6 +513,7 @@
   "versions": [
    {
     "label": "Ottolenghi baharat (product label)",
+    "house": false,
     "source_ids": [
      "src-866f2fc7f7"
     ],
@@ -503,6 +594,7 @@
    },
    {
     "label": "Nagi Maehashi, RecipeTin Eats (Lebanese 7-spice style)",
+    "house": false,
     "source_ids": [
      "src-055b5063da"
     ],
@@ -559,6 +651,7 @@
    },
    {
     "label": "Darina Allen (Irish Examiner)",
+    "house": false,
     "source_ids": [
      "src-d838116696"
     ],
@@ -615,6 +708,7 @@
    },
    {
     "label": "University of Nebraska–Lincoln Extension",
+    "house": false,
     "source_ids": [
      "src-8d02aa869d"
     ],
@@ -677,6 +771,7 @@
    },
    {
     "label": "Saveur, Turkish baharat karisimi (2007)",
+    "house": false,
     "source_ids": [
      "src-e88437303d"
     ],
@@ -743,6 +838,7 @@
   "versions": [
    {
     "label": "Saveur (2008)",
+    "house": false,
     "source_ids": [
      "src-b68045c219"
     ],
@@ -835,6 +931,7 @@
    },
    {
     "label": "Marcus Samuelsson's recipe, via Tasting Table",
+    "house": false,
     "source_ids": [
      "src-5b1eec2700"
     ],
@@ -927,6 +1024,7 @@
    },
    {
     "label": "Ethiopian berbere as described by Gernot Katzer",
+    "house": false,
     "source_ids": [
      "src-7f02d6427e"
     ],
@@ -1023,6 +1121,7 @@
   "versions": [
    {
     "label": "Classic, per Encyclopaedia Britannica",
+    "house": false,
     "source_ids": [
      "src-b02f5e081d"
     ],
@@ -1055,6 +1154,7 @@
    },
    {
     "label": "Pierre de Lune, per food historian Christianne Muusers (Coquinaria)",
+    "house": false,
     "source_ids": [
      "src-cf4d8d2a96"
     ],
@@ -1099,6 +1199,7 @@
    },
    {
     "label": "Escoffier, brown stock (A Guide to Modern Cookery)",
+    "house": false,
     "source_ids": [
      "src-1caebc46ae"
     ],
@@ -1137,6 +1238,7 @@
    },
    {
     "label": "Escoffier, white veal stock (A Guide to Modern Cookery)",
+    "house": false,
     "source_ids": [
      "src-1caebc46ae"
     ],
@@ -1179,6 +1281,7 @@
   "versions": [
    {
     "label": "Slap Ya Mama Original Blend (label)",
+    "house": false,
     "source_ids": [
      "src-2f96c9cb4a"
     ],
@@ -1217,6 +1320,7 @@
    },
    {
     "label": "McCormick Signature Seasonings Cajun (label)",
+    "house": false,
     "source_ids": [
      "src-c9a6336291"
     ],
@@ -1279,6 +1383,7 @@
    },
    {
     "label": "McCormick Gourmet Cajun Seasoning (label)",
+    "house": false,
     "source_ids": [
      "src-555b83f380"
     ],
@@ -1341,6 +1446,7 @@
    },
    {
     "label": "USDA purchasing specification, Cajun minimum list",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -1385,6 +1491,7 @@
    },
    {
     "label": "Cook's Country Louisiana seasoning",
+    "house": false,
     "source_ids": [
      "src-0b0f426f4b"
     ],
@@ -1451,6 +1558,7 @@
   "versions": [
    {
     "label": "McCormick Celery Salt (label)",
+    "house": false,
     "source_ids": [
      "src-47ee999169"
     ],
@@ -1474,6 +1582,33 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-47ee999169"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "salt/table-salt",
+      "link": "specimen",
+      "raw": "fine salt",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "seed/celery-seeds",
+      "link": "specimen",
+      "raw": "ground celery seed",
+      "amount": "1 tbsp"
+     }
+    ]
    }
   ]
  },
@@ -1487,6 +1622,7 @@
   "versions": [
    {
     "label": "Tarla Dalal (TarlaDalal.com)",
+    "house": false,
     "source_ids": [
      "src-3a87a060bc"
     ],
@@ -1537,6 +1673,7 @@
    },
    {
     "label": "Anupa Kurian, Gulf News (2022)",
+    "house": false,
     "source_ids": [
      "src-b6eb6e897f"
     ],
@@ -1597,6 +1734,7 @@
   "versions": [
    {
     "label": "Saveur Masala Chai (2014)",
+    "house": false,
     "source_ids": [
      "src-c5862096c5"
     ],
@@ -1647,6 +1785,7 @@
    },
    {
     "label": "Dishoom masala chai, via loveFOOD",
+    "house": false,
     "source_ids": [
      "src-727505905f"
     ],
@@ -1691,6 +1830,7 @@
    },
    {
     "label": "Culinary Institute of America Masala Chai (2021)",
+    "house": false,
     "source_ids": [
      "src-330f13ec96"
     ],
@@ -1757,6 +1897,7 @@
   "versions": [
    {
     "label": "USDA purchasing specification A-A-20001C (minimum list)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -1801,6 +1942,7 @@
    },
    {
     "label": "Components named by Saveur (2009)",
+    "house": false,
     "source_ids": [
      "src-9e2facc9e5"
     ],
@@ -1845,6 +1987,7 @@
    },
    {
     "label": "Gebhardt's first blend, per the New Braunfels Herald-Zeitung (2019)",
+    "house": false,
     "source_ids": [
      "src-358e7c3ad1"
     ],
@@ -1883,6 +2026,7 @@
    },
    {
     "label": "Gebhardt's first powder, per UTSA Libraries Special Collections",
+    "house": false,
     "source_ids": [
      "src-2aeded1977"
     ],
@@ -1900,6 +2044,52 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-11509e8947",
+     "src-9e2facc9e5"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "capsicum/ancho-pepper#powder",
+      "link": "specimen",
+      "raw": "ground ancho chile",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "ground cumin",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "herb/oregano",
+      "link": "specimen",
+      "raw": "dried oregano",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "allium/garlic-powder",
+      "link": "specimen",
+      "raw": "garlic powder",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "salt/table-salt",
+      "link": "specimen",
+      "raw": "salt",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -1913,6 +2103,7 @@
   "versions": [
    {
     "label": "Britannica (Tony Hill)",
+    "house": false,
     "source_ids": [
      "src-c2faa65688"
     ],
@@ -1957,6 +2148,7 @@
    },
    {
     "label": "The Woks of Life homemade recipe (Kaitlin, 2020)",
+    "house": false,
     "source_ids": [
      "src-bce9a96774"
     ],
@@ -2007,6 +2199,7 @@
    },
    {
     "label": "McCormick Culinary Chinese Five Spice (U.S. label)",
+    "house": false,
     "source_ids": [
      "src-5fe8ccfb1c"
     ],
@@ -2057,6 +2250,7 @@
    },
    {
     "label": "Schwartz Chinese 5 Spice Seasoning (UK product description)",
+    "house": false,
     "source_ids": [
      "src-39d0db2b2b"
     ],
@@ -2117,6 +2311,7 @@
   "versions": [
    {
     "label": "Usual components (Cook's Country taste test of commercial blends)",
+    "house": false,
     "source_ids": [
      "src-0b0f426f4b"
     ],
@@ -2173,6 +2368,7 @@
    },
    {
     "label": "Cook's Country homemade Louisiana seasoning",
+    "house": false,
     "source_ids": [
      "src-0b0f426f4b"
     ],
@@ -2229,6 +2425,7 @@
    },
    {
     "label": "PepperScale homemade Creole seasoning",
+    "house": false,
     "source_ids": [
      "src-ebaef370f5"
     ],
@@ -2297,6 +2494,7 @@
    },
    {
     "label": "Tony Chachere's Original Creole Seasoning (label, in order)",
+    "house": false,
     "source_ids": [
      "src-ae143194f6"
     ],
@@ -2347,6 +2545,7 @@
    },
    {
     "label": "Typical components described by PepperScale",
+    "house": false,
     "source_ids": [
      "src-7a4a60f1ae"
     ],
@@ -2421,6 +2620,7 @@
    },
    {
     "label": "USDA purchasing specification A-A-20001C, Creole seasoning (minimum)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -2487,6 +2687,7 @@
   "versions": [
    {
     "label": "USDA purchasing specification A-A-20001C (minimum list)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -2549,6 +2750,7 @@
    },
    {
     "label": "Mrs. Hill's 1870 recipe, quoted by Atlas Obscura",
+    "house": false,
     "source_ids": [
      "src-4e7e978b0a"
     ],
@@ -2608,6 +2810,69 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-11509e8947"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "seed/coriander",
+      "link": "specimen",
+      "raw": "ground coriander",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "ground cumin",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/fenugreek",
+      "link": "specimen",
+      "raw": "ground fenugreek",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "root/ginger",
+      "link": "specimen",
+      "raw": "ground ginger",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "ground black pepper",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "ground cinnamon",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "spice/cardamom",
+      "link": "specimen",
+      "raw": "ground cardamom",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -2621,6 +2886,7 @@
   "versions": [
    {
     "label": "Typical ingredients (The Oxford Companion to Food)",
+    "house": false,
     "source_ids": [
      "src-4838fe33eb"
     ],
@@ -2671,6 +2937,7 @@
    },
    {
     "label": "19th-century list quoted by Claudia Roden (via the Oxford Companion)",
+    "house": false,
     "source_ids": [
      "src-4838fe33eb"
     ],
@@ -2715,6 +2982,7 @@
    },
    {
     "label": "Michele Redmond, Food & Nutrition Magazine",
+    "house": false,
     "source_ids": [
      "src-ee1909d858"
     ],
@@ -2787,6 +3055,7 @@
   "versions": [
    {
     "label": "David Farley, TASTE",
+    "house": false,
     "source_ids": [
      "src-58d1c69566"
     ],
@@ -2831,6 +3100,7 @@
    },
    {
     "label": "Trader Joe's Everything but the Bagel, as listed by Chowhound",
+    "house": false,
     "source_ids": [
      "src-3a58ba5bd3"
     ],
@@ -2878,6 +3148,58 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-58d1c69566",
+     "src-3a58ba5bd3"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "seed/sesame-seeds",
+      "link": "specimen",
+      "raw": "white sesame seeds",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "seed/black-sesame-seeds",
+      "link": "specimen",
+      "raw": "black sesame seeds",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "allium/garlic",
+      "link": "specimen",
+      "raw": "dried minced garlic",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "dried minced onion",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/poppy-seeds",
+      "link": "specimen",
+      "raw": "poppy seeds",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "salt/sea-salt",
+      "link": "specimen",
+      "raw": "flaky sea salt",
+      "amount": "2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -2891,6 +3213,7 @@
   "versions": [
    {
     "label": "USDA purchasing specification A-A-20001C (minimum list)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -2953,6 +3276,7 @@
    },
    {
     "label": "McCormick Fajita Seasoning Mix (label)",
+    "house": false,
     "source_ids": [
      "src-1e9a0e6db6"
     ],
@@ -3027,6 +3351,7 @@
    },
    {
     "label": "PepperScale homemade fajita seasoning",
+    "house": false,
     "source_ids": [
      "src-90e81a5fe2"
     ],
@@ -3099,6 +3424,7 @@
   "versions": [
    {
     "label": "Usual components (Britannica)",
+    "house": false,
     "source_ids": [
      "src-b6a9f28bb4"
     ],
@@ -3143,6 +3469,7 @@
    },
    {
     "label": "Jacques Pépin's fine-herbes omelet",
+    "house": false,
     "source_ids": [
      "src-d1f21cff82"
     ],
@@ -3191,6 +3518,7 @@
   "versions": [
    {
     "label": "Common commercial style, per Namiko Hirasawa Chen (Just One Cookbook)",
+    "house": false,
     "source_ids": [
      "src-d962ad0b64"
     ],
@@ -3235,6 +3563,7 @@
    },
    {
     "label": "Gomashio (sesame salt), per Makiko Itoh (JustBento)",
+    "house": false,
     "source_ids": [
      "src-6d7571e8c1"
     ],
@@ -3261,6 +3590,7 @@
    },
    {
     "label": "Noritama, Makiko Itoh (JustBento)",
+    "house": false,
     "source_ids": [
      "src-ff83d13cba"
     ],
@@ -3317,6 +3647,7 @@
    },
    {
     "label": "Namiko Hirasawa Chen, Just One Cookbook",
+    "house": false,
     "source_ids": [
      "src-d962ad0b64"
     ],
@@ -3407,6 +3738,7 @@
   "versions": [
    {
     "label": "Usual spices (Great British Chefs)",
+    "house": false,
     "source_ids": [
      "src-cf5c00f60c"
     ],
@@ -3481,6 +3813,7 @@
    },
    {
     "label": "Madhur Jaffrey's recipe (Saveur, 2014)",
+    "house": false,
     "source_ids": [
      "src-c6620ad4ea"
     ],
@@ -3531,6 +3864,7 @@
    },
    {
     "label": "Bengali garam masala (Bong Eats)",
+    "house": false,
     "source_ids": [
      "src-94381ca7a1"
     ],
@@ -3563,6 +3897,7 @@
    },
    {
     "label": "Bengal, per Karishma Nandkeolyar (Gulf News)",
+    "house": false,
     "source_ids": [
      "src-4422e006a6"
     ],
@@ -3595,6 +3930,7 @@
    },
    {
     "label": "Kashmir, per Karishma Nandkeolyar (Gulf News)",
+    "house": false,
     "source_ids": [
      "src-4422e006a6"
     ],
@@ -3657,6 +3993,7 @@
    },
    {
     "label": "Tamil Nadu, per Karishma Nandkeolyar (Gulf News)",
+    "house": false,
     "source_ids": [
      "src-4422e006a6"
     ],
@@ -3731,6 +4068,7 @@
    },
    {
     "label": "Kerala, per Karishma Nandkeolyar (Gulf News)",
+    "house": false,
     "source_ids": [
      "src-4422e006a6"
     ],
@@ -3799,6 +4137,7 @@
    },
    {
     "label": "Hyderabad, per Karishma Nandkeolyar (Gulf News)",
+    "house": false,
     "source_ids": [
      "src-4422e006a6"
     ],
@@ -3847,6 +4186,7 @@
   "versions": [
    {
     "label": "Commercial gomashio, per Makiko Itoh (JustBento)",
+    "house": false,
     "source_ids": [
      "src-6d7571e8c1"
     ],
@@ -3873,6 +4213,7 @@
    },
    {
     "label": "Makiko Itoh's own recipe (JustBento)",
+    "house": false,
     "source_ids": [
      "src-6d7571e8c1"
     ],
@@ -3899,6 +4240,7 @@
    },
    {
     "label": "Gernot Katzer's Spice Pages",
+    "house": false,
     "source_ids": [
      "src-469687c8ed"
     ],
@@ -3925,6 +4267,7 @@
    },
    {
     "label": "Ruxandra Niță, Gourmandelle (macrobiotic recipe)",
+    "house": false,
     "source_ids": [
      "src-1e4f5625d7"
     ],
@@ -3961,6 +4304,7 @@
   "versions": [
    {
     "label": "Cavender's All Purpose Greek Seasoning (label)",
+    "house": false,
     "source_ids": [
      "src-b677bdd390"
     ],
@@ -4041,6 +4385,7 @@
    },
    {
     "label": "McCormick Culinary Greek Seasoning (label)",
+    "house": false,
     "source_ids": [
      "src-39622b1a08"
     ],
@@ -4103,6 +4448,7 @@
    },
    {
     "label": "McCormick Culinary Greek Seasoning (maker's description)",
+    "house": false,
     "source_ids": [
      "src-39622b1a08"
     ],
@@ -4151,6 +4497,7 @@
   "versions": [
    {
     "label": "Traditional Tunisian harissa paste (UNESCO)",
+    "house": false,
     "source_ids": [
      "src-5348a922d1"
     ],
@@ -4189,6 +4536,7 @@
    },
    {
     "label": "Tunisian recipes, per Gernot Katzer",
+    "house": false,
     "source_ids": [
      "src-05e8ac2ab0"
     ],
@@ -4215,6 +4563,7 @@
    },
    {
     "label": "Oregon State University Extension, Food Hero harissa spice mix",
+    "house": false,
     "source_ids": [
      "src-64d2518a53"
     ],
@@ -4271,6 +4620,7 @@
    },
    {
     "label": "The Spice House Harissa Seasoning (label)",
+    "house": false,
     "source_ids": [
      "src-b7a30de095"
     ],
@@ -4357,6 +4707,7 @@
    },
    {
     "label": "PepperScale harissa seasoning",
+    "house": false,
     "source_ids": [
      "src-bdfb11ad6f"
     ],
@@ -4423,6 +4774,7 @@
   "versions": [
    {
     "label": "Hawaij for soup: Adeena Sussman's recipe",
+    "house": false,
     "source_ids": [
      "src-0be970232a"
     ],
@@ -4467,6 +4819,7 @@
    },
    {
     "label": "Hawaij for soup: Rachel Ringler's description",
+    "house": false,
     "source_ids": [
      "src-ebc201cb08"
     ],
@@ -4511,6 +4864,7 @@
    },
    {
     "label": "Hawaij for soup: Jessica Halfin's description",
+    "house": false,
     "source_ids": [
      "src-57c04a9871"
     ],
@@ -4561,6 +4915,7 @@
    },
    {
     "label": "Hawaij for soup: New York Shuk (product)",
+    "house": false,
     "source_ids": [
      "src-ed0fbd0ee6"
     ],
@@ -4611,6 +4966,7 @@
    },
    {
     "label": "Hawaij for coffee: Aly Miller and Shannon Sarna's recipe",
+    "house": false,
     "source_ids": [
      "src-3b26163902"
     ],
@@ -4655,6 +5011,7 @@
    },
    {
     "label": "Hawaij for coffee: Rachel Ringler's description",
+    "house": false,
     "source_ids": [
      "src-ebc201cb08"
     ],
@@ -4693,6 +5050,7 @@
    },
    {
     "label": "Hawaij for coffee: Jessica Halfin's description",
+    "house": false,
     "source_ids": [
      "src-57c04a9871"
     ],
@@ -4731,6 +5089,7 @@
    },
    {
     "label": "Hawaij for coffee: Michelle Welsch's description",
+    "house": false,
     "source_ids": [
      "src-8754ae1235"
     ],
@@ -4779,6 +5138,7 @@
   "versions": [
    {
     "label": "Label Rouge blend as described by Réussir (2008), for the 2003 label",
+    "house": false,
     "source_ids": [
      "src-348a334a75"
     ],
@@ -4823,6 +5183,7 @@
    },
    {
     "label": "Label Rouge LA 02/03 specification, INAO 2014 modification request",
+    "house": false,
     "source_ids": [
      "src-2651a92ae6"
     ],
@@ -4867,6 +5228,7 @@
    },
    {
     "label": "Ducros Label Rouge product specification (2025)",
+    "house": false,
     "source_ids": [
      "src-e1e12596f7"
     ],
@@ -4905,6 +5267,7 @@
    },
    {
     "label": "Most common commercial blend, per The Takeout (Leah Kaplan)",
+    "house": false,
     "source_ids": [
      "src-cc5a3e8440"
     ],
@@ -4991,6 +5354,7 @@
    },
    {
     "label": "Julia Child's version, per The Takeout",
+    "house": false,
     "source_ids": [
      "src-cc5a3e8440"
     ],
@@ -5033,6 +5397,7 @@
   "versions": [
    {
     "label": "McCormick Italian Seasoning (label)",
+    "house": false,
     "source_ids": [
      "src-c51334b209"
     ],
@@ -5089,6 +5454,7 @@
    },
    {
     "label": "Simply Organic Italian Seasoning (label)",
+    "house": false,
     "source_ids": [
      "src-9d711738c9"
     ],
@@ -5139,6 +5505,7 @@
    },
    {
     "label": "USDA purchasing specification (minimum list)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -5183,6 +5550,7 @@
    },
    {
     "label": "USDA salt-free \"Italian\" seasoning (minimum list)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -5230,6 +5598,59 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-11509e8947",
+     "src-c51334b209",
+     "src-9d711738c9"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "herb/oregano",
+      "link": "specimen",
+      "raw": "dried oregano",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "herb/marjoram",
+      "link": "specimen",
+      "raw": "dried marjoram",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "herb/basil",
+      "link": "specimen",
+      "raw": "dried basil",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "herb/thyme",
+      "link": "specimen",
+      "raw": "dried thyme",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "herb/rosemary",
+      "link": "specimen",
+      "raw": "dried rosemary, crumbled",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "herb/sage",
+      "link": "specimen",
+      "raw": "rubbed sage",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -5243,6 +5664,7 @@
   "versions": [
    {
     "label": "Grace Jamaican Style Mild Curry Powder (label, in order)",
+    "house": false,
     "source_ids": [
      "src-a9cc75d7ad"
     ],
@@ -5311,6 +5733,7 @@
    },
    {
     "label": "Blue Mountain Country Jamaican Curry Powder (label, in order)",
+    "house": false,
     "source_ids": [
      "src-d3ed32a0f3"
     ],
@@ -5370,6 +5793,64 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-a9cc75d7ad",
+     "src-d3ed32a0f3"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "seed/coriander",
+      "link": "specimen",
+      "raw": "ground coriander",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "ground cumin",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "seed/fenugreek",
+      "link": "specimen",
+      "raw": "ground fenugreek",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/allspice",
+      "link": "specimen",
+      "raw": "ground allspice",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "allium/garlic-powder",
+      "link": "specimen",
+      "raw": "garlic powder",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "ground black pepper",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -5383,6 +5864,7 @@
   "versions": [
    {
     "label": "S&B Oriental Curry Powder (label)",
+    "house": false,
     "source_ids": [
      "src-f79bfdcf8c"
     ],
@@ -5499,6 +5981,7 @@
    },
    {
     "label": "Just One Cookbook homemade blend",
+    "house": false,
     "source_ids": [
      "src-b5e2fb6a3f"
     ],
@@ -5633,6 +6116,7 @@
    },
    {
     "label": "Spices named by Nipponica, sorted by job",
+    "house": false,
     "source_ids": [
      "src-1e345430eb"
     ],
@@ -5765,6 +6249,7 @@
   "versions": [
    {
     "label": "USDA purchasing specification A-A-20001C (minimum list)",
+    "house": false,
     "source_ids": [
      "src-11509e8947"
     ],
@@ -5821,6 +6306,7 @@
    },
    {
     "label": "McCormick Gourmet Jamaican Jerk Seasoning (dry)",
+    "house": false,
     "source_ids": [
      "src-a8c465ef16"
     ],
@@ -5901,6 +6387,7 @@
    },
    {
     "label": "Walkerswood Hot & Spicy jerk seasoning (fresh-chile paste)",
+    "house": false,
     "source_ids": [
      "src-a6eb11deed"
     ],
@@ -5969,6 +6456,7 @@
    },
    {
     "label": "Modern recipes, per Smithsonian Magazine",
+    "house": false,
     "source_ids": [
      "src-fb3e89dbc4"
     ],
@@ -6022,6 +6510,90 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-fb3e89dbc4",
+     "src-11509e8947",
+     "src-a8c465ef16",
+     "src-a6eb11deed"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "spice/allspice",
+      "link": "specimen",
+      "raw": "ground allspice",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "herb/thyme",
+      "link": "specimen",
+      "raw": "dried thyme",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "allium/onion-powder",
+      "link": "specimen",
+      "raw": "onion powder",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "allium/garlic-powder",
+      "link": "specimen",
+      "raw": "garlic powder",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "brown sugar",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "capsicum/cayenne-pepper#powder",
+      "link": "specimen",
+      "raw": "cayenne",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "salt/table-salt",
+      "link": "specimen",
+      "raw": "salt",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "ground black pepper",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "spice/nutmeg",
+      "link": "specimen",
+      "raw": "ground nutmeg",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "root/ginger",
+      "link": "specimen",
+      "raw": "ground ginger",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "ground cinnamon",
+      "amount": "1/4 tsp"
+     }
+    ]
    }
   ]
  },
@@ -6035,6 +6607,7 @@
   "versions": [
    {
     "label": "Gernot Katzer",
+    "house": false,
     "source_ids": [
      "src-075f69925c"
     ],
@@ -6103,6 +6676,7 @@
    },
    {
     "label": "Benjamin Kemper, Saveur",
+    "house": false,
     "source_ids": [
      "src-944bf6c5b3"
     ],
@@ -6165,6 +6739,7 @@
    },
    {
     "label": "Saveur Editors recipe",
+    "house": false,
     "source_ids": [
      "src-5662803cd3"
     ],
@@ -6213,6 +6788,7 @@
   "versions": [
    {
     "label": "McCormick Lemon & Pepper Seasoning (label, in order)",
+    "house": false,
     "source_ids": [
      "src-5d8c075986"
     ],
@@ -6287,6 +6863,7 @@
    },
    {
     "label": "The Spice House Lemon Pepper Seasoning (label, in order)",
+    "house": false,
     "source_ids": [
      "src-9c7ecd1d4e"
     ],
@@ -6340,6 +6917,52 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-5d8c075986",
+     "src-9c7ecd1d4e"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "coarsely ground black pepper",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "dried lemon peel",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "salt/table-salt",
+      "link": "specimen",
+      "raw": "salt",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "allium/garlic-powder",
+      "link": "specimen",
+      "raw": "garlic powder",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "allium/onion-powder",
+      "link": "specimen",
+      "raw": "onion powder",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -6353,6 +6976,7 @@
   "versions": [
    {
     "label": "World Spice Merchants, Madras South Indian Curry (own product)",
+    "house": false,
     "source_ids": [
      "src-5cba7301e5"
     ],
@@ -6427,6 +7051,7 @@
    },
    {
     "label": "19th-century Madras recipes, per Julia Fine (Diaspora Co.)",
+    "house": false,
     "source_ids": [
      "src-8ec79111ef"
     ],
@@ -6468,6 +7093,82 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-8ec79111ef",
+     "src-5cba7301e5"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "seed/coriander",
+      "link": "specimen",
+      "raw": "ground coriander",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "ground cumin",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "capsicum/cayenne-pepper#powder",
+      "link": "specimen",
+      "raw": "cayenne",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "seed/brown-mustard-seeds",
+      "link": "specimen",
+      "raw": "ground brown mustard seed",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "seed/fenugreek",
+      "link": "specimen",
+      "raw": "ground fenugreek",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "ground black pepper",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "ground cinnamon",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "root/ginger",
+      "link": "specimen",
+      "raw": "ground ginger",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "spice/cardamom",
+      "link": "specimen",
+      "raw": "ground cardamom",
+      "amount": "1/4 tsp"
+     }
+    ]
    }
   ]
  },
@@ -6481,6 +7182,7 @@
   "versions": [
    {
     "label": "Baba's Meat Curry Powder (label, via Veena's)",
+    "house": false,
     "source_ids": [
      "src-080ec9ca96"
     ],
@@ -6585,6 +7287,7 @@
    },
    {
     "label": "Baba's Fish Curry Powder (label, via Somerset Foodie)",
+    "house": false,
     "source_ids": [
      "src-b6e75f09f2"
     ],
@@ -6659,6 +7362,7 @@
    },
    {
     "label": "Kari ayam spices, Wok & Skillet (Char Ferrara)",
+    "house": false,
     "source_ids": [
      "src-dbd7eeecf4"
     ],
@@ -6749,6 +7453,7 @@
   "versions": [
    {
     "label": "Spices, Inc. Mojo Seasoning (dry blend, spec sheet)",
+    "house": false,
     "source_ids": [
      "src-a975343a0f"
     ],
@@ -6799,6 +7504,7 @@
    },
    {
     "label": "Maricel Presilla, Cuban mojo sauce (Saveur)",
+    "house": false,
     "source_ids": [
      "src-eb6e8041dd"
     ],
@@ -6849,6 +7555,7 @@
    },
    {
     "label": "Luz Garcia's traditional Cuban mojo (Edible South Florida)",
+    "house": false,
     "source_ids": [
      "src-60b817365c"
     ],
@@ -6923,6 +7630,7 @@
    },
    {
     "label": "Canarian mojo picón, per the Real Academia Española",
+    "house": false,
     "source_ids": [
      "src-e2db0d30a7"
     ],
@@ -6983,6 +7691,7 @@
   "versions": [
    {
     "label": "Spices, Inc. Mexican Mole Powder",
+    "house": false,
     "source_ids": [
      "src-db83555536"
     ],
@@ -7057,6 +7766,7 @@
    },
    {
     "label": "World Spice Merchants, Mole Olé",
+    "house": false,
     "source_ids": [
      "src-8d48a8050e"
     ],
@@ -7167,6 +7877,7 @@
    },
    {
     "label": "Mole poblano ingredients, per El Universal",
+    "house": false,
     "source_ids": [
      "src-91ff254d40"
     ],
@@ -7274,6 +7985,70 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-db83555536",
+     "src-8d48a8050e"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "capsicum/ancho-pepper#powder",
+      "link": "specimen",
+      "raw": "ground ancho chile",
+      "amount": "3 tbsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "unsweetened cocoa powder",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "capsicum/pasilla-pepper#powder",
+      "link": "specimen",
+      "raw": "ground pasilla chile",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "sugar",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "capsicum/chipotle-powder",
+      "link": "specimen",
+      "raw": "chipotle powder",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "ground cinnamon",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/allspice",
+      "link": "specimen",
+      "raw": "ground allspice",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "spice/cloves",
+      "link": "specimen",
+      "raw": "ground cloves",
+      "amount": "1/4 tsp"
+     }
+    ]
    }
   ]
  },
@@ -7287,6 +8062,7 @@
   "versions": [
    {
     "label": "S&B Nanami Togarashi (U.S. label)",
+    "house": false,
     "source_ids": [
      "src-c8bf2ca76a"
     ],
@@ -7343,6 +8119,7 @@
    },
    {
     "label": "Shichimiya Honpo, Kyoto (shichimi)",
+    "house": false,
     "source_ids": [
      "src-0cadda6747"
     ],
@@ -7399,6 +8176,7 @@
    },
    {
     "label": "The Daring Gourmet recipe (Kimberly Killebrew)",
+    "house": false,
     "source_ids": [
      "src-7caa9793d8"
     ],
@@ -7461,6 +8239,7 @@
    },
    {
     "label": "Standard members (Nippon.com, for shichimi)",
+    "house": false,
     "source_ids": [
      "src-2d77820712"
     ],
@@ -7503,6 +8282,7 @@
   "versions": [
    {
     "label": "Most-printed version, per Gernot Katzer",
+    "house": false,
     "source_ids": [
      "src-2527313e88"
     ],
@@ -7547,6 +8327,7 @@
    },
    {
     "label": "Bong Eats (Bengali)",
+    "house": false,
     "source_ids": [
      "src-fd9af56937"
     ],
@@ -7591,6 +8372,7 @@
    },
    {
     "label": "West Bengal version, per Down To Earth",
+    "house": false,
     "source_ids": [
      "src-7cec6cc946"
     ],
@@ -7621,6 +8403,7 @@
   "versions": [
    {
     "label": "McCormick Pickling Spice (label)",
+    "house": false,
     "source_ids": [
      "src-17891b55d7"
     ],
@@ -7707,6 +8490,7 @@
    },
    {
     "label": "The Spice House Pickling Spices",
+    "house": false,
     "source_ids": [
      "src-5bf0e98718"
     ],
@@ -7805,6 +8589,7 @@
    },
    {
     "label": "World Spice Merchants Pickling Spice",
+    "house": false,
     "source_ids": [
      "src-2ee351610d"
     ],
@@ -7870,6 +8655,77 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-17891b55d7",
+     "src-5bf0e98718",
+     "src-2ee351610d"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "seed/yellow-mustard-seeds",
+      "link": "specimen",
+      "raw": "yellow mustard seed",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "seed/coriander",
+      "link": "specimen",
+      "raw": "coriander seed",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "spice/allspice",
+      "link": "specimen",
+      "raw": "whole allspice",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "herb/bay-leaves",
+      "link": "specimen",
+      "raw": "crumbled bay leaf",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "broken cinnamon stick",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "black peppercorns",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "spice/cloves",
+      "link": "specimen",
+      "raw": "whole cloves",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "capsicum/red-pepper-flakes",
+      "link": "specimen",
+      "raw": "red pepper flakes",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/mace",
+      "link": "specimen",
+      "raw": "ground mace",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -7883,6 +8739,7 @@
   "versions": [
    {
     "label": "McCormick Culinary Poultry Seasoning (label order)",
+    "house": false,
     "source_ids": [
      "src-f0fd8deaa5"
     ],
@@ -7933,6 +8790,7 @@
    },
    {
     "label": "Bell's Seasoning, per Yankee Magazine",
+    "house": false,
     "source_ids": [
      "src-e8ca543925"
     ],
@@ -7989,6 +8847,7 @@
    },
    {
     "label": "Food Network Kitchen homemade poultry seasoning (dried)",
+    "house": false,
     "source_ids": [
      "src-e8736a5321"
     ],
@@ -8045,6 +8904,7 @@
    },
    {
     "label": "Saveur homemade fresh poultry seasoning (Kellie Evans)",
+    "house": false,
     "source_ids": [
      "src-c79a173da3"
     ],
@@ -8123,6 +8983,7 @@
   "versions": [
    {
     "label": "McCormick Pumpkin Pie Spice (label)",
+    "house": false,
     "source_ids": [
      "src-b3fad64cda"
     ],
@@ -8167,6 +9028,7 @@
    },
    {
     "label": "Oregon State University Extension (Food Hero)",
+    "house": false,
     "source_ids": [
      "src-d98ab493c8"
     ],
@@ -8205,6 +9067,7 @@
    },
    {
     "label": "Amelia Simmons's Pompkin No. 1, American Cookery (1796)",
+    "house": false,
     "source_ids": [
      "src-fdab59d734"
     ],
@@ -8237,6 +9100,7 @@
    },
    {
     "label": "Amelia Simmons's Pompkin No. 2, American Cookery (1796)",
+    "house": false,
     "source_ids": [
      "src-fdab59d734"
     ],
@@ -8273,6 +9137,7 @@
   "versions": [
    {
     "label": "Classic mix, per Gernot Katzer",
+    "house": false,
     "source_ids": [
      "src-516a4ceacc"
     ],
@@ -8323,6 +9188,7 @@
    },
    {
     "label": "Joe Papach, Saveur (2024)",
+    "house": false,
     "source_ids": [
      "src-6afe328866"
     ],
@@ -8361,6 +9227,7 @@
    },
    {
     "label": "Silk Road Spices quatre épices (retail blend)",
+    "house": false,
     "source_ids": [
      "src-fa350157cb"
     ],
@@ -8409,6 +9276,7 @@
   "versions": [
    {
     "label": "The Oxford Companion to Food (standard and usual ingredients)",
+    "house": false,
     "source_ids": [
      "src-2cdcdb1f88"
     ],
@@ -8483,6 +9351,7 @@
    },
    {
     "label": "Saveur (2012)",
+    "house": false,
     "source_ids": [
      "src-9587be53a0"
     ],
@@ -8545,6 +9414,7 @@
    },
    {
     "label": "World Spice Merchants (label)",
+    "house": false,
     "source_ids": [
      "src-d2b73b813d"
     ],
@@ -8700,6 +9570,76 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-9587be53a0",
+     "src-d2b73b813d"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "ground cumin",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "seed/coriander",
+      "link": "specimen",
+      "raw": "ground coriander",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "root/ginger",
+      "link": "specimen",
+      "raw": "ground ginger",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/cinnamon",
+      "link": "specimen",
+      "raw": "ground cinnamon",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/cardamom",
+      "link": "specimen",
+      "raw": "ground cardamom",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "flower/rose-petals",
+      "link": "specimen",
+      "raw": "crushed dried rose petals",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/nutmeg",
+      "link": "specimen",
+      "raw": "ground nutmeg",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "capsicum/cayenne-pepper#powder",
+      "link": "specimen",
+      "raw": "cayenne",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -8713,6 +9653,7 @@
   "versions": [
    {
     "label": "Dassana Amit, Dassana's Veg Recipes",
+    "house": false,
     "source_ids": [
      "src-bcb1943102"
     ],
@@ -8769,6 +9710,7 @@
    },
    {
     "label": "Swasthi Shreekanth, Swasthi's Recipes (2022)",
+    "house": false,
     "source_ids": [
      "src-5a99021761"
     ],
@@ -8837,6 +9779,7 @@
    },
    {
     "label": "TarlaDalal.com",
+    "house": false,
     "source_ids": [
      "src-a402a6fa23"
     ],
@@ -8896,6 +9839,65 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-bcb1943102",
+     "src-5a99021761",
+     "src-a402a6fa23"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "seed/coriander",
+      "link": "specimen",
+      "raw": "coriander seed",
+      "amount": "1/2 cup"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "toor dal",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "broken dried red chiles",
+      "amount": "2 tbsp"
+     },
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "cumin seed",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "peppercorn/black-pepper",
+      "link": "specimen",
+      "raw": "black peppercorns",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/fenugreek",
+      "link": "specimen",
+      "raw": "fenugreek seed",
+      "amount": "1/2 tsp"
+     },
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -8909,6 +9911,7 @@
   "versions": [
    {
     "label": "Kashmiri Pandit version (Tara Deshpande)",
+    "house": false,
     "source_ids": [
      "src-d0088cb85a"
     ],
@@ -8983,6 +9986,7 @@
    },
    {
     "label": "Kashmiri Muslim, Wazwan version (Tara Deshpande)",
+    "house": false,
     "source_ids": [
      "src-d0088cb85a"
     ],
@@ -9051,6 +10055,7 @@
    },
    {
     "label": "Penzeys Rogan Josh Seasoning",
+    "house": false,
     "source_ids": [
      "src-f954d50529"
     ],
@@ -9131,6 +10136,7 @@
    },
    {
     "label": "The Spicery Rogan Josh Blend",
+    "house": false,
     "source_ids": [
      "src-cd6ed2d4d3"
     ],
@@ -9241,6 +10247,7 @@
    },
    {
     "label": "PepperScale homemade rogan josh seasoning",
+    "house": false,
     "source_ids": [
      "src-01b2938ee8"
     ],
@@ -9337,6 +10344,7 @@
   "versions": [
    {
     "label": "Saveur (2014)",
+    "house": false,
     "source_ids": [
      "src-fb74dbe23f"
     ],
@@ -9417,6 +10425,7 @@
    },
    {
     "label": "Tarla Dalal",
+    "house": false,
     "source_ids": [
      "src-6304a35dbb"
     ],
@@ -9485,6 +10494,7 @@
    },
    {
     "label": "Dassana Amit, Veg Recipes of India",
+    "house": false,
     "source_ids": [
      "src-913bbef1b9"
     ],
@@ -9575,6 +10585,7 @@
   "versions": [
    {
     "label": "Lawry's The Original Seasoned Salt (label)",
+    "house": false,
     "source_ids": [
      "src-e906f550b1"
     ],
@@ -9655,6 +10666,7 @@
    },
    {
     "label": "Lawry's 25% Less Sodium Seasoned Salt (label)",
+    "house": false,
     "source_ids": [
      "src-dc7c1fe833"
     ],
@@ -9735,6 +10747,7 @@
    },
    {
     "label": "Morton Season-All Seasoned Salt (label)",
+    "house": false,
     "source_ids": [
      "src-ab9c24e8e8"
     ],
@@ -9825,6 +10838,7 @@
   "versions": [
    {
     "label": "Christine Sahadi Whelan, Flavors of the Sun (2021), via Leite's Culinaria",
+    "house": false,
     "source_ids": [
      "src-1a02565681"
     ],
@@ -9911,6 +10925,7 @@
    },
    {
     "label": "Amira Ibrahim, Amira's Pantry (2025)",
+    "house": false,
     "source_ids": [
      "src-cb023260c3"
     ],
@@ -10001,6 +11016,7 @@
   "versions": [
    {
     "label": "Yagenbori, Tokyo (maker)",
+    "house": false,
     "source_ids": [
      "src-b64c20189d"
     ],
@@ -10057,6 +11073,7 @@
    },
    {
     "label": "Shichimiya Honpo, Kyoto (maker)",
+    "house": false,
     "source_ids": [
      "src-0cadda6747"
     ],
@@ -10113,6 +11130,7 @@
    },
    {
     "label": "Just One Cookbook (Namiko Hirasawa Chen)",
+    "house": false,
     "source_ids": [
      "src-9d732af385"
     ],
@@ -10163,6 +11181,7 @@
    },
    {
     "label": "Gernot Katzer's Spice Pages",
+    "house": false,
     "source_ids": [
      "src-d19fbfa0f1"
     ],
@@ -10216,6 +11235,66 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-2d77820712",
+     "src-b64c20189d",
+     "src-0cadda6747",
+     "src-9d732af385"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "ground red chile",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/black-sesame-seeds",
+      "link": "specimen",
+      "raw": "black sesame seeds",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "dried mandarin peel, ground",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "peppercorn/sansho-pepper",
+      "link": "specimen",
+      "raw": "ground sansho",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "seed/sesame-seeds",
+      "link": "specimen",
+      "raw": "white sesame seeds",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "hemp seed",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "crumbled nori",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -10229,6 +11308,7 @@
   "versions": [
    {
     "label": "McCormick Original Taco Seasoning Mix (label)",
+    "house": false,
     "source_ids": [
      "src-602f3927c8"
     ],
@@ -10285,6 +11365,7 @@
    },
    {
     "label": "Old El Paso Gluten Free Original Taco Seasoning Mix (label)",
+    "house": false,
     "source_ids": [
      "src-fc5cceee4f"
     ],
@@ -10359,6 +11440,7 @@
    },
    {
     "label": "Typical base (PepperScale)",
+    "house": false,
     "source_ids": [
      "src-b02b4a7384"
     ],
@@ -10419,6 +11501,7 @@
   "versions": [
    {
     "label": "Tajín Clásico (label)",
+    "house": false,
     "source_ids": [
      "src-1e9b7a0713"
     ],
@@ -10473,6 +11556,7 @@
   "versions": [
    {
     "label": "Anupy Singla, Indian As Apple Pie (2013)",
+    "house": false,
     "source_ids": [
      "src-97048dc38f"
     ],
@@ -10571,6 +11655,7 @@
    },
    {
     "label": "Woodland Foods Tandoori Spice Blend (label)",
+    "house": false,
     "source_ids": [
      "src-03a40b56b3"
     ],
@@ -10667,6 +11752,7 @@
   "versions": [
    {
     "label": "Alfred Prasad, Great British Chefs (dish recipe)",
+    "house": false,
     "source_ids": [
      "src-cd24b3e761"
     ],
@@ -10717,6 +11803,7 @@
    },
    {
     "label": "delicious. magazine (dish recipe)",
+    "house": false,
     "source_ids": [
      "src-e8fe093963"
     ],
@@ -10767,6 +11854,7 @@
    },
    {
     "label": "McCormick Chicken Tikka Masala Seasoning Mix (label)",
+    "house": false,
     "source_ids": [
      "src-ef7246e472"
     ],
@@ -10853,6 +11941,7 @@
    },
    {
     "label": "Spices, Inc. Tikka Masala (label)",
+    "house": false,
     "source_ids": [
      "src-ad8def20de"
     ],
@@ -10948,6 +12037,65 @@
       "amount": null
      }
     ]
+   },
+   {
+    "label": "SPICEography basic version",
+    "house": true,
+    "source_ids": [
+     "src-cd24b3e761",
+     "src-e8fe093963",
+     "src-ad8def20de"
+    ],
+    "has_amounts": true,
+    "via_ckbk": false,
+    "tier": "free_and_pro",
+    "pro_eligible": true,
+    "pro_block_reason": null,
+    "note": "SPICEography's own proportions, built from the ingredients the page's sourced versions share.",
+    "components": [
+     {
+      "ingredient_id": "capsicum/kashmiri-chili",
+      "link": "name_match",
+      "raw": "kashmiri chili powder",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "capsicum/paprika",
+      "link": "specimen",
+      "raw": "sweet paprika",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": null,
+      "link": null,
+      "raw": "garam masala",
+      "amount": "1 tbsp"
+     },
+     {
+      "ingredient_id": "seed/cumin",
+      "link": "specimen",
+      "raw": "ground cumin",
+      "amount": "2 tsp"
+     },
+     {
+      "ingredient_id": "root/turmeric",
+      "link": "specimen",
+      "raw": "ground turmeric",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "herb/kasuri-methi",
+      "link": "specimen",
+      "raw": "kasoori methi (dried fenugreek leaves)",
+      "amount": "1 tsp"
+     },
+     {
+      "ingredient_id": "spice/cardamom",
+      "link": "specimen",
+      "raw": "ground cardamom",
+      "amount": "1/2 tsp"
+     }
+    ]
    }
   ]
  },
@@ -10961,6 +12109,7 @@
   "versions": [
    {
     "label": "Pondicherry home vadavam, per Deepa (Pâticheri)",
+    "house": false,
     "source_ids": [
      "src-09fdd161d3"
     ],
@@ -11005,6 +12154,7 @@
    },
    {
     "label": "Tamil vadagam, per the Napa Valley Register column (Whole Spice owners)",
+    "house": false,
     "source_ids": [
      "src-557d12ef82"
     ],
@@ -11037,6 +12187,7 @@
    },
    {
     "label": "The Spice House Vadouvan Curry (20 ingredients)",
+    "house": false,
     "source_ids": [
      "src-909df3818e"
     ],
@@ -11171,6 +12322,7 @@
    },
    {
     "label": "World Spice Merchants Vadouvan Curry (9)",
+    "house": false,
     "source_ids": [
      "src-9c29c477af"
     ],
@@ -11239,6 +12391,7 @@
    },
    {
     "label": "America's Test Kitchen vadouvan curry powder (7)",
+    "house": false,
     "source_ids": [
      "src-d9441837b1"
     ],
@@ -11305,6 +12458,7 @@
   "versions": [
    {
     "label": "Savory Spice (retail blend)",
+    "house": false,
     "source_ids": [
      "src-dc33d73a88"
     ],
@@ -11397,6 +12551,7 @@
    },
    {
     "label": "America's Test Kitchen, Leah Colins (2020 recipe)",
+    "house": false,
     "source_ids": [
      "src-5b47186a39"
     ],
@@ -11465,6 +12620,7 @@
    },
    {
     "label": "Silk Road Spices (retail blend)",
+    "house": false,
     "source_ids": [
      "src-96644efed9"
     ],
@@ -11549,6 +12705,7 @@
   "versions": [
    {
     "label": "Spice Jungle Worcestershire Sauce Powder (label)",
+    "house": false,
     "source_ids": [
      "src-0816acf0fc"
     ],
@@ -11629,6 +12786,7 @@
    },
    {
     "label": "World Spice Merchants Worcestershire powder (label)",
+    "house": false,
     "source_ids": [
      "src-6279f602ee"
     ],
@@ -11715,6 +12873,7 @@
    },
    {
     "label": "Woodland Foods Worcestershire Sauce Powder H518 (label)",
+    "house": false,
     "source_ids": [
      "src-2feea06ffa"
     ],
@@ -11801,6 +12960,7 @@
    },
    {
     "label": "Original Lea & Perrins sauce, per Encyclopaedia Britannica",
+    "house": false,
     "source_ids": [
      "src-c7a9a0b864"
     ],
@@ -11861,6 +13021,7 @@
   "versions": [
    {
     "label": "Laura Crowley, UC Master Food Preservers",
+    "house": false,
     "source_ids": [
      "src-88582da9bd"
     ],
@@ -11905,6 +13066,7 @@
    },
    {
     "label": "Susan Belsinger, Fine Gardening (2010)",
+    "house": false,
     "source_ids": [
      "src-1d01f68073"
     ],
@@ -11949,6 +13111,7 @@
    },
    {
     "label": "Rexford H. Talbert, as cited by Belsinger",
+    "house": false,
     "source_ids": [
      "src-1d01f68073"
     ],
