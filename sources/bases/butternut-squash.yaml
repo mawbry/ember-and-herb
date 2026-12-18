@@ -8,12 +8,11 @@ hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
 words:
+- word: nutlike
+  quote: This type of squash is slightly elongated with light tan skin and orange flesh, and a nutlike flavor.
+  source: ndsu-squash
 - word: sweetness
   quote: roasted root vegetables like sweet potato, butternut squash, and parsnips (sweetness meets the
     pepper’s heat)
   source: capsaicin-code
-held:
-- source: ndsu-squash
-  quote: This type of squash is slightly elongated with light tan skin and orange flesh, and a nutlike
-    flavor.
-  reason: '"Nutlike" maps to no direction in the current dictionary.'
+held: []

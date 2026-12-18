@@ -17,7 +17,7 @@
   "bases:bourbon.yaml": "37e186c2d73866e37e8fd7c14b853a3e6921c473cbd7a059f61b657391305048",
   "bases:brown-sugar.yaml": "5664148ebfeb02973009976c99f8f36bb4f090a2d84082ee0a2b0ccdfcacdbda",
   "bases:butter.yaml": "d80ab3fbe1b753e91dba87422cb3fede9d82b932994b3fa9ed7d1a19d85fcb3c",
-  "bases:butternut-squash.yaml": "9f0e5879f22b484ceac30e7275f4018cae076a542f67157e4aa46e06534339f5",
+  "bases:butternut-squash.yaml": "067d2e4dfda17f30a2d24e1863eafcb31fe157c350aa9e1300fa3fb3d66fdfba",
   "bases:cane-sugar.yaml": "221bc7bd8039df0b699d9b3d314e2c759048e0acce9791d3fbaa4f457485cf70",
   "bases:cane-vinegar.yaml": "4b92fd8beb311d8fb2039eabf107add6292084df2eeb9f1d93567479485ee3b3",
   "bases:capers.yaml": "7657938385cfb385476070bdcee24259e524ce007916caf9965437c3a341709e",
@@ -61,7 +61,7 @@
   "bases:malt-vinegar.yaml": "93b36e332d76ede9728c29adc792c2b22c81b3d832d61099f5471e7745733c67",
   "bases:mango.yaml": "ed573382769105380e482cb0c934e05c94fed68ddaeb4da698669d9e8845d300",
   "bases:maple-syrup.yaml": "77b2a157b3cde916838b2fe2f3d4ec7b9d6dc80c3a550bacccf4bd0075d52b70",
-  "bases:mayonnaise.yaml": "0063020bc4448049616c4c880c68ecbbdaa82182d4f7baf964de576546640527",
+  "bases:mayonnaise.yaml": "ee3cc0629f7fdc4fce90fbdff0d50d15170013102721beddbcb91bc4a5866a48",
   "bases:mezcal.yaml": "53da57eb87a43863cde9682e52780539f9f6a46eddb17d81a6572a6b44bcd9a5",
   "bases:miso.yaml": "f20d3db2abb39b3d5be4232a06500b1d2a7c39a26927d80ba54e950b4a81f7f4",
   "bases:molasses.yaml": "edbecf6f590a9dc167f7955d028982c8aadec2a777edf37d69e62d2581ae4845",
@@ -92,7 +92,7 @@
   "bases:rice-vinegar.yaml": "2f874c6e74b100e5662bb1248ba343c0439edb08162b13e21e056304c105eb92",
   "bases:roasted-red-pepper.yaml": "e838b29b3082d7cd5ff3c8d71b9d8c89902ba2439b97ca260445aa882f81d23a",
   "bases:roasted-tomato.yaml": "78399ad3083f9ea619e0fb5717bb3dc87d2c967179e1876b232985bbcc0d8982",
-  "bases:rum.yaml": "c4a7bac9793a6d490bd0b991791ca8f0319d5b8addaf215381b355814515399a",
+  "bases:rum.yaml": "f8531de36ae6a2975174e6371428e52c4cce3005443b14384541d6bf8b440704",
   "bases:sauerkraut.yaml": "0e0ba845cef4bd73ca820f742efc0464852f750f15f0485972fcf146e2074a8d",
   "bases:scallion.yaml": "3f096a85efcb58842fc6420fbb433ab2be7ccbbec35dc35ff1cb99684ba2e441",
   "bases:shallot.yaml": "ad41d8324e10a5a878c905d15957be93a4af01d0b8f6f0998eb6c0d33c98ae7e",
@@ -103,7 +103,7 @@
   "bases:sweet-potato.yaml": "eb61ad42ec454b2b33765343ecdf6d3ce7251d8eb734c2966c0993edbcbafc89",
   "bases:tahini.yaml": "2a91a23837e04fb5e3d19ee2ea2d0b06186d9d64bbed37cfaec5a278005d9456",
   "bases:tamarind-paste.yaml": "dcaa7575557432db96097b9443cbce9484aa08c422431c5f232b3abd00809f7d",
-  "bases:tequila.yaml": "ff17141a36dad3155d909820bc34ed40fcffe3487846aefb59aab2ed1c15b389",
+  "bases:tequila.yaml": "d244045ca2c3e2d4193d958e59b14572fcf18ad103693ccce9c16aa751a33f9d",
   "bases:toasted-sesame-oil.yaml": "5d498f3841ca3c669ffca4196da9371f5aaa2ab60a98f5a7dca4c18d7704e142",
   "bases:tomatillo.yaml": "a11d77434e1b2eff95c852d3a6730ef1ad4bdf75b1c3f84a96ffc03da838a242",
   "bases:tomato-paste.yaml": "62b20c5182cfb1fa8c2920f1e4aa36b4c836dee017ae57a660ac5f393ec3cca5",
@@ -542,7 +542,7 @@
   "ingredients": 463,
   "claims": 725,
   "aroma_groups": 179,
-  "flavor_words": 927,
+  "flavor_words": 931,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
@@ -550,6 +550,6 @@
   "formulas": 158,
   "pairings": 521,
   "flavor_profiles": 472,
-  "sources": 573
+  "sources": 574
  }
 }

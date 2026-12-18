@@ -61,23 +61,25 @@ DIRECTIONS = ["Sweet", "Fruity", "Bright", "Sour", "Green", "Floral", "Warm",
 #   - umami/savory/meaty/brothy words move from Earthy to Savory
 #   - "must" only matches musty (it used to match mustard)
 #   - capsaicin heat words (hot, heat, fiery, burn) never count in Pungent
+#   - added 18 Dec 2026 (Matt): "tang" (tanginess) -> Sour, "sugar" (burnt-sugar) -> Sweet,
+#     "nutlike"/"barrel" -> Earthy; "burnt" no longer counts as capsaicin heat
 TERM_DIRECTIONS = [
     (r"^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry)", ["Warm"]),
     (r"(citrus|lemon|lime|orange|zest|bright|bergamot|grapefruit|tangerine)", ["Bright"]),
     (r"(floral|flower|\brose\b|lavender|perfum|violet|jasmine|soapy|cologne)", ["Floral"]),
-    (r"(sweet|anise|licorice|liquorice|vanilla|honey|caramel|maple|molasses|marshmallow|tonka|almond|marzipan|chocolate|coffee|butterscotch|candy)", ["Sweet"]),
+    (r"(sweet|anise|licorice|liquorice|vanilla|honey|caramel|maple|molasses|marshmallow|tonka|almond|marzipan|chocolate|coffee|butterscotch|candy|sugar)", ["Sweet"]),
     (r"(fruit|apple|raisin|berry|berries|tropical|cherry|mango|peach|apricot|plum|prune|pineapple)", ["Fruity"]),
     (r"(herb|grass|green|leafy|hay|vegeta|celery|parsley|lovage|basil|tarragon|sage|rosemary|thyme|oregano|coriander|chive|fennel|fresh|pine|piny|resin|balsam|cucumber|\btea\b|refreshing|crisp)", ["Green"]),
     (r"(cool|cold|mint|menthol|camphor|eucalypt)", ["Cooling"]),
-    (r"(earth|musk|\bmusty\b|woody|nutty|toast|roast|mushroom|leather|tobacco|malty|fetid|fecal|mold|ferment)", ["Earthy"]),
+    (r"(earth|musk|\bmusty\b|woody|nutty|toast|roast|mushroom|leather|tobacco|malty|fetid|fecal|mold|ferment|nutlike|nut-like|barrel)", ["Earthy"]),
     (r"(savory|savoury|umami|meaty|brothy|fish|glutamate)", ["Savory"]),
     (r"(smok|charred|campfire|tarry)", ["Smoky"]),
     (r"(salt|briny|mineral)", ["Salty"]),
-    (r"(sour|tart|tangy|acid|vinegar)", ["Sour"]),
+    (r"(sour|tart|tang|acid|vinegar)", ["Sour"]),
     (r"(bitter|astringent|medicinal|medical|harsh|tannic)", ["Bitter"]),
     (r"(pungen|pepper|sharp|numb|tingl|biting|horseradish|radish|mustard|sulfur|sulphur|eggy|garlic|onion|allium|bite|ginger)", ["Pungent"]),
 ]
-HEAT_WORDS = r"(\bhot\b|heat|fiery|burn)"  # capsaicin-type heat: Pungent only for non-capsicum
+HEAT_WORDS = r"(\bhot\b|heat|fiery|burn(?!t))"  # capsaicin-type heat: Pungent only for non-capsicum
 
 
 def word_directions(term, capsicum):

@@ -8912,6 +8912,18 @@
  },
  {
   "subject": "vegetable/butternut-squash",
+  "word": "nutlike",
+  "layer": "sourced",
+  "quote": "This type of squash is slightly elongated with light tan skin and orange flesh, and a nutlike flavor.",
+  "source_ids": [
+   "src-a2b97f1584"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "vegetable/butternut-squash",
   "word": "sweetness",
   "layer": "sourced",
   "quote": "roasted root vegetables like sweet potato, butternut squash, and parsnips (sweetness meets the pepper’s heat)",
@@ -9872,7 +9884,9 @@
   "source_ids": [
    "src-02a65499e0"
   ],
-  "directions": []
+  "directions": [
+   "Sour"
+  ]
  },
  {
   "subject": "spirit/mezcal",
@@ -10535,6 +10549,30 @@
   ]
  },
  {
+  "subject": "spirit/rum",
+  "word": "barrel-aged",
+  "layer": "sourced",
+  "quote": "brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at bay",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spirit/rum",
+  "word": "burnt-sugar",
+  "layer": "sourced",
+  "quote": "brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at bay",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "ferment/sauerkraut",
   "word": "sour",
   "layer": "sourced",
@@ -10723,6 +10761,18 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "spirit/tequila",
+  "word": "barrel notes",
+  "layer": "sourced",
+  "quote": "dark rum or aged tequila (barrel notes for congruence, alcohol for solvent power)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
   ]
  },
  {

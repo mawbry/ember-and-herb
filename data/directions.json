@@ -36,7 +36,7 @@
    ]
   },
   {
-   "pattern": "(sweet|anise|licorice|liquorice|vanilla|honey|caramel|maple|molasses|marshmallow|tonka|almond|marzipan|chocolate|coffee|butterscotch|candy)",
+   "pattern": "(sweet|anise|licorice|liquorice|vanilla|honey|caramel|maple|molasses|marshmallow|tonka|almond|marzipan|chocolate|coffee|butterscotch|candy|sugar)",
    "directions": [
     "Sweet"
    ]
@@ -60,7 +60,7 @@
    ]
   },
   {
-   "pattern": "(earth|musk|\\bmusty\\b|woody|nutty|toast|roast|mushroom|leather|tobacco|malty|fetid|fecal|mold|ferment)",
+   "pattern": "(earth|musk|\\bmusty\\b|woody|nutty|toast|roast|mushroom|leather|tobacco|malty|fetid|fecal|mold|ferment|nutlike|nut-like|barrel)",
    "directions": [
     "Earthy"
    ]
@@ -84,7 +84,7 @@
    ]
   },
   {
-   "pattern": "(sour|tart|tangy|acid|vinegar)",
+   "pattern": "(sour|tart|tang|acid|vinegar)",
    "directions": [
     "Sour"
    ]
@@ -102,7 +102,7 @@
    ]
   }
  ],
- "heat_words_pungent_only_for_non_capsicum": "(\\bhot\\b|heat|fiery|burn)",
+ "heat_words_pungent_only_for_non_capsicum": "(\\bhot\\b|heat|fiery|burn(?!t))",
  "pepperscale_axis_crosswalk": {
   "sweet": "Sweet",
   "fruity": "Fruity",

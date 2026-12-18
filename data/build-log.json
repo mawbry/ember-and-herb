@@ -206,12 +206,6 @@
    "reason": "Rich, creamy and milky map to no direction in the current dictionary."
   },
   {
-   "subject": "vegetable/butternut-squash",
-   "source": "ndsu-squash",
-   "quote": "This type of squash is slightly elongated with light tan skin and orange flesh, and a nutlike flavor.",
-   "reason": "\"Nutlike\" maps to no direction in the current dictionary."
-  },
-  {
    "subject": "acid/cane-vinegar",
    "note": "Tatler Asia (2026) describes Ilocano cane vinegar (sukang Iloko) as bitter, smoky-sweet and faintly earthy, but that is one regional style, not cane vinegar in general."
   },
@@ -260,21 +254,11 @@
    "note": "No source I opened describes raisin flavor. Illinois Extension only says the sugars are concentrated, which isn't a flavor word."
   },
   {
-   "subject": "spirit/rum",
-   "source": "capsaicin-code",
-   "quote": "brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at bay",
-   "reason": "\"Barrel-aged\" and \"burnt-sugar\" map to no direction in the current dictionary."
-  },
-  {
    "subject": "allium/shallot",
    "direction": "Bitter",
    "source": "illinois-onions",
    "quote": "They're mild in flavor and shouldn't be overcooked or they will turn bitter.",
    "reason": "Bitter only describes overcooked shallots, a cooking fault, so it isn't counted (the same call as carrot's stress bitterness)."
-  },
-  {
-   "subject": "spirit/tequila",
-   "note": "The book only says aged tequila brings \"barrel notes\", which map to no direction."
   },
   {
    "subject": "spirit/white-wine",
