@@ -4,7 +4,7 @@
 
 const FORMATS = [
   { id: "hot-sauce", label: "Hot sauce",
-    hint: "Start with your peppers, then add your base: vinegars, citrus juice, oils, tomato, fruit, sweeteners, water and savory sauces are in the library. Add anything else as another ingredient so the heat estimate accounts for it." },
+    hint: "Start with your peppers, then add your base: vinegars, citrus juice, oils, tomato and tomatillo, fruit, vegetables, chocolate, coconut milk, fermented pastes, sweeteners, water and savory sauces are in the library. Add anything else as another ingredient so the heat estimate accounts for it." },
   { id: "rub", label: "Rub",
     hint: "A dry mix for the outside of meat, fish or vegetables. Peppers and spices from the library chart directly." },
   { id: "paste", label: "Paste",
@@ -418,7 +418,7 @@ function computePairing(c) {
       const g = itemInfo(b);
       const cat = g ? null : DATA.partnerCategories[nameKey(b.name)];
       const role = (g && g.kind === "acid") || ACID_CATS.has(cat) ? "acid"
-        : (g && g.kind === "oil") || FAT_CATS.has(cat) ? "fat" : null;
+        : (g && (g.kind === "oil" || g.kind === "fat")) || FAT_CATS.has(cat) ? "fat" : null;
       if (!role) continue;
       if (links.some((l) => l.type === "contrast" && l.kind === "pepperscale" && (l.a === b || l.b === b))) { linked.add(b.key); continue; }
       links.push({ kind: "rule", type: "contrast", role, a: b, peppers: heatItems });

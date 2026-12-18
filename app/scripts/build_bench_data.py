@@ -80,7 +80,7 @@ def parse_amount(text):
 #   2. Shared key aroma compounds (data/compounds.json, roles "dominant" or
 #      "characteristic" only), which is the book's own definition of congruence.
 #   3. The book's two contrast workhorses, acid and fat, applied by the bench
-#      to library bases of kind "acid" or "oil" when the mix has heat.
+#      to library bases of kind "acid", "oil" or "fat" when the mix has heat.
 # It also reads each pepper's aroma group (A-D) for the book's flavor chord.
 KEY_ROLES = {"dominant", "characteristic"}
 
@@ -94,7 +94,11 @@ CHIPOTLE_ID = "capsicum/chipotle-powder"
 PARTNER_SYNONYMS = {
     "vinegar": ["acid/distilled-vinegar", "acid/cider-vinegar", "other/vinegar-powder"],
     "lime": ["acid/lime-juice"],
-    "tomato": ["paste/tomato-paste"],
+    "roasted tomato": ["vegetable/tomato"],
+    "green tomato": ["vegetable/tomato"],
+    "coconut": ["fat/coconut-milk"],
+    "mexican chocolate": ["chocolate/dark-chocolate"],
+    "red pepper": ["vegetable/roasted-red-pepper"],
     "red onion": ["allium/onion"],
     "sesame": ["seed/sesame-seeds", "seed/black-sesame-seeds"],
     "sesame seed": ["seed/sesame-seeds", "seed/black-sesame-seeds"],

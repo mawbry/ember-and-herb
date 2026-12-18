@@ -6,6 +6,9 @@ kind: vegetable
 hot_sauce_lab_id: carrot
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: sweetness
+  quote: "carrot and sweet potato (natural sweetness in a savory form that lets the habanero’s fruit lead)"
+  source: capsaicin-code
 held:
-- note: The sources I found describe carrot flavor only by cultivar or as a defect (harsh, bitter when stressed). Empty state for now.
+- note: The extension sources I found describe carrot flavor only by cultivar or as a defect (harsh, bitter when stressed), so they aren't used.

@@ -1,0 +1,22 @@
+id: paste/gochujang
+name: Gochujang
+aliases:
+- korean chili paste
+- gochujang paste
+kind: paste
+hot_sauce_lab_id: null
+spiceography_slug: gochujang
+neutral: false
+words:
+- word: umami
+  quote: "The meju in gochujang is responsible for the sauce's distinctive umami note"
+  source: sp-gochujang
+held:
+- note: >-
+    The page calls gochujang spicy and lists sweet rice as an ingredient, but
+    doesn't describe its taste as sweet, so Sweet isn't recorded. "Spicy" is
+    chile heat, which the bench reads from SHU only.
+note: >-
+  Gochujang has chile in it, but there's no sourced SHU figure, so the bench's
+  heat estimate counts it as adding no heat. Treat the heat reading as low if
+  gochujang is a large share of the mix.

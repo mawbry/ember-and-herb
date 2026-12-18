@@ -1,0 +1,19 @@
+id: paste/tahini
+name: Tahini
+aliases:
+- sesame paste
+kind: paste
+hot_sauce_lab_id: null
+spiceography_slug: tahini
+neutral: false
+words:
+- word: toasted nut
+  quote: "Tahini has a toasted nut flavor similar to sesame seed oil"
+  source: sp-tahini
+- word: bitter
+  quote: "you should expect a slightly bitter aftertaste but it shouldn't be too bitter"
+  source: sp-tahini
+held: []
+note: >-
+  Sesame seeds are already in the library from SPICEography (sweet, nutty,
+  bitter). This row is the ground paste.

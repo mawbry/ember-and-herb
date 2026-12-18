@@ -1,0 +1,10 @@
+# Adds a sourced word to SPICEography's garlic specimen (allium/garlic).
+# The row itself stays SPICEography's; this file only adds words to it.
+extends: allium/garlic
+words:
+- word: savory
+  quote: "Tabasco’s vinegar-cushioned heat, butter’s rich fat, lemon’s bright acid, and garlic’s savory anchor combine into a sauce"
+  source: capsaicin-code
+note: >-
+  SPICEography's garlic specimen only records "bitter" (burnt garlic). The
+  page's raw and cooked descriptions are unfootnoted, so they stay out.

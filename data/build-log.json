@@ -205,7 +205,11 @@
   },
   {
    "subject": "vegetable/carrot",
-   "note": "The sources I found describe carrot flavor only by cultivar or as a defect (harsh, bitter when stressed). Empty state for now."
+   "note": "The extension sources I found describe carrot flavor only by cultivar or as a defect (harsh, bitter when stressed), so they aren't used."
+  },
+  {
+   "subject": "paste/gochujang",
+   "note": "The page calls gochujang spicy and lists sweet rice as an ingredient, but doesn't describe its taste as sweet, so Sweet isn't recorded. \"Spicy\" is chile heat, which the bench reads from SHU only."
   },
   {
    "subject": "acid/lemon-juice",
@@ -218,12 +222,11 @@
    "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
   },
   {
-   "subject": "fruit/orange",
-   "note": "Colorado State's orange page describes single varieties only (blood oranges sweet, navel juice slightly bitter). Empty state for now."
-  },
-  {
    "subject": "allium/shallot",
-   "note": "Texas A&M AgriLife only says shallots have a flavor distinct from onions. No source I opened names the flavor, so the row shows the empty state."
+   "direction": "Bitter",
+   "source": "illinois-onions",
+   "quote": "They're mild in flavor and shouldn't be overcooked or they will turn bitter.",
+   "reason": "Bitter only describes overcooked shallots, a cooking fault, so it isn't counted (the same call as carrot's stress bitterness)."
   }
  ]
 }

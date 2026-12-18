@@ -1,0 +1,21 @@
+id: vegetable/roasted-red-pepper
+name: Roasted red pepper
+aliases:
+- roasted red bell pepper
+- charred red bell pepper
+- roasted red peppers
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: toasted-roasted
+  quote: "Char builds new compounds in the toasted-roasted family, which is why a blistered red bell sits comfortably next to almonds, smoked paprika, even cocoa."
+  source: capsaicin-code
+- word: earthy roasted
+  quote: "dark chocolate, but only with a charred red bell — shared earthy roasted character"
+  source: capsaicin-code
+held: []
+note: >-
+  Roasted or charred red bell pepper, not a hot pepper. The raw bell pepper is
+  PepperScale's row (no heat). Both words count toward Earthy.

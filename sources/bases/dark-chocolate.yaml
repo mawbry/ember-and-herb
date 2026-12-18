@@ -1,0 +1,26 @@
+id: chocolate/dark-chocolate
+name: Dark chocolate
+aliases:
+- chocolate
+- cocoa
+- cocoa powder
+- unsweetened chocolate
+kind: chocolate
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: roasted-bitter
+  quote: "Cocoa and very dark chocolate are an exceptional pairing — both share dark-fruit and roasted-bitter character"
+  source: capsaicin-code
+- word: dark-fruit
+  quote: "Cocoa and very dark chocolate are an exceptional pairing — both share dark-fruit and roasted-bitter character"
+  source: capsaicin-code
+- word: bitterness
+  quote: "The chocolate’s bitterness anchors the pepper’s smoke"
+  source: capsaicin-code
+held: []
+note: >-
+  The book's lines cover cocoa and very dark chocolate together, so cocoa is an
+  alias here. Milk chocolate and Mexican chocolate (with sugar and cinnamon)
+  would need their own rows.
