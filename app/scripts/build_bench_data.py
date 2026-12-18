@@ -188,8 +188,12 @@ def main():
             src = [sources[s] for s in v["source_ids"] if s in sources]
             credit = [{"title": s.get("title"), "publisher": s.get("publisher"), "url": s.get("url")}
                       for s in src]
+            if v.get("house"):
+                # SPICEography's own proportions; the page's sources only back the ingredient list.
+                credit = [{"title": "Basic version", "publisher": "SPICEography", "url": f.get("profile_url")}]
             versions.append({
                 "label": v["label"],
+                "house": bool(v.get("house")),
                 "hasAmounts": v["has_amounts"],
                 "mixedBasis": len(bases) > 1,
                 "note": v.get("note"),
