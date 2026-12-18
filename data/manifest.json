@@ -1,7 +1,7 @@
 {
  "built": "2026-12-18",
  "inputs": {
-  "bases:_sources.yaml": "84b9e19a926ae9f8623812e77cbdea3077e67c848dcd47006c5f0e71c6222ccc",
+  "bases:_sources.yaml": "4fb985265646bc8573f330731549468c1630efd232588f696d8cf08a3c09c306",
   "bases:agave.yaml": "5cfef3f816e264de450e60edf6737b55cfceb50253a721e9f34b72fd0ad78189",
   "bases:blueberry.yaml": "33b0a28ce93760ef59ac2e22d01ae5d7fa5c6de58661b087c0e2adf4fcfd3e2c",
   "bases:brown-sugar.yaml": "5664148ebfeb02973009976c99f8f36bb4f090a2d84082ee0a2b0ccdfcacdbda",
@@ -19,7 +19,7 @@
   "bases:gochujang.yaml": "dba333e1f783b5b29f6ff066bb48e57994eeb8d3d514911b615039831fe44e91",
   "bases:honey.yaml": "7c1830bfe25f4705b7df17c6e88da8e2a1ebe263a4b962ae3c8aa3d19cef7434",
   "bases:lemon-juice.yaml": "304407016902f1e1b4b2dd834355fe692cfc06b669c77980a012dd712fe9dcf9",
-  "bases:lime-juice.yaml": "df9cfc5b9a495abfce7ac6baa2636351da0768c16fec92d9fc54df4c9ddd11e4",
+  "bases:lime-juice.yaml": "6a7cf78726ab6757fa923c476f91e8071b89f75a81da77ce2443a92c31c7e31d",
   "bases:malt-vinegar.yaml": "93b36e332d76ede9728c29adc792c2b22c81b3d832d61099f5471e7745733c67",
   "bases:mango.yaml": "ed573382769105380e482cb0c934e05c94fed68ddaeb4da698669d9e8845d300",
   "bases:maple-syrup.yaml": "77b2a157b3cde916838b2fe2f3d4ec7b9d6dc80c3a550bacccf4bd0075d52b70",
@@ -475,7 +475,7 @@
   "ingredients": 396,
   "claims": 725,
   "aroma_groups": 179,
-  "flavor_words": 855,
+  "flavor_words": 854,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
@@ -483,6 +483,6 @@
   "formulas": 158,
   "pairings": 521,
   "flavor_profiles": 405,
-  "sources": 535
+  "sources": 534
  }
 }

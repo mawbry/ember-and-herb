@@ -27,5 +27,5 @@ Rules (Matt, 17 Dec 2026):
   `garlic.yaml` is the first.
 - The Capsaicin Code counts as an owned source (Matt, 18 Dec 2026). Quote only
   lines that describe the ingredient itself, not the pairing mechanism.
-- PROSEA text (also on Pl@ntUse) is CC BY-NC-SA 3.0 per prota4u.org; don't
-  add new PROSEA quotes until Matt decides.
+- PROSEA text (also on Pl@ntUse) is CC BY-NC-SA 3.0 per prota4u.org, so it
+  is out (Matt, 18 Dec 2026). validate.py rejects its license class.

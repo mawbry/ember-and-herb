@@ -28,8 +28,8 @@ prosea-lime:
   publisher: "Plant Resources of South-East Asia, via Pl@ntUse"
   url: "https://plantuse.plantnet.org/en/Citrus_aurantiifolia_(PROSEA)"
   kind: reference
-  license: cc_unconfirmed
-  license_note: "Pl@ntUse says Creative Commons; version not confirmed (same open item as the Spice Lab)"
+  license: cc_by_nc_sa
+  license_note: "PROSEA texts are CC BY-NC-SA 3.0 Netherlands per prosea.prota4u.org (checked 18 Dec 2026); not for paid use. Kept here for the record only; no base cites it"
 ioc-sensory:
   title: "Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, COI/T.20/Doc. No 15/Rev. 11 (June 2024), section 4.3"
   publisher: "International Olive Council"

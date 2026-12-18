@@ -2724,18 +2724,6 @@
   "found_in": "spiceography:celery-flakes"
  },
  {
-  "id": "src-77cdd83667",
-  "title": "Citrus aurantiifolia (PROSEA), Ravie Sethpakdee",
-  "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
-  "url": "https://plantuse.plantnet.org/en/Citrus_aurantiifolia_(PROSEA)",
-  "kind": "reference",
-  "accessed": null,
-  "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed (same open item as the Spice Lab)",
-  "found_in": "bases:lime-juice.yaml"
- },
- {
   "id": "src-77fd6326d7",
   "title": "Pepper Heat (Carlos Hernandez-Garcia and Zhifen Zhang, The Ohio State University)",
   "publisher": "eXtension Plant Breeding and Genomics",

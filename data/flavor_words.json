@@ -9351,18 +9351,6 @@
  },
  {
   "subject": "acid/lime-juice",
-  "word": "acid",
-  "layer": "sourced",
-  "quote": "The rich flavour and acid taste make lime a favourite for hot and spicy dishes",
-  "source_ids": [
-   "src-77cdd83667"
-  ],
-  "directions": [
-   "Sour"
-  ]
- },
- {
-  "subject": "acid/lime-juice",
   "word": "tangy",
   "layer": "sourced",
   "quote": "Limes can be a salt substitute and will add a tangy flavor.",
