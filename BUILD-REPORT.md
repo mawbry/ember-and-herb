@@ -64,3 +64,14 @@ Matt approved three things after the pilot. Tomato paste gets Savory from the fr
 - **Empty state:** shallot, carrot and orange have no source that names their flavor for the item in general, so they show "No sourced flavor notes yet". Each base file's `held:` list says what was found.
 - **Neutral:** water (USGS) and refined peanut oil (SPICEography) join neutral oil.
 - **Narrow sources:** a few notes cover only part of the item. Blueberry's words come from UF's aromatic lines. Peach's note is about its smell. Molasses' Sweet note is about light molasses and its Bitter note is about blackstrap. Each base file's `note` says so.
+
+## PROSEA removed as a flavor source (18 Dec 2026)
+
+PROSEA texts on Pl@ntUse are CC BY-NC-SA 3.0 Netherlands (stated on prosea.prota4u.org), so they can't back the paid app. Matt chose to re-source or hold the flavor words and keep the compound and figure facts with credit.
+
+- **License class.** `build.py` now marks every PROSEA source `cc_by_nc_sa`. Other Pl@ntUse pages stay `cc_unconfirmed`.
+- **Flavor words.** SPICEography removed all 41 Spice Lab words that cited PROSEA (spiceography branch `claude/project-thread-2dblkw`). 7 came back from Gernot Katzer's Spice Pages, and Katzer's same sentences added 7 new words. 34 are held, listed in SPICEography's `data/lab/EXCLUDED.md`. Mexican oregano now has no sourced words. The build also holds any future word whose only source is non-commercial.
+- **Compounds.** The 129 compound rows that cite PROSEA keep the compound, role, share, part and credit, but `quote` is empty and `quote_withheld` says why.
+- **Figures.** The 130 claims that cite PROSEA are unchanged. They carry no quoted text, only values, scope and credit.
+- **Validation** fails if any flavor word cites a `cc_by_nc_sa` source, or if a compound row citing one carries a quote.
+- **Lime juice** still cites PROSEA on `main`. PR 9 removes it. Rebuild after PR 9 merges.
