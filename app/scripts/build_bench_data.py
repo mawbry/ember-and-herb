@@ -73,6 +73,104 @@ def parse_amount(text):
     return None, None
 
 
+# --- pairing read ---------------------------------------------------------
+# The bench's "Does it pair?" card uses The Capsaicin Code's three pairing
+# types (congruence, contrast, synergy) and reads three kinds of evidence:
+#   1. PepperScale's pepper pairings (data/pairings.json), book or derived.
+#   2. Shared key aroma compounds (data/compounds.json, roles "dominant" or
+#      "characteristic" only), which is the book's own definition of congruence.
+#   3. The book's two contrast workhorses, acid and fat, applied by the bench
+#      to library bases of kind "acid" or "oil" when the mix has heat.
+# It also reads each pepper's aroma group (A-D) for the book's flavor chord.
+KEY_ROLES = {"dominant", "characteristic"}
+
+# The pairing tool's "chipotle" entry has no PepperScale spine row, so the
+# dataset leaves its pairings unattached. Chipotle powder is ground chipotle,
+# so the bench attaches them there, and takes the tool's Group C for it.
+CHIPOTLE_ID = "capsicum/chipotle-powder"
+
+# Partner names that differ from the library's names. Each is shown to the
+# user as "listed for <partner>", so a near match never passes as exact.
+PARTNER_SYNONYMS = {
+    "vinegar": ["acid/distilled-vinegar", "acid/cider-vinegar", "other/vinegar-powder"],
+    "lime": ["acid/lime-juice"],
+    "tomato": ["paste/tomato-paste"],
+    "red onion": ["allium/onion"],
+    "sesame": ["seed/sesame-seeds", "seed/black-sesame-seeds"],
+    "sesame seed": ["seed/sesame-seeds", "seed/black-sesame-seeds"],
+    "salt": ["salt/table-salt", "salt/sea-salt", "salt/kosher-salt"],
+}
+
+
+def name_key(s):
+    s = re.sub(r"[^a-z0-9 ]", " ", s.lower().replace("ñ", "n").replace("í", "i").replace("á", "a"))
+    s = " ".join(s.split())
+    return s[:-1] if s.endswith("s") and not s.endswith("ss") else s
+
+
+def build_pairing_block(rows, by_id):
+    pairings = load("pairings")
+    compounds = load("compounds")
+    groups = {g["subject"]: g for g in load("aroma_groups")}
+
+    # Library lookup: name, aliases, and pepper names without "pepper".
+    lookup = {}
+    for r in rows:
+        if r.get("parent"):
+            continue  # forms resolve through their parent at runtime
+        keys = {r["name"], *(r.get("aliases") or [])}
+        if r["kind"] == "capsicum":
+            keys |= {re.sub(r"\s+peppers?$", "", r["name"], flags=re.I)}
+        for k in keys:
+            lookup.setdefault(name_key(k), set()).add(r["id"])
+
+    def match(partner):
+        k = name_key(partner)
+        if k in lookup:
+            return sorted(lookup[k]), True
+        ids = [i for i in PARTNER_SYNONYMS.get(k, []) if i in by_id]
+        return ids, False
+
+    by_pepper = {}
+    for p in pairings:
+        pid = p["ingredient_id"] or (CHIPOTLE_ID if p["pairing_tool_id"] == "chipotle" else None)
+        if not pid or pid not in by_id:
+            continue
+        ids, exact = match(p["partner"])
+        entry = {"p": p["partner"], "k": name_key(p["partner"]), "t": p["type"],
+                 "c": p["category"], "h": p["hook"], "s": p["source"]}
+        if ids:
+            entry["ids"] = ids
+            if not exact:
+                entry["near"] = True
+        by_pepper.setdefault(pid, []).append(entry)
+
+    # Key aroma compounds per ingredient (sourced).
+    for c in compounds:
+        if c["role"] in KEY_ROLES and c["subject"] in by_id:
+            by_id[c["subject"]].setdefault("keyCompounds", set()).add(c["compound"])
+    for r in rows:
+        if "keyCompounds" in r:
+            r["keyCompounds"] = sorted(r["keyCompounds"])
+
+    # Aroma groups for the flavor chord.
+    for r in rows:
+        g = groups.get(r["id"])
+        if g:
+            r["group"] = g["group"]
+            r["groupSource"] = g["group_source"]
+    if CHIPOTLE_ID in by_id and "group" not in by_id[CHIPOTLE_ID]:
+        by_id[CHIPOTLE_ID]["group"] = "C"
+        by_id[CHIPOTLE_ID]["groupSource"] = "pairing_tool"
+
+    # Partner categories, so a typed-in "lime" or "crema" can be read as acid or fat.
+    partner_cats = {}
+    for p in pairings:
+        partner_cats.setdefault(name_key(p["partner"]), p["category"])
+
+    return {"pairings": by_pepper, "partnerCategories": partner_cats}
+
+
 def main():
     directions = load("directions")
     ingredients = load("ingredients")
@@ -204,6 +302,8 @@ def main():
             blends.append({"id": f["id"], "name": f["name"], "region": f.get("region"),
                            "url": f.get("profile_url"), "versions": versions})
 
+    pairing_block = build_pairing_block(rows, by_id)
+
     out = {
         "datasetBuilt": load("manifest").get("built"),
         "directions": directions["directions"],
@@ -212,6 +312,7 @@ def main():
         "ingredients": sorted(rows, key=lambda r: r["name"].lower()),
         "blends": sorted(blends, key=lambda b: b["name"].lower()),
         "sauces": sorted(sauces, key=lambda s: s["name"].lower()),
+        **pairing_block,
     }
     os.makedirs(os.path.dirname(OUT), exist_ok=True)
     with open(OUT, "w", encoding="utf-8") as fh:
