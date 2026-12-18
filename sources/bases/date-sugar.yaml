@@ -1,0 +1,15 @@
+id: sweetener/date-sugar
+name: Date sugar
+aliases: []
+kind: sweetener
+hot_sauce_lab_id: null
+spiceography_slug: date-sugar
+neutral: false
+words:
+- word: sweetness
+  quote: Aside from its sweetness, its predominant flavor note is that of butterscotch.
+  source: sp-date-sugar
+- word: butterscotch
+  quote: Aside from its sweetness, its predominant flavor note is that of butterscotch.
+  source: sp-date-sugar
+held: []

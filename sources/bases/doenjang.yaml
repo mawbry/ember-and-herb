@@ -1,0 +1,16 @@
+id: paste/doenjang
+name: Doenjang
+aliases:
+- korean soybean paste
+kind: paste
+hot_sauce_lab_id: null
+spiceography_slug: doenjang
+neutral: false
+words:
+- word: savory
+  quote: In general, they are intensely savory.
+  source: sp-doenjang
+- word: umami
+  quote: The breakdown of the soybean by fermentation gives the soybean paste a rich, umami flavor profile.
+  source: sp-doenjang
+held: []

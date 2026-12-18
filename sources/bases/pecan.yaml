@@ -1,0 +1,18 @@
+id: nut/pecan
+name: Pecan
+aliases:
+- pecans
+- toasted pecans
+kind: nut
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: roasted-nut
+  quote: Toasted almonds and pecans are textbook partners — shared roasted-nut compounds, plus enough
+    warm sweetness to ride the cascabel’s earthy side.
+  source: capsaicin-code
+- word: tannic-earthy
+  quote: Dark roasted nuts, especially walnut and pecan, share the pasilla’s slightly tannic-earthy quality.
+  source: capsaicin-code
+held: []

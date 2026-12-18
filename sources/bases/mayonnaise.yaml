@@ -1,0 +1,14 @@
+id: fat/mayonnaise
+name: Mayonnaise
+aliases:
+- mayo
+- aioli
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: mayonnaise
+neutral: false
+words:
+- word: tanginess
+  quote: Mayonnaise has a subtle tanginess from the mustard seed it contains and from its vinegar.
+  source: sp-mayonnaise
+held: []

@@ -1,0 +1,15 @@
+id: spirit/fino-sherry
+name: Fino sherry
+aliases:
+- sherry
+- manzanilla
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: savory-mineral-clean
+  quote: Manchego cheese, Iberian ham, and a fino sherry all rhyme for the same reason — all live in the
+    savory-mineral-clean register
+  source: capsaicin-code
+held: []

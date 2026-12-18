@@ -1,0 +1,14 @@
+id: vegetable/beet
+name: Beet
+aliases:
+- beets
+- beetroot
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: earthy
+  quote: Beet's earthy taste and smell come from a compound called geosmin.
+  source: mizzou-beets
+held: []

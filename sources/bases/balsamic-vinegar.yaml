@@ -1,0 +1,19 @@
+id: acid/balsamic-vinegar
+name: Balsamic vinegar
+aliases:
+- balsamic
+kind: acid
+hot_sauce_lab_id: null
+spiceography_slug: balsamic-vinegar
+neutral: false
+words:
+- word: sweet
+  quote: Balsamic vinegar has a sweet, fruity flavor
+  source: sp-balsamic
+- word: fruity
+  quote: Balsamic vinegar has a sweet, fruity flavor
+  source: sp-balsamic
+- word: dark-fruit-and-sweet
+  quote: dark balsamic vinegar (shared dark-fruit-and-sweet character
+  source: capsaicin-code
+held: []

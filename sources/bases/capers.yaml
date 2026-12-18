@@ -1,0 +1,19 @@
+id: savory/capers
+name: Capers
+aliases:
+- caper
+kind: savory
+hot_sauce_lab_id: null
+spiceography_slug: capers
+neutral: false
+words:
+- word: mustard
+  quote: The flavor of capers is similar to a combination of mustard and black peppercorn.
+  source: sp-capers
+- word: sharp
+  quote: Only after being pickled or salt-cured do they develop their sharp flavor profile.
+  source: sp-capers
+- word: briny
+  quote: capers and olives (briny partners that add savory salt the Calabrian can ride on)
+  source: capsaicin-code
+held: []

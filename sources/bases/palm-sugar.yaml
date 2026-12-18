@@ -1,0 +1,17 @@
+id: sweetener/palm-sugar
+name: Palm sugar
+aliases:
+- jaggery
+- gula melaka
+kind: sweetener
+hot_sauce_lab_id: null
+spiceography_slug: palm-sugar
+neutral: false
+words:
+- word: caramel
+  quote: Palm sugar's flavor is similar to that of brown sugar, but with strong notes of caramel and butterscotch.
+  source: sp-palm-sugar
+- word: butterscotch
+  quote: Palm sugar's flavor is similar to that of brown sugar, but with strong notes of caramel and butterscotch.
+  source: sp-palm-sugar
+held: []

@@ -1,0 +1,14 @@
+id: fruit/pear
+name: Pear
+aliases:
+- pears
+- asian pear
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: Eaten at the peak of ripeness, pears are sweet and succulent.
+  source: umaine-plums-pears
+held: []

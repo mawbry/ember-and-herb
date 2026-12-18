@@ -1,0 +1,15 @@
+id: fruit/cranberry
+name: Cranberry
+aliases:
+- cranberries
+- dried cranberry
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tart-sweet
+  quote: Dried cranberry and pomegranate molasses rhyme for the same reason; both add tart-sweet body.
+  source: capsaicin-code
+held: []
+note: The book line is about dried cranberry.

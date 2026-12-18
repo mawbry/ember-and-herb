@@ -1,0 +1,17 @@
+id: fruit/green-mango
+name: Green mango
+aliases:
+- unripe mango
+- raw mango
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tart
+  quote: green papaya and green mango — tart unripe fruits that share the pepper’s brightness
+  source: capsaicin-code
+- word: sharp tart
+  quote: The sharp tart mango pulls focus from the burn
+  source: capsaicin-code
+held: []

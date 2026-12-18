@@ -1,0 +1,14 @@
+id: fruit/prune
+name: Prune
+aliases:
+- prunes
+- dried plum
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: Prune-type plums—sweet types that dry well—are primarily available as dried fruit from California.
+  source: umaine-plums-pears
+held: []

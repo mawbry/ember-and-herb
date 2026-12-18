@@ -1,0 +1,14 @@
+id: fruit/date
+name: Date
+aliases:
+- dates
+- medjool date
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweetness
+  quote: They add moisture and sweetness to breads, muffins, bars and cookies.
+  source: illinois-dates
+held: []

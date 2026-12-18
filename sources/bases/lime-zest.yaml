@@ -1,0 +1,16 @@
+id: fruit/lime-zest
+name: Lime zest
+aliases:
+- lime peel
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: lime-zest
+neutral: false
+words:
+- word: tart
+  quote: Zest offers some of the tart notes that you would get from lime juice
+  source: sp-lime-zest
+- word: citrus
+  quote: lime juice and lime zest (bright acid plus shared citrus character)
+  source: capsaicin-code
+held: []

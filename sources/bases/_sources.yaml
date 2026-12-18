@@ -333,3 +333,262 @@ illinois-onions:
   kind: extension
   license: facts_only
   license_note: University extension page; facts and a short quote only
+uf-guava:
+  title: 'Guava Growing in the Florida Home Landscape, HS4/MG045 (Crane & Balerdi, 6 Jan 2020)'
+  publisher: UF/IFAS EDIS
+  url: https://ask.ifas.ufl.edu/publication/MG045
+  kind: extension
+  license: facts_only
+  license_note: University extension publication; facts and a short quote only
+illinois-apricots:
+  title: 'All about fruit: apricots (Jenna Smith, 10 Feb 2017)'
+  publisher: University of Illinois Extension
+  url: https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2017-02-10-all-about-fruit-apricots
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+illinois-raspberries:
+  title: 'Raspberries add a pop of color and nutrients (Jenna Smith, 29 Jul 2022)'
+  publisher: University of Illinois Extension
+  url: https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2022-07-29-raspberries-add-pop-color-and-nutrients-your
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+illinois-dates:
+  title: 'Date your dates (Jenna Smith, 6 Mar 2026)'
+  publisher: University of Illinois Extension
+  url: https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2026-03-06-date-dates
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+csu-cucumber:
+  title: 'Cucumbers - Food Source Information (Brewton & Van Tubbergen)'
+  publisher: Colorado State University, College of Health and Human Sciences
+  url: https://www.chhs.colostate.edu/fsi/food-articles/produce/cucumbers/
+  kind: extension
+  license: facts_only
+  license_note: University page; facts and a short quote only
+csu-avocado:
+  title: 'Avocados - Food Source Information (David Dekevich; pending external review)'
+  publisher: Colorado State University, College of Health and Human Sciences
+  url: https://www.chhs.colostate.edu/fsi/food-articles/produce/avocados/
+  kind: extension
+  license: facts_only
+  license_note: University page; facts and a short quote only
+csu-watermelon:
+  title: 'Watermelon - Food Source Information (Marisa Bunning)'
+  publisher: Colorado State University, College of Health and Human Sciences
+  url: https://www.chhs.colostate.edu/fsi/food-articles/produce/watermelon/
+  kind: extension
+  license: facts_only
+  license_note: University page; facts and a short quote only
+csu-pomegranate:
+  title: 'Pomegranates - Food Source Information (Breuner, Gorgon, Hanley & Bunning)'
+  publisher: Colorado State University, College of Health and Human Sciences
+  url: https://www.chhs.colostate.edu/fsi/food-articles/produce/pomegranates/
+  kind: extension
+  license: facts_only
+  license_note: University page; facts and a short quote only
+usu-apples:
+  title: 'Fruit and Vegetable Guide Series: Apples (Kathleen Riggs, 17 Oct 2022)'
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/nutrition/research/apples
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+usu-celery:
+  title: 'Fruit and Vegetable Guide Series: Celery (Stosich & Holmgren, 15 Feb 2023)'
+  publisher: Utah State University Extension
+  url: https://extension.usu.edu/nutrition/research/celery
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+umaine-plums-pears:
+  title: 'Bulletin #4265, Vegetables and Fruits for Health: Plums and Pears (Reimer; Hedstrom)'
+  publisher: University of Maine Cooperative Extension
+  url: https://extension.umaine.edu/publications/4265e/
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+mizzou-beets:
+  title: "It's hard to beat beets for nutrition (Linda Geist, 2 Jan 2018)"
+  publisher: University of Missouri Extension
+  url: https://extension.missouri.edu/news/its-hard-to-beat-beets-for-nutrition
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+cornell-grapefruit:
+  title: 'Cornell researchers find a way to make grapefruit juice more appealing (Blaine Friedlander, 24 Jun 1998)'
+  publisher: Cornell Chronicle
+  url: https://news.cornell.edu/node/278352
+  kind: university-news
+  license: facts_only
+  license_note: University news page; facts and a short quote only
+unl-leeks:
+  title: "Leeks: The Gourmet's Onion (Sarah Browning, 13 Feb 2022)"
+  publisher: Nebraska Extension in Lancaster County
+  url: https://lancaster.unl.edu/leeks-gourmets-onion/
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+ndsu-squash:
+  title: "Prairie Fare: Let's play 'name that squash' (Julie Garden-Robinson, 1 Nov 2018)"
+  publisher: NDSU Extension
+  url: https://www.ag.ndsu.edu/news/columns/prairie-fare/prairie-fare-let2019s-play-2018name-that-squash2019
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+sp-lime-zest:
+  title: 'Lime Zest: A Strong Citrus Note'
+  publisher: SPICEography
+  url: https://www.spiceography.com/lime-zest/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-lemon-zest:
+  title: 'Lemon Zest: The True Flavor Of Lemon'
+  publisher: SPICEography
+  url: https://www.spiceography.com/lemon-zest/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-kimchi:
+  title: 'Kimchi: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/kimchi/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-peanut-butter:
+  title: 'Peanut Butter: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/peanut-butter/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-date-sugar:
+  title: 'Date Sugar: A Sugar Like No Other'
+  publisher: SPICEography
+  url: https://www.spiceography.com/date-sugar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-capers:
+  title: 'Capers: A Flavorful Bud'
+  publisher: SPICEography
+  url: https://www.spiceography.com/capers/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-doenjang:
+  title: 'Doenjang Guide: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/doenjang/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-sauerkraut:
+  title: 'Sauerkraut: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/sauerkraut/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-doubanjiang:
+  title: 'Doubanjiang: History. Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/doubanjiang/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-ketchup:
+  title: 'Ketchup: A Vietnamese Condiment'
+  publisher: SPICEography
+  url: https://www.spiceography.com/ketchup/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-bonito-flakes:
+  title: 'Bonito Flakes: A Versatile Umami Source'
+  publisher: SPICEography
+  url: https://www.spiceography.com/bonito-flakes/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-almond-butter:
+  title: 'Almond Butter: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/almond-butter/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-walnut-butter:
+  title: 'Walnut Butter: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/walnut-butter/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-coconut-sugar:
+  title: 'Coconut Sugar: The Sustainable Sweetener'
+  publisher: SPICEography
+  url: https://www.spiceography.com/coconut-sugar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-palm-sugar:
+  title: 'Palm Sugar: A Healthier Sweet'
+  publisher: SPICEography
+  url: https://www.spiceography.com/palm-sugar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-sour-cream:
+  title: 'Sour Cream: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/sour-cream/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-mayonnaise:
+  title: 'Mayonnaise: A Minorcan Sauce'
+  publisher: SPICEography
+  url: https://www.spiceography.com/mayonnaise/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-ghee:
+  title: 'Ghee: India''s Clarified Butter'
+  publisher: SPICEography
+  url: https://www.spiceography.com/ghee/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-balsamic:
+  title: 'Balsamic Vinegar: The Healing Vinegar'
+  publisher: SPICEography
+  url: https://www.spiceography.com/balsamic-vinegar/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-butter:
+  title: 'Butter: The Ancient Milk-Based Cooking Fat'
+  publisher: SPICEography
+  url: https://www.spiceography.com/butter/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-greek-yogurt:
+  title: 'Greek Yogurt: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/greek-yogurt/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-palm-oil:
+  title: 'Palm Oil: An African Cooking Oil'
+  publisher: SPICEography
+  url: https://www.spiceography.com/palm-oil/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review

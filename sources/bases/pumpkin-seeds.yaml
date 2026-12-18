@@ -1,0 +1,15 @@
+id: nut/pumpkin-seeds
+name: Pumpkin seeds
+aliases:
+- pepitas
+- pumpkin seed
+kind: nut
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: toasted
+  quote: pumpkin seeds, pepitas (toasted seeds that meet the mulato’s nutty-roasted compounds)
+  source: capsaicin-code
+held: []
+note: Toasted pumpkin seeds.

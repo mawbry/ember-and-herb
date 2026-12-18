@@ -1,0 +1,15 @@
+id: other/coffee
+name: Coffee
+aliases:
+- espresso
+- brewed coffee
+- ground coffee
+kind: other
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: roasted-earthy
+  quote: since the shared roasted-earthy notes are why poblanos quietly show up in some moles and rubs
+  source: capsaicin-code
+held: []

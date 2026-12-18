@@ -1,0 +1,12 @@
+id: liquid/pickle-brine
+name: Pickle brine
+aliases:
+- pickle juice
+- dill pickle brine
+kind: liquid
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: No source I opened describes pickle brine flavor in general.

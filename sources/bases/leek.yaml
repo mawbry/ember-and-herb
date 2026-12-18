@@ -1,0 +1,14 @@
+id: allium/leek
+name: Leek
+aliases:
+- leeks
+kind: allium
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: mild onion
+  quote: They're easy to grow and delicious, with a taste all their own, very much like a mild onion.
+  source: unl-leeks
+held: []
+note: '"Onion" maps to Pungent in the dictionary; the source says mild.'

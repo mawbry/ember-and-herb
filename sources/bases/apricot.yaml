@@ -1,0 +1,14 @@
+id: fruit/apricot
+name: Apricot
+aliases:
+- apricots
+- dried apricot
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tartness
+  quote: Their slight tartness makes them particularly good for baking.
+  source: illinois-apricots
+held: []

@@ -1,0 +1,15 @@
+id: allium/red-onion
+name: Red onion
+aliases:
+- red onions
+- purple onion
+kind: allium
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sulfur-savory
+  quote: onion, especially red (sulfur-savory partner — pickled red onion plus manzano is a near-perfect
+    cold condiment)
+  source: capsaicin-code
+held: []

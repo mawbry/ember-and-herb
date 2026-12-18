@@ -1,0 +1,14 @@
+id: fruit/apple
+name: Apple
+aliases:
+- apples
+- green apple
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tart
+  quote: Fresh apples add crunch and a burst of tart flavor to salad recipes
+  source: usu-apples
+held: []

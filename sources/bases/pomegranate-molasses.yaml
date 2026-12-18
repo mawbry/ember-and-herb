@@ -1,0 +1,16 @@
+id: sweetener/pomegranate-molasses
+name: Pomegranate molasses
+aliases:
+- pomegranate syrup
+kind: sweetener
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tart-sweet
+  quote: Dried cranberry and pomegranate molasses rhyme for the same reason; both add tart-sweet body.
+  source: capsaicin-code
+held:
+- source: csu-pomegranate
+  quote: The tart flavor and refreshing sweetness of pomegranate is popular with consumers.
+  reason: About the fresh fruit, not the molasses; would fit a pomegranate row.

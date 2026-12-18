@@ -1,0 +1,22 @@
+id: paste/peanut-butter
+name: Peanut butter
+aliases: []
+kind: paste
+hot_sauce_lab_id: null
+spiceography_slug: peanut-butter
+neutral: false
+words:
+- word: nutty
+  quote: Peanut butter has a strong nutty taste with a subtle roasted coffee-like note.
+  source: sp-peanut-butter
+- word: roasted coffee-like
+  quote: Peanut butter has a strong nutty taste with a subtle roasted coffee-like note.
+  source: sp-peanut-butter
+- word: saltiness
+  quote: Most versions have a mild amount of saltiness with some sweetness.
+  source: sp-peanut-butter
+- word: sweetness
+  quote: Most versions have a mild amount of saltiness with some sweetness.
+  source: sp-peanut-butter
+held: []
+note: Salt and sweetness vary by brand, as the page says.

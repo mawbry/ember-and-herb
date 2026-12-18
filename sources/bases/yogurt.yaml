@@ -1,0 +1,18 @@
+id: fat/yogurt
+name: Yogurt
+aliases:
+- greek yogurt
+- plain yogurt
+- full-fat yogurt
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: greek-yogurt
+neutral: false
+words:
+- word: sourness
+  quote: It has the fermented sourness that you expect from yogurt and other cultured dairy products.
+  source: sp-greek-yogurt
+- word: bright
+  quote: yogurt or crema (bright dairy contrast that lifts the heavy stews)
+  source: capsaicin-code
+held: []

@@ -1,0 +1,15 @@
+id: fat/sour-cream
+name: Sour cream
+aliases: []
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: sour-cream
+neutral: false
+words:
+- word: creamy
+  quote: Sour cream’s flavor is mainly creamy.
+  source: sp-sour-cream
+- word: sour
+  quote: As the name suggests, it is also sour, but the sourness can vary depending on the product.
+  source: sp-sour-cream
+held: []

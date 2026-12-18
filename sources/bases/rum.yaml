@@ -1,0 +1,15 @@
+id: spirit/rum
+name: Rum
+aliases:
+- dark rum
+- aged rum
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- source: capsaicin-code
+  quote: brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at
+    bay
+  reason: '"Barrel-aged" and "burnt-sugar" map to no direction in the current dictionary.'
