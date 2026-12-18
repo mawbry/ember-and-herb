@@ -1,4 +1,4 @@
-// Ember and Herb flavor bench (prototype).
+// Flavor Architect flavor bench (prototype).
 // Reads /data/bench.json (built from the merged dataset by app/scripts/build_bench_data.py)
 // and computes everything in the browser. Nothing is sent anywhere.
 
