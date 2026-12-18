@@ -1,0 +1,24 @@
+id: fruit/passion-fruit
+name: Passion fruit
+aliases:
+- passionfruit
+- maracuya
+- passion fruit pulp
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: acidic
+  quote: "Passion fruit is famous for its pleasantly aromatic qualities and rich, acidic, and fruity flavor."
+  source: uf-passion-fruit
+- word: fruity
+  quote: "Passion fruit is famous for its pleasantly aromatic qualities and rich, acidic, and fruity flavor."
+  source: uf-passion-fruit
+- word: tart-tropical-berry
+  quote: "Passionfruit shares a tart-tropical-berry signature with the pepper."
+  source: capsaicin-code
+held: []
+note: >-
+  UF describes purple and yellow passion fruit grown in Florida. "Aromatic"
+  maps to no direction, so it isn't shown.

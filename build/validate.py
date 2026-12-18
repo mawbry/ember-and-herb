@@ -77,7 +77,7 @@ src_by_id = {s["id"]: s for s in load("sources")}
 base_ids = {i["id"] for i in ing.values() if i.get("is_base")}
 PAID_OK = {"owned", "cc_by", "cc_by_typical", "facts_only", "public_domain_us_gov", "cc_unconfirmed"}
 for w in load("flavor_words"):
-    if w["subject"] in base_ids:
+    if w["subject"] in base_ids or w.get("added_by") == "ember-and-herb":
         check(w["layer"] == "sourced", f"base word not sourced: {w['subject']} {w['word']}")
         for sid in w["source_ids"]:
             check(src_by_id[sid]["license"] in PAID_OK, f"base word with non-paid-use source: {w['subject']} {w['word']}")

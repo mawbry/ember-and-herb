@@ -6,9 +6,6 @@ hot_sauce_lab_id: lime-juice
 spiceography_slug: null
 neutral: false
 words:
-  - word: acid
-    quote: "The rich flavour and acid taste make lime a favourite for hot and spicy dishes"
-    source: prosea-lime
   - word: tangy
     quote: "Limes can be a salt substitute and will add a tangy flavor."
     source: usu-limes
@@ -18,6 +15,5 @@ held:
       No source I opened calls lime juice citrusy or bright in so many words,
       so Bright stays empty for now rather than assumed.
 note: >-
-  PROSEA describes the common (Key or Mexican) lime, Citrus aurantiifolia. It
-  calls the Tahiti (Persian) lime, the usual supermarket lime in the US, "acid
-  but less richly flavoured". The row covers lime juice in general.
+  PROSEA's "acid" line was removed on 18 Dec 2026 because PROSEA text is
+  CC BY-NC-SA (non-commercial). Sour now rests on Utah State's "tangy" only.

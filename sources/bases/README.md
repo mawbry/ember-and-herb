@@ -1,7 +1,9 @@
 # Bases
 
 Hand-authored rows for the non-pepper, non-spice building blocks of a sauce,
-rub or paste: vinegars, citrus juice, oils, pastes, aromatics and sweeteners.
+rub or paste: vinegars, citrus juice, oils, pastes, aromatics and sweeteners,
+and since 18 Dec 2026 the wider sauce ingredients (fruit, vegetables,
+chocolate, coconut milk, fermented pastes).
 `build/build.py` reads every `*.yaml` here as a third input next to PepperScale
 and SPICEography.
 
@@ -20,3 +22,10 @@ Rules (Matt, 17 Dec 2026):
 - Ids follow `kind/slug`. `hot_sauce_lab_id` links the row to PepperScale's
   Hot Sauce Lab block of the same name; `spiceography_slug` links to the
   SPICEography page, if there is one.
+- A file with `extends: <id>` (and no `id`) adds sourced words to a row that
+  already exists, such as a SPICEography specimen, without touching the row.
+  `garlic.yaml` is the first.
+- The Capsaicin Code counts as an owned source (Matt, 18 Dec 2026). Quote only
+  lines that describe the ingredient itself, not the pairing mechanism.
+- PROSEA text (also on Pl@ntUse) is CC BY-NC-SA 3.0 per prota4u.org, so it
+  is out (Matt, 18 Dec 2026). validate.py rejects its license class.

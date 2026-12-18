@@ -1,0 +1,24 @@
+id: vegetable/tomato
+name: Tomato
+aliases:
+- fresh tomato
+- tomatoes
+- ripe tomato
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: bright
+  quote: "the tomato adds bright acid and umami"
+  source: capsaicin-code
+- word: acid
+  quote: "the tomato adds bright acid and umami"
+  source: capsaicin-code
+- word: umami
+  quote: "the tomato adds bright acid and umami"
+  source: capsaicin-code
+held: []
+note: >-
+  Fresh tomato. The Umami Information Center line used for tomato paste is
+  also about fresh tomatoes and could be added as a second source.

@@ -6,6 +6,17 @@ kind: allium
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: savory
+  quote: "garlic and shallot (savory partners that give the bright top notes something to stand on)"
+  source: capsaicin-code
 held:
-- note: Texas A&M AgriLife only says shallots have a flavor distinct from onions. No source I opened names the flavor, so the row shows the empty state.
+- direction: Bitter
+  source: illinois-onions
+  quote: "They're mild in flavor and shouldn't be overcooked or they will turn bitter."
+  reason: >-
+    Bitter only describes overcooked shallots, a cooking fault, so it isn't
+    counted (the same call as carrot's stress bitterness).
+note: >-
+  Illinois Extension calls shallots mild. The bench counts words, not
+  strength, so "mild" isn't shown.

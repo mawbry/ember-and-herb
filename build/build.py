@@ -434,6 +434,25 @@ def main():
                 continue
             inputs[f"bases:{fn}"] = os.path.join(a.bases, fn)
             b = yaml.safe_load(open(os.path.join(a.bases, fn), encoding="utf-8"))
+            if b.get("extends"):
+                # Adds sourced words to a row that already exists (e.g. a
+                # SPICEography specimen); the row itself is not touched.
+                target = b["extends"]
+                if target not in known:
+                    warn.append(f"bases:{fn}: extends unknown id {target}; skipped")
+                    continue
+                for w in b.get("words") or []:
+                    if w["source"] not in bsrc:
+                        warn.append(f"bases:{fn}: unknown source {w['source']}; word '{w['word']}' dropped")
+                        continue
+                    out["flavor_words"].append({
+                        "subject": target, "word": w["word"].lower().strip(), "layer": "sourced",
+                        "quote": w["quote"], "source_ids": [src.add(bsrc[w["source"]], f"bases:{fn}")],
+                        "directions": word_directions(w["word"], False), "added_by": "ember-and-herb",
+                    })
+                for h in b.get("held") or []:
+                    base_held.append({"subject": target, **h})
+                continue
             if b["id"] in known:
                 warn.append(f"base {b['id']}: id already in the library; skipped")
                 continue

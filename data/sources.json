@@ -324,6 +324,18 @@
   "found_in": "spiceography:lavender"
  },
  {
+  "id": "src-0fa4c0cb12",
+  "title": "Tahini: The Seed Butter At The Heart Of Middle Eastern Cuisine",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/tahini/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:tahini.yaml"
+ },
+ {
   "id": "src-10869bb356",
   "title": "Spearmint",
   "publisher": "Encyclopaedia Britannica",
@@ -826,6 +838,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:szechuan-pepper"
+ },
+ {
+  "id": "src-23382cb485",
+  "title": "Tomatillos and Husk Tomatoes",
+  "publisher": "UF/IFAS Gardening Solutions",
+  "url": "https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/tomatillos",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:tomatillo.yaml"
  },
  {
   "id": "src-23721ae22d",
@@ -2208,6 +2232,18 @@
   "found_in": "spiceography:lemon-pepper"
  },
  {
+  "id": "src-5e298f640d",
+  "title": "Orange Peel: The Most Aromatic Part Of The Fruit",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/orange-peel/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:orange.yaml"
+ },
+ {
   "id": "src-5e5bb8efb7",
   "title": "Anise (Pimpinella anisum L.), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -2760,18 +2796,6 @@
   "found_in": "spiceography:celery-flakes"
  },
  {
-  "id": "src-77cdd83667",
-  "title": "Citrus aurantiifolia (PROSEA), Ravie Sethpakdee",
-  "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
-  "url": "https://plantuse.plantnet.org/en/Citrus_aurantiifolia_(PROSEA)",
-  "kind": "reference",
-  "accessed": null,
-  "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed (same open item as the Spice Lab)",
-  "found_in": "bases:lime-juice.yaml"
- },
- {
   "id": "src-77fd6326d7",
   "title": "Pepper Heat (Carlos Hernandez-Garcia and Zhifen Zhang, The Ohio State University)",
   "publisher": "eXtension Plant Breeding and Genomics",
@@ -3094,6 +3118,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:mole-powder"
+ },
+ {
+  "id": "src-8e3982a4b7",
+  "title": "Gochujang: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/gochujang/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:gochujang.yaml"
  },
  {
   "id": "src-8e6196c9e0",
@@ -6034,6 +6070,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:cinnamon"
+ },
+ {
+  "id": "src-f32f81d9c5",
+  "title": "The Passion Fruit in Florida, HS1406 (Bailey, Sarkhosh, Rezazadeh, Anderson, Chambers & Crane; modified 12 Nov 2024)",
+  "publisher": "UF/IFAS EDIS",
+  "url": "https://ask.ifas.ufl.edu/publication/HS1406",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension publication, copyright University of Florida; facts and a short quote only",
+  "found_in": "bases:passion-fruit.yaml"
  },
  {
   "id": "src-f35be29ef3",

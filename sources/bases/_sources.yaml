@@ -28,8 +28,8 @@ prosea-lime:
   publisher: "Plant Resources of South-East Asia, via Pl@ntUse"
   url: "https://plantuse.plantnet.org/en/Citrus_aurantiifolia_(PROSEA)"
   kind: reference
-  license: cc_unconfirmed
-  license_note: "Pl@ntUse says Creative Commons; version not confirmed (same open item as the Spice Lab)"
+  license: cc_by_nc_sa
+  license_note: "PROSEA texts are CC BY-NC-SA 3.0 Netherlands per prosea.prota4u.org (checked 18 Dec 2026); not for paid use. Kept here for the record only; no base cites it"
 ioc-sensory:
   title: "Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, COI/T.20/Doc. No 15/Rev. 11 (June 2024), section 4.3"
   publisher: "International Olive Council"
@@ -284,3 +284,52 @@ sp-molasses:
   kind: owned
   license: owned
   license_note: Matt's own site; page not yet through the SPICEography content review
+capsaicin-code:
+  title: 'The Capsaicin Code (field guide chapters)'
+  publisher: PepperScale
+  url: https://shop.pepperscale.com/p/the-capsaicin-code
+  kind: owned
+  license: owned
+  license_note: Matt's own book; approved as an owned source 18 Dec 2026. Only lines that describe the ingredient itself are quoted
+sp-orange-peel:
+  title: 'Orange Peel: The Most Aromatic Part Of The Fruit'
+  publisher: SPICEography
+  url: https://www.spiceography.com/orange-peel/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-tahini:
+  title: 'Tahini: The Seed Butter At The Heart Of Middle Eastern Cuisine'
+  publisher: SPICEography
+  url: https://www.spiceography.com/tahini/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+sp-gochujang:
+  title: 'Gochujang: History, Flavor, Benefits, Uses'
+  publisher: SPICEography
+  url: https://www.spiceography.com/gochujang/
+  kind: owned
+  license: owned
+  license_note: Matt's own site; page not yet through the SPICEography content review
+uf-tomatillo:
+  title: 'Tomatillos and Husk Tomatoes'
+  publisher: UF/IFAS Gardening Solutions
+  url: https://gardeningsolutions.ifas.ufl.edu/plants/edibles/vegetables/tomatillos
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only
+uf-passion-fruit:
+  title: 'The Passion Fruit in Florida, HS1406 (Bailey, Sarkhosh, Rezazadeh, Anderson, Chambers & Crane; modified 12 Nov 2024)'
+  publisher: UF/IFAS EDIS
+  url: https://ask.ifas.ufl.edu/publication/HS1406
+  kind: extension
+  license: facts_only
+  license_note: University extension publication, copyright University of Florida; facts and a short quote only
+illinois-onions:
+  title: 'The ultimate onion guide (Jenna Smith, 18 Apr 2025)'
+  publisher: University of Illinois Extension
+  url: https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2025-04-18-ultimate-onion-guide
+  kind: extension
+  license: facts_only
+  license_note: University extension page; facts and a short quote only

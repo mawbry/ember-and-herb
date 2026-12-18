@@ -5,8 +5,19 @@ aliases:
 - oranges
 kind: fruit
 hot_sauce_lab_id: orange
-spiceography_slug: null
+spiceography_slug: orange-peel
 neutral: false
-words: []
-held:
-- note: Colorado State's orange page describes single varieties only (blood oranges sweet, navel juice slightly bitter). Empty state for now.
+words:
+- word: citrus-floral
+  quote: "lime and orange (for acid distraction and for shared citrus-floral aromatics)"
+  source: capsaicin-code
+- word: sweetness
+  quote: "Orange fruits have a distinctive aroma and sweetness"
+  source: sp-orange-peel
+held: []
+note: >-
+  "Citrus-floral" is the book's word for aromatics the orange shares with the
+  habanero, so it counts once toward Bright and once toward Floral.
+  SPICEography's page is about orange peel; the sweetness line is about the
+  whole fruit. Colorado State's orange page describes single varieties only, so
+  it isn't used.

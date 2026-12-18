@@ -8705,6 +8705,18 @@
   ]
  },
  {
+  "subject": "vegetable/carrot",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "carrot and sweet potato (natural sweetness in a savory form that lets the habanero’s fruit lead)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "acid/cider-vinegar",
   "word": "tart",
   "layer": "sourced",
@@ -8753,6 +8765,18 @@
   ]
  },
  {
+  "subject": "fat/coconut-milk",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "the saturated fat wraps the heat into something manageable, and the natural sweetness flatters the pepper’s clean character",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "paste/crushed-tomato",
   "word": "sweet-sour",
   "layer": "sourced",
@@ -8775,6 +8799,43 @@
   ],
   "directions": [
    "Savory"
+  ]
+ },
+ {
+  "subject": "chocolate/dark-chocolate",
+  "word": "roasted-bitter",
+  "layer": "sourced",
+  "quote": "Cocoa and very dark chocolate are an exceptional pairing — both share dark-fruit and roasted-bitter character",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy",
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "chocolate/dark-chocolate",
+  "word": "dark-fruit",
+  "layer": "sourced",
+  "quote": "Cocoa and very dark chocolate are an exceptional pairing — both share dark-fruit and roasted-bitter character",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "chocolate/dark-chocolate",
+  "word": "bitterness",
+  "layer": "sourced",
+  "quote": "The chocolate’s bitterness anchors the pepper’s smoke",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bitter"
   ]
  },
  {
@@ -8886,6 +8947,31 @@
   ]
  },
  {
+  "subject": "allium/garlic",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "Tabasco’s vinegar-cushioned heat, butter’s rich fat, lemon’s bright acid, and garlic’s savory anchor combine into a sauce",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory"
+  ],
+  "added_by": "ember-and-herb"
+ },
+ {
+  "subject": "paste/gochujang",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "The meju in gochujang is responsible for the sauce's distinctive umami note",
+  "source_ids": [
+   "src-8e3982a4b7"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
   "subject": "sweetener/honey",
   "word": "sweet",
   "layer": "sourced",
@@ -8916,18 +9002,6 @@
   "quote": "Lemons are a fruit that is high in acid",
   "source_ids": [
    "src-4d98b5c562"
-  ],
-  "directions": [
-   "Sour"
-  ]
- },
- {
-  "subject": "acid/lime-juice",
-  "word": "acid",
-  "layer": "sourced",
-  "quote": "The rich flavour and acid taste make lime a favourite for hot and spicy dishes",
-  "source_ids": [
-   "src-77cdd83667"
   ],
   "directions": [
    "Sour"
@@ -9158,6 +9232,31 @@
   ]
  },
  {
+  "subject": "fruit/orange",
+  "word": "citrus-floral",
+  "layer": "sourced",
+  "quote": "lime and orange (for acid distraction and for shared citrus-floral aromatics)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright",
+   "Floral"
+  ]
+ },
+ {
+  "subject": "fruit/orange",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Orange fruits have a distinctive aroma and sweetness",
+  "source_ids": [
+   "src-5e298f640d"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "fruit/papaya",
   "word": "sweet",
   "layer": "sourced",
@@ -9167,6 +9266,43 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/passion-fruit",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Passion fruit is famous for its pleasantly aromatic qualities and rich, acidic, and fruity flavor.",
+  "source_ids": [
+   "src-f32f81d9c5"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/passion-fruit",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Passion fruit is famous for its pleasantly aromatic qualities and rich, acidic, and fruity flavor.",
+  "source_ids": [
+   "src-f32f81d9c5"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "fruit/passion-fruit",
+  "word": "tart-tropical-berry",
+  "layer": "sourced",
+  "quote": "Passionfruit shares a tart-tropical-berry signature with the pepper.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Fruity",
+   "Sour"
   ]
  },
  {
@@ -9324,6 +9460,42 @@
   ]
  },
  {
+  "subject": "vegetable/roasted-red-pepper",
+  "word": "toasted-roasted",
+  "layer": "sourced",
+  "quote": "Char builds new compounds in the toasted-roasted family, which is why a blistered red bell sits comfortably next to almonds, smoked paprika, even cocoa.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "vegetable/roasted-red-pepper",
+  "word": "earthy roasted",
+  "layer": "sourced",
+  "quote": "dark chocolate, but only with a charred red bell — shared earthy roasted character",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "allium/shallot",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "garlic and shallot (savory partners that give the bright top notes something to stand on)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
   "subject": "acid/sherry-vinegar",
   "word": "nutty",
   "layer": "sourced",
@@ -9369,6 +9541,30 @@
   ],
   "directions": [
    "Savory"
+  ]
+ },
+ {
+  "subject": "paste/tahini",
+  "word": "toasted nut",
+  "layer": "sourced",
+  "quote": "Tahini has a toasted nut flavor similar to sesame seed oil",
+  "source_ids": [
+   "src-0fa4c0cb12"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "paste/tahini",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "you should expect a slightly bitter aftertaste but it shouldn't be too bitter",
+  "source_ids": [
+   "src-0fa4c0cb12"
+  ],
+  "directions": [
+   "Bitter"
   ]
  },
  {
@@ -9420,6 +9616,54 @@
   ]
  },
  {
+  "subject": "vegetable/tomatillo",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Both have an acidic, yet sweet, flavor; husk tomatoes are the sweeter of the two.",
+  "source_ids": [
+   "src-23382cb485"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "vegetable/tomatillo",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Both have an acidic, yet sweet, flavor; husk tomatoes are the sweeter of the two.",
+  "source_ids": [
+   "src-23382cb485"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "vegetable/tomatillo",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "Tomatillo plays the same trick — bright tart fruit plus mellow pepper plus rich meat",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "vegetable/tomatillo",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Tomatillo plays the same trick — bright tart fruit plus mellow pepper plus rich meat",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
   "subject": "paste/tomato-paste",
   "word": "sweet-sour",
   "layer": "sourced",
@@ -9439,6 +9683,42 @@
   "quote": "Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates",
   "source_ids": [
    "src-1c0767360d"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "vegetable/tomato",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "the tomato adds bright acid and umami",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "vegetable/tomato",
+  "word": "acid",
+  "layer": "sourced",
+  "quote": "the tomato adds bright acid and umami",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "vegetable/tomato",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "the tomato adds bright acid and umami",
+  "source_ids": [
+   "src-3ac3fe7fef"
   ],
   "directions": [
    "Savory"

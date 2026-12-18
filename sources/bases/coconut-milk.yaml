@@ -1,0 +1,17 @@
+id: fat/coconut-milk
+name: Coconut milk
+aliases:
+- coconut cream
+- full-fat coconut milk
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweetness
+  quote: "the saturated fat wraps the heat into something manageable, and the natural sweetness flatters the pepper’s clean character"
+  source: capsaicin-code
+held: []
+note: >-
+  Kind "fat", so the pairing read treats it like the oils: the book's fat
+  contrast when the mix has heat.

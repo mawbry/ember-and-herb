@@ -1,0 +1,23 @@
+id: vegetable/tomatillo
+name: Tomatillo
+aliases:
+- tomatillos
+- green tomatillo
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: acidic
+  quote: "Both have an acidic, yet sweet, flavor; husk tomatoes are the sweeter of the two."
+  source: uf-tomatillo
+- word: sweet
+  quote: "Both have an acidic, yet sweet, flavor; husk tomatoes are the sweeter of the two."
+  source: uf-tomatillo
+- word: bright
+  quote: "Tomatillo plays the same trick — bright tart fruit plus mellow pepper plus rich meat"
+  source: capsaicin-code
+- word: tart
+  quote: "Tomatillo plays the same trick — bright tart fruit plus mellow pepper plus rich meat"
+  source: capsaicin-code
+held: []
