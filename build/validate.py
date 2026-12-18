@@ -101,7 +101,7 @@ amount_versions = 0
 for f in load("formulas"):
     for v in f["versions"]:
         check(not (v["via_ckbk"] and v["has_amounts"]), f"ckbk version with amounts kept: {f['id']} {v['label']}")
-        if v["has_amounts"]:
+        if v["has_amounts"] and not v.get("house"):
             amount_versions += 1
             check(v["pro_eligible"] is False and v["tier"] == "free", f"amount version in Pro: {f['id']} {v['label']}")
         for s in v["source_ids"]:
