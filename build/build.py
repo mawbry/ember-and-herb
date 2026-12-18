@@ -211,6 +211,9 @@ def license_for(src):
         return "owned", "Matt's own site; disclose common ownership"
     if "ckbk" in blob:
         return "unknown", "ckbk subscription; terms not confirmed"
+    if "prosea" in blob:
+        return "cc_by_nc_sa", ("PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). "
+                               "Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried")
     if "pl@ntuse" in blob or "plantnet" in blob:
         return "cc_unconfirmed", "Pl@ntUse says Creative Commons; version not confirmed"
     if "katzer" in blob:
@@ -242,6 +245,9 @@ class Sources:
         rec = self.by_key[key]
         self.used.add(rec["id"])
         return rec["id"]
+
+    def non_commercial(self, sid):
+        return any(r["id"] == sid and r["license"] == "cc_by_nc_sa" for r in self.by_key.values())
 
     def records(self):
         return sorted((r for r in self.by_key.values() if r["id"] in self.used), key=lambda r: r["id"])
@@ -386,9 +392,17 @@ def main():
         spec_subject[slug] = subject
         capsicum = kind == "capsicum"
         for row in sp.get("flavor", []):
+            sids = resolve(slug, row["source_ids"], f"{slug} flavor '{row['term']}'")
+            # A flavor word may not rest on a non-commercial source (PROSEA).
+            ok = [s for s in sids if not src.non_commercial(s)]
+            if len(ok) < len(sids):
+                if not ok:
+                    warn.append(f"{slug} flavor '{row['term']}': only non-commercial sources; held")
+                    continue
+                warn.append(f"{slug} flavor '{row['term']}': non-commercial source dropped from row")
             out["flavor_words"].append({
                 "subject": subject, "word": row["term"].lower().strip(), "layer": "sourced",
-                "quote": row["quote"], "source_ids": resolve(slug, row["source_ids"], f"{slug} flavor '{row['term']}'"),
+                "quote": row["quote"], "source_ids": ok,
                 "directions": word_directions(row["term"], capsicum),
             })
         seen = set()
@@ -397,10 +411,15 @@ def main():
             if not cn or cn in seen:
                 continue
             seen.add(cn)
+            sids = resolve(slug, c["source_ids"], f"{slug} compound {c['name']}")
+            # Facts from a non-commercial source stay, credited; the sentence
+            # that carries them does not (Matt, 18 Dec 2026).
+            nc = any(src.non_commercial(s) for s in sids)
             out["compounds"].append({
                 "subject": subject, "compound": cn, "name_as_written": c["name"], "role": c.get("role"),
                 "share": c.get("share"), "part": c.get("part"), "descriptor": c.get("descriptor"),
-                "quote": c["quote"], "source_ids": resolve(slug, c["source_ids"], f"{slug} compound {c['name']}"),
+                "quote": None if nc else c["quote"], "source_ids": sids,
+                **({"quote_withheld": "non-commercial source; facts only"} if nc else {}),
             })
 
     # ---------------- Bases (hand-authored, sources/bases/) ----------------

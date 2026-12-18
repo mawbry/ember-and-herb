@@ -4835,39 +4835,12 @@
   "subject": "seed/anise-seed",
   "word": "sweet",
   "layer": "sourced",
-  "quote": "Anise tastes sweet and licorice-like, warmer and rounder than fennel, with a faintly herbal finish.",
+  "quote": "Katzer describes anise as sweet and very aromatic.",
   "source_ids": [
-   "src-459909119b",
-   "src-eb4f8f6437"
+   "src-5e5bb8efb7"
   ],
   "directions": [
    "Sweet"
-  ]
- },
- {
-  "subject": "seed/anise-seed",
-  "word": "warm",
-  "layer": "sourced",
-  "quote": "Anise tastes sweet and licorice-like, warmer and rounder than fennel, with a faintly herbal finish.",
-  "source_ids": [
-   "src-459909119b",
-   "src-eb4f8f6437"
-  ],
-  "directions": [
-   "Warm"
-  ]
- },
- {
-  "subject": "seed/anise-seed",
-  "word": "herbal",
-  "layer": "sourced",
-  "quote": "Anise tastes sweet and licorice-like, warmer and rounder than fennel, with a faintly herbal finish.",
-  "source_ids": [
-   "src-459909119b",
-   "src-eb4f8f6437"
-  ],
-  "directions": [
-   "Green"
   ]
  },
  {
@@ -4946,60 +4919,12 @@
   "subject": "herb/basil",
   "word": "sweet",
   "layer": "sourced",
-  "quote": "Today it's the sweet, green, faintly peppery herb behind pesto, a fixture of Italian tomato cooking, and an important ingredient in Thai food.",
+  "quote": "Katzer describes the Mediterranean basil common in Western kitchens as having a sweet and aromatic fragrance.",
   "source_ids": [
-   "src-c68ec6cbc3"
+   "src-d7ff333754"
   ],
   "directions": [
    "Sweet"
-  ]
- },
- {
-  "subject": "herb/basil",
-  "word": "green",
-  "layer": "sourced",
-  "quote": "Today it's the sweet, green, faintly peppery herb behind pesto, a fixture of Italian tomato cooking, and an important ingredient in Thai food.",
-  "source_ids": [
-   "src-c68ec6cbc3"
-  ],
-  "directions": [
-   "Green"
-  ]
- },
- {
-  "subject": "herb/basil",
-  "word": "peppery",
-  "layer": "sourced",
-  "quote": "Today it's the sweet, green, faintly peppery herb behind pesto, a fixture of Italian tomato cooking, and an important ingredient in Thai food.",
-  "source_ids": [
-   "src-c68ec6cbc3"
-  ],
-  "directions": [
-   "Pungent"
-  ]
- },
- {
-  "subject": "herb/basil",
-  "word": "herbaceous",
-  "layer": "sourced",
-  "quote": "PROSEA describes French-type oil as sweet-spicy, slightly green and fresh, and Réunion-type oil as coarser and more herbaceous, with a slightly camphor-like top note.",
-  "source_ids": [
-   "src-c68ec6cbc3"
-  ],
-  "directions": [
-   "Green"
-  ]
- },
- {
-  "subject": "herb/basil",
-  "word": "camphor-like",
-  "layer": "sourced",
-  "quote": "PROSEA describes French-type oil as sweet-spicy, slightly green and fresh, and Réunion-type oil as coarser and more herbaceous, with a slightly camphor-like top note.",
-  "source_ids": [
-   "src-c68ec6cbc3"
-  ],
-  "directions": [
-   "Cooling"
   ]
  },
  {
@@ -5122,18 +5047,6 @@
  },
  {
   "subject": "seed/black-mustard-seeds",
-  "word": "pungent",
-  "layer": "sourced",
-  "quote": "PROSEA calls allyl isothiocyanate aggressive and responsible for the pungent taste, and notes that it irritates mucous membranes and skin.",
-  "source_ids": [
-   "src-016fdf1caf"
-  ],
-  "directions": [
-   "Pungent"
-  ]
- },
- {
-  "subject": "seed/black-mustard-seeds",
   "word": "nutty",
   "layer": "sourced",
   "quote": "Seeds fried in fat or dry-toasted are no longer pungent but take on a nutty, smoky taste.",
@@ -5154,6 +5067,18 @@
   ],
   "directions": [
    "Smoky"
+  ]
+ },
+ {
+  "subject": "seed/black-mustard-seeds",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "Katzer notes that the dried seeds have no fragrance but develop a pungent taste after some chewing.",
+  "source_ids": [
+   "src-4b1372be8e"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
@@ -5203,18 +5128,6 @@
   ],
   "directions": [
    "Earthy"
-  ]
- },
- {
-  "subject": "seed/black-sesame-seeds",
-  "word": "bitter",
-  "layer": "sourced",
-  "quote": "Sesame seed is also rich in phytic and oxalic acid, which with calcium give it a slightly bitter taste.",
-  "source_ids": [
-   "src-4087e29b1c"
-  ],
-  "directions": [
-   "Bitter"
   ]
  },
  {
@@ -5390,45 +5303,6 @@
    "src-afe3bc5153"
   ],
   "directions": []
- },
- {
-  "subject": "other/celery-flakes",
-  "word": "green",
-  "layer": "sourced",
-  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
-  "source_ids": [
-   "src-9ae1c6eef6",
-   "src-766d5a3748"
-  ],
-  "directions": [
-   "Green"
-  ]
- },
- {
-  "subject": "other/celery-flakes",
-  "word": "savory",
-  "layer": "sourced",
-  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
-  "source_ids": [
-   "src-9ae1c6eef6",
-   "src-766d5a3748"
-  ],
-  "directions": [
-   "Savory"
-  ]
- },
- {
-  "subject": "other/celery-flakes",
-  "word": "bitter",
-  "layer": "sourced",
-  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
-  "source_ids": [
-   "src-9ae1c6eef6",
-   "src-766d5a3748"
-  ],
-  "directions": [
-   "Bitter"
-  ]
  },
  {
   "subject": "seed/celery-seeds",
@@ -6067,18 +5941,6 @@
  },
  {
   "subject": "seed/fennel-seed",
-  "word": "sweet",
-  "layer": "sourced",
-  "quote": "The seed itself tastes sweet and anise-like, mostly thanks to anethole, the same compound in anise seed and star anise.",
-  "source_ids": [
-   "src-52795365a8"
-  ],
-  "directions": [
-   "Sweet"
-  ]
- },
- {
-  "subject": "seed/fennel-seed",
   "word": "anise",
   "layer": "sourced",
   "quote": "The seeds and oil suggest anise in smell and taste, and anethole and fenchone are the main components of the oil.",
@@ -6087,42 +5949,6 @@
   ],
   "directions": [
    "Sweet"
-  ]
- },
- {
-  "subject": "seed/fennel-seed",
-  "word": "pungent",
-  "layer": "sourced",
-  "quote": "Bitter-fennel fruits smell and taste pungent and camphor-like.",
-  "source_ids": [
-   "src-52795365a8"
-  ],
-  "directions": [
-   "Pungent"
-  ]
- },
- {
-  "subject": "seed/fennel-seed",
-  "word": "camphor-like",
-  "layer": "sourced",
-  "quote": "Bitter-fennel fruits smell and taste pungent and camphor-like.",
-  "source_ids": [
-   "src-52795365a8"
-  ],
-  "directions": [
-   "Cooling"
-  ]
- },
- {
-  "subject": "seed/fennel-seed",
-  "word": "bitter",
-  "layer": "sourced",
-  "quote": "PROSEA splits cultivated fennel seed into two groups: sweet fennel, with sweet-tasting fruits, and bitter or common fennel, whose fruits have a bitter aftertaste.",
-  "source_ids": [
-   "src-52795365a8"
-  ],
-  "directions": [
-   "Bitter"
   ]
  },
  {
@@ -6150,15 +5976,15 @@
   ]
  },
  {
-  "subject": "seed/fenugreek",
-  "word": "curry",
+  "subject": "seed/fennel-seed",
+  "word": "sweet",
   "layer": "sourced",
-  "quote": "PROSEA credits sotolon with fenugreek's characteristic \"curry\" aroma",
+  "quote": "Katzer describes the fruits of sweet fennel as sweet and aromatic, similar to anise.",
   "source_ids": [
-   "src-c4d10c10d3"
+   "src-1148f747f5"
   ],
   "directions": [
-   "Warm"
+   "Sweet"
   ]
  },
  {
@@ -6174,6 +6000,18 @@
   ]
  },
  {
+  "subject": "seed/fenugreek",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Katzer describes the seeds as having a bitter and aromatic taste.",
+  "source_ids": [
+   "src-f0cff78c21"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
   "subject": "root/fingerroot",
   "word": "medical",
   "layer": "sourced",
@@ -6183,18 +6021,6 @@
   ],
   "directions": [
    "Bitter"
-  ]
- },
- {
-  "subject": "allium/garlic-chives",
-  "word": "garlic",
-  "layer": "sourced",
-  "quote": "PROSEA says the leaves taste and smell mildly of garlic",
-  "source_ids": [
-   "src-a2bc3d2fb1"
-  ],
-  "directions": [
-   "Pungent"
   ]
  },
  {
@@ -6761,30 +6587,6 @@
  },
  {
   "subject": "herb/houttuynia-cordata-the-fish-herb",
-  "word": "fish-like",
-  "layer": "sourced",
-  "quote": "PROSEA, on the other hand, plainly describes the crushed leaves as having a fish-like, fetid odor.",
-  "source_ids": [
-   "src-9126ad6ea0"
-  ],
-  "directions": [
-   "Savory"
-  ]
- },
- {
-  "subject": "herb/houttuynia-cordata-the-fish-herb",
-  "word": "fetid",
-  "layer": "sourced",
-  "quote": "PROSEA, on the other hand, plainly describes the crushed leaves as having a fish-like, fetid odor.",
-  "source_ids": [
-   "src-9126ad6ea0"
-  ],
-  "directions": [
-   "Earthy"
-  ]
- },
- {
-  "subject": "herb/houttuynia-cordata-the-fish-herb",
   "word": "aromatic",
   "layer": "sourced",
   "quote": "Katzer finds the taste aromatic and very close to Vietnamese coriander, with an astringent aftertaste.",
@@ -6803,18 +6605,6 @@
   ],
   "directions": [
    "Bitter"
-  ]
- },
- {
-  "subject": "herb/houttuynia-cordata-the-fish-herb",
-  "word": "fishy",
-  "layer": "sourced",
-  "quote": "Fishy is the word everyone reaches for, but it's not the whole story, and it depends on which plant you've got.",
-  "source_ids": [
-   "src-fb6d049c54"
-  ],
-  "directions": [
-   "Savory"
   ]
  },
  {
@@ -7028,18 +6818,6 @@
   ],
   "directions": [
    "Green"
-  ]
- },
- {
-  "subject": "herb/kasuri-methi",
-  "word": "bitter",
-  "layer": "sourced",
-  "quote": "records the leaves as a vegetable and condiment in India despite their bitter taste",
-  "source_ids": [
-   "src-c4d10c10d3"
-  ],
-  "directions": [
-   "Bitter"
   ]
  },
  {
@@ -7332,14 +7110,38 @@
  },
  {
   "subject": "herb/lemongrass",
-  "word": "lemon",
+  "word": "fresh",
   "layer": "sourced",
-  "quote": "Lemongrass tastes of lemon without the sourness, and in a dish it brings brightness and perfume that work alongside lime instead of replacing it.",
+  "quote": "Katzer describes lemongrass as fresh and lemon-like, with a hint of rose fragrance.",
   "source_ids": [
-   "src-23721ae22d"
+   "src-530489c3bd"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/lemongrass",
+  "word": "lemon-like",
+  "layer": "sourced",
+  "quote": "Katzer describes lemongrass as fresh and lemon-like, with a hint of rose fragrance.",
+  "source_ids": [
+   "src-530489c3bd"
   ],
   "directions": [
    "Bright"
+  ]
+ },
+ {
+  "subject": "herb/lemongrass",
+  "word": "rose",
+  "layer": "sourced",
+  "quote": "Katzer describes lemongrass as fresh and lemon-like, with a hint of rose fragrance.",
+  "source_ids": [
+   "src-530489c3bd"
+  ],
+  "directions": [
+   "Floral"
   ]
  },
  {
@@ -7663,30 +7465,6 @@
   ]
  },
  {
-  "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
-  "word": "pungent",
-  "layer": "sourced",
-  "quote": "PROSEA keeps it simpler: stronger, sharper and more pungent than Origanum",
-  "source_ids": [
-   "src-1985dccc29"
-  ],
-  "directions": [
-   "Pungent"
-  ]
- },
- {
-  "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
-  "word": "peppery",
-  "layer": "sourced",
-  "quote": "Mexican oregano tastes recognizably of oregano, only louder: more resinous and peppery, with a citrusy edge Mediterranean oregano doesn't have.",
-  "source_ids": [
-   "src-1985dccc29"
-  ],
-  "directions": [
-   "Pungent"
-  ]
- },
- {
   "subject": "other/monosodium-glutamate",
   "word": "umami",
   "layer": "sourced",
@@ -7962,23 +7740,23 @@
  },
  {
   "subject": "herb/rosemary",
-  "word": "pungent",
+  "word": "resinous",
   "layer": "sourced",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
+  "quote": "Katzer calls rosemary strongly aromatic and resinous, with a smell reminiscent of camphor or eucalyptus, and slightly bitter.",
   "source_ids": [
-   "src-30c0a2ccda"
+   "src-5053df5149"
   ],
   "directions": [
-   "Pungent"
+   "Green"
   ]
  },
  {
   "subject": "herb/rosemary",
-  "word": "camphor-like",
+  "word": "camphor",
   "layer": "sourced",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
+  "quote": "Katzer calls rosemary strongly aromatic and resinous, with a smell reminiscent of camphor or eucalyptus, and slightly bitter.",
   "source_ids": [
-   "src-30c0a2ccda"
+   "src-5053df5149"
   ],
   "directions": [
    "Cooling"
@@ -7986,38 +7764,26 @@
  },
  {
   "subject": "herb/rosemary",
-  "word": "burning",
+  "word": "eucalyptus",
   "layer": "sourced",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
+  "quote": "Katzer calls rosemary strongly aromatic and resinous, with a smell reminiscent of camphor or eucalyptus, and slightly bitter.",
   "source_ids": [
-   "src-30c0a2ccda"
+   "src-5053df5149"
   ],
   "directions": [
-   "Pungent"
+   "Cooling"
   ]
  },
  {
   "subject": "herb/rosemary",
-  "word": "warm",
+  "word": "bitter",
   "layer": "sourced",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
+  "quote": "Katzer calls rosemary strongly aromatic and resinous, with a smell reminiscent of camphor or eucalyptus, and slightly bitter.",
   "source_ids": [
-   "src-30c0a2ccda"
+   "src-5053df5149"
   ],
   "directions": [
-   "Warm"
-  ]
- },
- {
-  "subject": "herb/rosemary",
-  "word": "piny",
-  "layer": "sourced",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
-  "source_ids": [
-   "src-30c0a2ccda"
-  ],
-  "directions": [
-   "Green"
+   "Bitter"
   ]
  },
  {
@@ -8034,62 +7800,14 @@
  },
  {
   "subject": "herb/sage",
-  "word": "savory",
-  "layer": "sourced",
-  "quote": "Sage tastes savory, bitter and astringent, with a strong camphor and pine-resin smell.",
-  "source_ids": [
-   "src-ee49d08b0d"
-  ],
-  "directions": [
-   "Savory"
-  ]
- },
- {
-  "subject": "herb/sage",
   "word": "bitter",
   "layer": "sourced",
-  "quote": "Sage tastes savory, bitter and astringent, with a strong camphor and pine-resin smell.",
+  "quote": "Katzer describes sage as slightly bitter and aromatic, and as a powerful spice that tends to dominate.",
   "source_ids": [
-   "src-ee49d08b0d"
+   "src-04847a67eb"
   ],
   "directions": [
    "Bitter"
-  ]
- },
- {
-  "subject": "herb/sage",
-  "word": "astringent",
-  "layer": "sourced",
-  "quote": "Sage tastes savory, bitter and astringent, with a strong camphor and pine-resin smell.",
-  "source_ids": [
-   "src-ee49d08b0d"
-  ],
-  "directions": [
-   "Bitter"
-  ]
- },
- {
-  "subject": "herb/sage",
-  "word": "camphor",
-  "layer": "sourced",
-  "quote": "Sage tastes savory, bitter and astringent, with a strong camphor and pine-resin smell.",
-  "source_ids": [
-   "src-ee49d08b0d"
-  ],
-  "directions": [
-   "Cooling"
-  ]
- },
- {
-  "subject": "herb/sage",
-  "word": "pine-resin",
-  "layer": "sourced",
-  "quote": "Sage tastes savory, bitter and astringent, with a strong camphor and pine-resin smell.",
-  "source_ids": [
-   "src-ee49d08b0d"
-  ],
-  "directions": [
-   "Green"
   ]
  },
  {
@@ -8150,18 +7868,6 @@
   ],
   "directions": [
    "Bright"
-  ]
- },
- {
-  "subject": "seed/sesame-seeds",
-  "word": "bitter",
-  "layer": "sourced",
-  "quote": "PROSEA notes a slight bitterness in sesame that comes from phytic and oxalic acids binding with calcium.",
-  "source_ids": [
-   "src-4087e29b1c"
-  ],
-  "directions": [
-   "Bitter"
   ]
  },
  {
@@ -8511,38 +8217,14 @@
  },
  {
   "subject": "herb/thyme",
-  "word": "savory",
+  "word": "smokiness",
   "layer": "sourced",
-  "quote": "Thyme tastes savory, sharp and a little medicinal, with a warmth that comes through even in long-cooked dishes.",
+  "quote": "Katzer finds dried thyme more intense than fresh, with a dominating smokiness; fresh thyme tastes softer and less smoky.",
   "source_ids": [
-   "src-8c0c6d9ade"
+   "src-0b4267cb28"
   ],
   "directions": [
-   "Savory"
-  ]
- },
- {
-  "subject": "herb/thyme",
-  "word": "medicinal",
-  "layer": "sourced",
-  "quote": "Thyme tastes savory, sharp and a little medicinal, with a warmth that comes through even in long-cooked dishes.",
-  "source_ids": [
-   "src-8c0c6d9ade"
-  ],
-  "directions": [
-   "Bitter"
-  ]
- },
- {
-  "subject": "herb/thyme",
-  "word": "warm",
-  "layer": "sourced",
-  "quote": "Thyme tastes savory, sharp and a little medicinal, with a warmth that comes through even in long-cooked dishes.",
-  "source_ids": [
-   "src-8c0c6d9ade"
-  ],
-  "directions": [
-   "Warm"
+   "Smoky"
   ]
  },
  {
@@ -8914,30 +8596,6 @@
   ],
   "directions": [
    "Pungent"
-  ]
- },
- {
-  "subject": "root/zedoary",
-  "word": "ginger",
-  "layer": "sourced",
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
-  "source_ids": [
-   "src-f490a63b87"
-  ],
-  "directions": [
-   "Pungent"
-  ]
- },
- {
-  "subject": "root/zedoary",
-  "word": "camphor",
-  "layer": "sourced",
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
-  "source_ids": [
-   "src-f490a63b87"
-  ],
-  "directions": [
-   "Cooling"
   ]
  },
  {

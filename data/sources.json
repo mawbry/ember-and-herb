@@ -19,8 +19,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:black-mustard-seeds"
  },
  {
@@ -58,6 +58,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:tandoori-masala"
+ },
+ {
+  "id": "src-04847a67eb",
+  "title": "Sage (Salvia officinalis L.), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Salv_off.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:sage"
  },
  {
   "id": "src-0529564849",
@@ -187,8 +199,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:lemon-basil"
  },
  {
@@ -228,6 +240,18 @@
   "found_in": "spiceography:cajun-seasoning"
  },
  {
+  "id": "src-0b4267cb28",
+  "title": "Thyme (Thymus vulgaris L.), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Thym_vul.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:thyme"
+ },
+ {
   "id": "src-0b81ba2a3d",
   "title": "Illicium verum (PROSEA), Vu Ngoc Lô",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -235,8 +259,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:star-anise"
  },
  {
@@ -334,6 +358,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:watermint"
+ },
+ {
+  "id": "src-1148f747f5",
+  "title": "Fennel (Foeniculum vulgare Mill.), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Foen_vul.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:fennel-seed"
  },
  {
   "id": "src-11509e8947",
@@ -523,8 +559,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:tarragon"
  },
  {
@@ -535,8 +571,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor"
  },
  {
@@ -607,8 +643,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "facts_only",
-  "license_note": "Assumed all rights reserved; facts only (not checked)",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:ceylon-cinnamon"
  },
  {
@@ -823,8 +859,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:lemongrass"
  },
  {
@@ -1087,8 +1123,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:rosemary"
  },
  {
@@ -1423,8 +1459,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:black-sesame-seeds"
  },
  {
@@ -1447,8 +1483,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:cilantro"
  },
  {
@@ -1483,8 +1519,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:fingerroot"
  },
  {
@@ -1740,6 +1776,18 @@
   "found_in": "spiceography:asafoetida"
  },
  {
+  "id": "src-5053df5149",
+  "title": "Rosemary (Rosmarinus officinalis L.), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Rosm_off.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:rosemary"
+ },
+ {
   "id": "src-506bd2ab97",
   "title": "Black Diamond Flake Sea Salt (product page)",
   "publisher": "The Meadow",
@@ -1831,8 +1879,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:bronze-fennel"
  },
  {
@@ -1846,6 +1894,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:costmary"
+ },
+ {
+  "id": "src-530489c3bd",
+  "title": "Lemon grass (Cymbopogon citratus), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Cymb_cit.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:lemongrass"
  },
  {
   "id": "src-5348a922d1",
@@ -2184,6 +2244,18 @@
   "found_in": "bases:orange.yaml"
  },
  {
+  "id": "src-5e5bb8efb7",
+  "title": "Anise (Pimpinella anisum L.), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Pimp_ani.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:anise-seed"
+ },
+ {
   "id": "src-5fe8ccfb1c",
   "title": "McCormick Culinary Chinese Five Spice, 1.0 lb (product page)",
   "publisher": "McCormick",
@@ -2383,8 +2455,8 @@
   "kind": "reference",
   "accessed": "2026-10-12",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:cumin"
  },
  {
@@ -2707,8 +2779,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:cloves"
  },
  {
@@ -2959,8 +3031,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:culantro"
  },
  {
@@ -2971,8 +3043,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:allspice"
  },
  {
@@ -2995,8 +3067,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:caraway-seeds"
  },
  {
@@ -3007,8 +3079,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:thyme"
  },
  {
@@ -3031,8 +3103,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "facts_only",
-  "license_note": "Assumed all rights reserved; facts only (not checked)",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:cassia-cinnamon"
  },
  {
@@ -3163,8 +3235,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:parsley"
  },
  {
@@ -3178,18 +3250,6 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "spiceography:fajita-seasoning"
- },
- {
-  "id": "src-9126ad6ea0",
-  "title": "Houttuynia cordata (PROSEA)",
-  "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
-  "url": "https://uses.plantnet-project.org/en/Houttuynia_cordata_(PROSEA)",
-  "kind": "reference",
-  "accessed": "2026-10-13",
-  "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
-  "found_in": "spiceography:houttuynia-cordata-the-fish-herb"
  },
  {
   "id": "src-913bbef1b9",
@@ -3487,8 +3547,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:safflower"
  },
  {
@@ -3547,8 +3607,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:celery-flakes"
  },
  {
@@ -3780,18 +3840,6 @@
   "found_in": "spiceography:sand-ginger"
  },
  {
-  "id": "src-a2bc3d2fb1",
-  "title": "Allium tuberosum (PROSEA), Q.P. van der Meer, Diah Sulistiarini, Juliasri Djamal and Iman Raharjo",
-  "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
-  "url": "https://uses.plantnet-project.org/en/Allium_tuberosum_(PROSEA)",
-  "kind": "reference",
-  "accessed": "2026-10-13",
-  "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
-  "found_in": "spiceography:garlic-chives"
- },
- {
   "id": "src-a37344567c",
   "title": "Alpinia galanga (PROSEA), J.J.C. Scheffer and P.C.M. Jansen",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -3799,8 +3847,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:galangal"
  },
  {
@@ -3931,8 +3979,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:chervil"
  },
  {
@@ -4123,8 +4171,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:dill"
  },
  {
@@ -4267,8 +4315,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:cardamom"
  },
  {
@@ -4615,8 +4663,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:fenugreek"
  },
  {
@@ -4675,8 +4723,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:basil"
  },
  {
@@ -4819,8 +4867,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:thai-cardamom"
  },
  {
@@ -5191,9 +5239,21 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:achiote-powder"
+ },
+ {
+  "id": "src-d7ff333754",
+  "title": "Basil (Ocimum basilicum L.), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Ocim_bas.html",
+  "kind": "reference",
+  "accessed": "2026-12-18",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:basil"
  },
  {
   "id": "src-d838116696",
@@ -5719,8 +5779,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:mace"
  },
  {
@@ -5767,8 +5827,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:anise-seed"
  },
  {
@@ -5899,8 +5959,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:sage"
  },
  {
@@ -5978,14 +6038,14 @@
  {
   "id": "src-f0cff78c21",
   "title": "Fenugreek (Trigonella foenum-graecum L.), Gernot Katzer's Spice Pages",
-  "publisher": "Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
   "url": "https://gernot-katzers-spice-pages.com/engl/Trig_foe.html",
   "kind": "reference",
-  "accessed": "2026-10-13",
+  "accessed": "2026-12-18",
   "owned_by_matt": false,
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
-  "found_in": "spiceography:kasuri-methi"
+  "found_in": "spiceography:fenugreek"
  },
  {
   "id": "src-f0fd8deaa5",
@@ -6079,8 +6139,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:zedoary"
  },
  {
@@ -6091,8 +6151,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:black-pepper"
  },
  {
@@ -6199,8 +6259,8 @@
   "kind": "reference",
   "accessed": "2026-10-13",
   "owned_by_matt": false,
-  "license": "cc_unconfirmed",
-  "license_note": "Pl@ntUse says Creative Commons; version not confirmed",
+  "license": "cc_by_nc_sa",
+  "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:ginger"
  },
  {
