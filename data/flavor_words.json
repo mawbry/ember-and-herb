@@ -2491,7 +2491,9 @@
   "source_ids": [
    "src-c3770a6319"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "capsicum/hatch-peppers",
@@ -5019,7 +5021,9 @@
   "source_ids": [
    "src-eeb96241a5"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "salt/black-lava-salt",
@@ -8404,7 +8408,9 @@
   "source_ids": [
    "src-e08104f381"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "spice/vanilla",
@@ -8766,6 +8772,18 @@
   ]
  },
  {
+  "subject": "fat/avocado",
+  "word": "creamy",
+  "layer": "sourced",
+  "quote": "avocado (fat shield plus mild creamy sweetness, contrast and synergy at once)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
   "subject": "acid/balsamic-vinegar",
   "word": "sweet",
   "layer": "sourced",
@@ -8908,6 +8926,54 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "fat/butter",
+  "word": "rich",
+  "layer": "sourced",
+  "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+  "source_ids": [
+   "src-d8ceea0002"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
+  "subject": "fat/butter",
+  "word": "creamy",
+  "layer": "sourced",
+  "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+  "source_ids": [
+   "src-d8ceea0002"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
+  "subject": "fat/butter",
+  "word": "milky",
+  "layer": "sourced",
+  "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+  "source_ids": [
+   "src-d8ceea0002"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
+  "subject": "vegetable/butternut-squash",
+  "word": "nutlike",
+  "layer": "sourced",
+  "quote": "This type of squash is slightly elongated with light tan skin and orange flesh, and a nutlike flavor.",
+  "source_ids": [
+   "src-a2b97f1584"
+  ],
+  "directions": [
+   "Earthy"
   ]
  },
  {
@@ -9504,6 +9570,18 @@
   ]
  },
  {
+  "subject": "fat/ghee",
+  "word": "buttery",
+  "layer": "sourced",
+  "quote": "Ghee’s flavor profile is primarily rich and buttery with a slight sweetness.",
+  "source_ids": [
+   "src-07f17964a0"
+  ],
+  "directions": [
+   "Rich"
+  ]
+ },
+ {
   "subject": "paste/gochujang",
   "word": "umami",
   "layer": "sourced",
@@ -9872,7 +9950,9 @@
   "source_ids": [
    "src-02a65499e0"
   ],
-  "directions": []
+  "directions": [
+   "Sour"
+  ]
  },
  {
   "subject": "spirit/mezcal",
@@ -10535,6 +10615,30 @@
   ]
  },
  {
+  "subject": "spirit/rum",
+  "word": "barrel-aged",
+  "layer": "sourced",
+  "quote": "brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at bay",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spirit/rum",
+  "word": "burnt-sugar",
+  "layer": "sourced",
+  "quote": "brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at bay",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "ferment/sauerkraut",
   "word": "sour",
   "layer": "sourced",
@@ -10603,7 +10707,9 @@
   "source_ids": [
    "src-dd51d9b2cc"
   ],
-  "directions": []
+  "directions": [
+   "Rich"
+  ]
  },
  {
   "subject": "fat/sour-cream",
@@ -10723,6 +10829,18 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "spirit/tequila",
+  "word": "barrel notes",
+  "layer": "sourced",
+  "quote": "dark rum or aged tequila (barrel notes for congruence, alcohol for solvent power)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
   ]
  },
  {

@@ -7,6 +7,9 @@ kind: spirit
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
-held:
-- note: The book only says aged tequila brings "barrel notes", which map to no direction.
+words:
+- word: barrel notes
+  quote: dark rum or aged tequila (barrel notes for congruence, alcohol for solvent power)
+  source: capsaicin-code
+held: []
+note: Aged (añejo) tequila. Blanco tequila has no barrel notes and would need its own row.

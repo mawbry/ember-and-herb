@@ -4092,6 +4092,18 @@
   "found_in": "spiceography:sand-ginger"
  },
  {
+  "id": "src-a2b97f1584",
+  "title": "Prairie Fare: Let's play 'name that squash' (Julie Garden-Robinson, 1 Nov 2018)",
+  "publisher": "NDSU Extension",
+  "url": "https://www.ag.ndsu.edu/news/columns/prairie-fare/prairie-fare-let2019s-play-2018name-that-squash2019",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:butternut-squash.yaml"
+ },
+ {
   "id": "src-a37344567c",
   "title": "Alpinia galanga (PROSEA), J.J.C. Scheffer and P.C.M. Jansen",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -5566,6 +5578,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:baharat-seasoning"
+ },
+ {
+  "id": "src-d8ceea0002",
+  "title": "Butter: The Ancient Milk-Based Cooking Fat",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/butter/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:butter.yaml"
  },
  {
   "id": "src-d9441837b1",

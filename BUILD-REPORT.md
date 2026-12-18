@@ -22,7 +22,7 @@ If the PepperScale folder on Matt's Mac has changes that aren't pushed, they are
 ## Decisions applied
 
 - **SHU:** PepperScale's range is the headline for each of its 179 peppers. The 29 other SHU figures stay on file as claims, with their kind (measurement or attributed range), scope and source. They sit on the form they describe (for example, cayenne's measured cultivars sit on `capsicum/cayenne-pepper#powder`). Nothing is averaged.
-- **14 directions plus Heat:** Heat is read from the headline SHU only. Capsicum heat words ("hot", "heat", "fiery", "burn") are never counted in Pungent, and a chile's capsaicin never adds to Pungent.
+- **15 directions plus Heat** (Rich added 18 Dec 2026 for creamy, rich, milky and buttery words): Heat is read from the headline SHU only. Capsicum heat words ("hot", "heat", "fiery", "burn") are never counted in Pungent, and a chile's capsaicin never adds to Pungent.
 - **Two layers:** sourced words and PepperScale's 0-10 scores are separate tables, and `flavor_profiles.json` keeps them in separate fields.
 - **Forms:** the 9 matched chile powders are children of their pepper. Their own words and SHU figures stay on the form, never on the fresh or dried pod.
 - **Editorial estimates:** every score row carries `label: "editorial estimate"`. Its `score_source` tells the two kinds apart: `hand_set` (71 peppers in `AXES_OVERRIDES`) or `formula_locked_2026-11-13` (108 peppers from the locked formula). Matt approved this split on 15 Dec 2026.

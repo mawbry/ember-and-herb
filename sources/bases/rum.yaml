@@ -7,9 +7,15 @@ kind: spirit
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
-held:
-- source: capsaicin-code
+words:
+- word: barrel-aged
   quote: brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at
     bay
-  reason: '"Barrel-aged" and "burnt-sugar" map to no direction in the current dictionary.'
+  source: capsaicin-code
+- word: burnt-sugar
+  quote: brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at
+    bay
+  source: capsaicin-code
+held: []
+note: '"Barrel" words map to Earthy (woody) and "sugar" to Sweet, added to the dictionary 18 Dec 2026.
+  Dark rum.'

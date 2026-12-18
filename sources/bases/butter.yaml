@@ -6,8 +6,14 @@ kind: fat
 hot_sauce_lab_id: null
 spiceography_slug: butter
 neutral: false
-words: []
-held:
-- source: sp-butter
+words:
+- word: rich
   quote: Butter’s flavor is typically described as rich, creamy, and milky.
-  reason: Rich, creamy and milky map to no direction in the current dictionary.
+  source: sp-butter
+- word: creamy
+  quote: Butter’s flavor is typically described as rich, creamy, and milky.
+  source: sp-butter
+- word: milky
+  quote: Butter’s flavor is typically described as rich, creamy, and milky.
+  source: sp-butter
+held: []
