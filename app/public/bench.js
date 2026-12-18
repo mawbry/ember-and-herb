@@ -341,6 +341,237 @@ function renderTable(c) {
   ));
 }
 
+// ---------- pairing read ----------
+// The Capsaicin Code's three pairing types, as PepperScale's pairing tool words them.
+const PAIR_TYPES = {
+  congruence: { label: "Congruence", blurb: "Shared flavor compounds that reinforce each other." },
+  contrast: { label: "Contrast", blurb: "Opposing elements that balance the heat." },
+  synergy: { label: "Synergy", blurb: "Different compounds that create something new together." },
+};
+const BOOK_URL = "https://shop.pepperscale.com/p/the-capsaicin-code";
+const PAIRING_URL = "https://pepperscale.com/chili-pepper-flavor-pairing/";
+const ACID_CATS = new Set(["Citrus & Acid"]);
+const FAT_CATS = new Set(["Dairy & Fat"]);
+// The book's flavor chord: three registers, by aroma group.
+const REGISTERS = [
+  { id: "bass", label: "Bass", groups: ["C"], role: "the anchor: earthy, lingering depth" },
+  { id: "heart", label: "Heart", groups: ["A", "B"], role: "the identity: the pepper the sauce is named after" },
+  { id: "spark", label: "Spark", groups: ["D"], role: "the strike: sharp heat that hits first" },
+];
+const GROUP_NAME = { A: "Green & Grassy", B: "Fruity & Tropical", C: "Nutty, Earthy & Dried", D: "Sharp, Pungent & Floral" };
+
+function nameKey(s) {
+  let k = s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean).join(" ");
+  if (k.endsWith("s") && !k.endsWith("ss")) k = k.slice(0, -1);
+  return k;
+}
+function labelOf(it) { const ing = itemInfo(it); return ing ? ing.name : it.name; }
+// The ids an item answers to: its own, and its parent pepper's for a powder.
+function idsOf(it) {
+  const ing = itemInfo(it);
+  if (!ing) return [];
+  return ing.parent ? [ing.id, ing.parent] : [ing.id];
+}
+
+function computePairing(c) {
+  const items = c.live;
+  const links = [];
+  const linked = new Set();
+  const seen = new Set();
+  const add = (a, b, link) => {
+    const sig = [a.key, b.key].sort().join("|") + "|" + link.type + "|" + link.kind + "|" + (link.partner || link.compounds || "");
+    if (seen.has(sig)) return;
+    seen.add(sig);
+    links.push({ a, b, ...link });
+    linked.add(a.key); linked.add(b.key);
+  };
+  const samePepper = (a, b) => idsOf(a).some((x) => idsOf(b).includes(x));
+
+  // 1. PepperScale's pepper pairings.
+  for (const a of items) {
+    for (const pid of idsOf(a)) {
+      for (const p of DATA.pairings[pid] || []) {
+        for (const b of items) {
+          if (b === a || samePepper(a, b)) continue;
+          const hit = itemInfo(b)
+            ? (p.ids || []).some((x) => idsOf(b).includes(x))
+            : nameKey(b.name) === p.k;
+          if (hit) add(a, b, { kind: "pepperscale", type: p.t, partner: p.p, near: !!p.near && !!itemInfo(b), hook: p.h, source: p.s });
+        }
+      }
+    }
+  }
+  // 2. Shared key aroma compounds: the book's definition of congruence.
+  for (let i = 0; i < items.length; i++) {
+    for (let j = i + 1; j < items.length; j++) {
+      const A = itemInfo(items[i]), B = itemInfo(items[j]);
+      if (!A || !B || !A.keyCompounds || !B.keyCompounds || samePepper(items[i], items[j])) continue;
+      const shared = A.keyCompounds.filter((x) => B.keyCompounds.includes(x));
+      if (shared.length) add(items[i], items[j], { kind: "compound", type: "congruence", compounds: shared });
+    }
+  }
+  // 3. The book's two contrast workhorses, acid and fat, against the heat.
+  const heatItems = items.filter((it) => { const g = itemInfo(it); return g && g.shu && g.shu[1] > 0; });
+  if (heatItems.length) {
+    for (const b of items) {
+      const g = itemInfo(b);
+      const cat = g ? null : DATA.partnerCategories[nameKey(b.name)];
+      const role = (g && g.kind === "acid") || ACID_CATS.has(cat) ? "acid"
+        : (g && g.kind === "oil") || FAT_CATS.has(cat) ? "fat" : null;
+      if (!role) continue;
+      if (links.some((l) => l.type === "contrast" && l.kind === "pepperscale" && (l.a === b || l.b === b))) { linked.add(b.key); continue; }
+      links.push({ kind: "rule", type: "contrast", role, a: b, peppers: heatItems });
+      linked.add(b.key); heatItems.forEach((h) => linked.add(h.key));
+    }
+  }
+
+  // Which ingredients the read should expect to connect: everything with flavor.
+  // Typed-in ingredients count only when the pairing data knows their name (mango, honey);
+  // others (water, stock) are listed as outside our data instead of as unconnected.
+  const known = new Set(Object.keys(DATA.partnerCategories));
+  const outside = items.filter((it) => !itemInfo(it) && !known.has(nameKey(it.name)));
+  const considered = items.filter((it) => {
+    const g = itemInfo(it);
+    if (!g) return known.has(nameKey(it.name));
+    return !(g.kind === "salt" || g.neutral);
+  });
+  const unlinked = considered.filter((it) => !linked.has(it.key));
+  const specific = links.filter((l) => l.kind !== "rule").length;
+  let verdict;
+  if (considered.length < 2) verdict = "single";
+  else if (!links.length) verdict = "none";
+  else if (!unlinked.length && specific) verdict = "strong";
+  else verdict = "partial";
+
+  // Flavor chord from the peppers' aroma groups.
+  const chord = REGISTERS.map((r) => ({ ...r, peppers: [] }));
+  const ungrouped = [];
+  const peppers = items.filter((it) => { const g = itemInfo(it); return g && g.kind === "capsicum"; });
+  for (const it of peppers) {
+    let g = itemInfo(it);
+    if (!g.group && g.parent) g = { ...g, group: BY_ID.get(g.parent).group, groupSource: BY_ID.get(g.parent).groupSource };
+    if (!g.group) { ungrouped.push(labelOf(it)); continue; }
+    const reg = chord.find((r) => r.groups.includes(g.group));
+    reg.peppers.push({ name: labelOf(it), group: g.group, draft: g.groupSource === "draft" });
+  }
+  return { links, considered, unlinked, outside, verdict, chord, ungrouped, hasPeppers: peppers.length > 0 };
+}
+
+const VERDICT = {
+  single: { title: "Add a second ingredient", text: "The pairing read looks at how ingredients connect, so it needs at least two with flavor." },
+  none: { title: "No pairing evidence yet", text: "Nothing in our data connects these ingredients. That isn't a sign they clash; there's just no record either way. This is where tasting comes in." },
+  partial: { title: "Partly supported", text: "" },
+  strong: { title: "Well supported", text: "Every flavor ingredient connects to at least one other through PepperScale's pairings, a shared key aroma compound or the book's contrast rules." },
+};
+
+function typeTag(t) {
+  return el("span", { class: `ptag ptag-${t}`, text: PAIR_TYPES[t].label });
+}
+function linkRow(l) {
+  if (l.kind === "pepperscale") {
+    return el("li", {},
+      el("div", { class: "pl-head" },
+        el("strong", { text: `${labelOf(l.a)} + ${labelOf(l.b)}` }),
+        l.source === "book" ? el("span", { class: "pbadge", text: "From the book" }) : null),
+      el("div", { class: "pl-why", text: l.hook }),
+      el("div", { class: "pl-src" },
+        l.near ? `PepperScale lists this pairing for ${l.partner.toLowerCase()}. ` : "",
+        l.source === "book" ? "The Capsaicin Code field guide, via PepperScale's pairing tool." : "PepperScale pairing tool."),
+    );
+  }
+  if (l.kind === "compound") {
+    const A = itemInfo(l.a), B = itemInfo(l.b);
+    return el("li", {},
+      el("div", { class: "pl-head" }, el("strong", { text: `${labelOf(l.a)} + ${labelOf(l.b)}` })),
+      el("div", { class: "pl-why", text: `Both list ${l.compounds.join(", ")} as a key aroma compound, so they stack the same note.` }),
+      el("div", { class: "pl-src" }, "Compounds from the sourced profiles on ",
+        el("a", { href: A.url, target: "_blank", rel: "noopener", text: A.name }), " and ",
+        el("a", { href: B.url, target: "_blank", rel: "noopener", text: B.name }), "."),
+    );
+  }
+  const ps = l.peppers.map(labelOf).join(", ");
+  return el("li", {},
+    el("div", { class: "pl-head" }, el("strong", { text: `${labelOf(l.a)} against the heat of ${ps}` })),
+    el("div", { class: "pl-why", text: l.role === "acid"
+      ? "Acid is one of the book's two contrast workhorses: it hands the brain a brighter competing signal, so the burn shares attention. It doesn't neutralize the heat."
+      : "Fat is the book's other contrast workhorse: it wraps capsaicin and changes how the heat arrives, so more delicate aromas come through. It doesn't mute flavor." }),
+    el("div", { class: "pl-src", text: "A general rule from The Capsaicin Code, not a pairing listed for these peppers." }),
+  );
+}
+
+function renderPairing(c) {
+  const card = $("#pair-card");
+  const r = computePairing(c);
+  if (!c.live.length) {
+    fill(card, el("header", { class: "card-head" }, el("h3", { text: "Does it pair?" })),
+      el("p", { class: "hint", text: "Add ingredients to see how they connect: congruence, contrast and synergy, the pairing system from The Capsaicin Code." }));
+    return;
+  }
+  const v = VERDICT[r.verdict];
+  const linkedCount = r.considered.length - r.unlinked.length;
+  const verdictText = r.verdict === "partial"
+    ? `${linkedCount} of ${r.considered.length} flavor ingredients connect to the rest.`
+    : v.text;
+  const counts = Object.keys(PAIR_TYPES).map((t) => [t, r.links.filter((l) => l.type === t).length]);
+
+  const groups = Object.keys(PAIR_TYPES).map((t) => {
+    const ls = r.links.filter((l) => l.type === t);
+    if (!ls.length) return null;
+    return el("section", { class: "pgroup" },
+      el("h4", {}, typeTag(t), el("span", { class: "t-sub", text: ` ${PAIR_TYPES[t].blurb}` })),
+      el("ul", { class: "plinks" }, ls.map(linkRow)));
+  });
+
+  const unl = r.unlinked.length && r.verdict !== "single" && r.verdict !== "none"
+    ? el("p", { class: "punlinked" }, el("strong", { text: "No connection on record yet: " }),
+        r.unlinked.map(labelOf).join(", "),
+        ". That isn't a sign of a clash; our data has no record either way.")
+    : null;
+
+  const outsideNote = r.outside.length
+    ? el("p", { class: "punlinked", text: `Not in our pairing data, so not read: ${r.outside.map(labelOf).join(", ")}.` })
+    : null;
+
+  let chord = null;
+  if (r.hasPeppers) {
+    const missing = r.chord.filter((x) => !x.peppers.length);
+    const anyDraft = r.chord.some((x) => x.peppers.some((p) => p.draft));
+    chord = el("section", { class: "chord" },
+      el("h4", { text: "Flavor chord" }),
+      el("p", { class: "hint", text: "The Capsaicin Code builds a pepper profile in three registers. You don't need all three." }),
+      el("ul", { class: "chord-list" }, r.chord.map((x) => el("li", { class: x.peppers.length ? "on" : "off" },
+        el("span", { class: "reg", text: x.label }),
+        el("span", { class: "reg-role", text: x.role }),
+        el("span", { class: "reg-who", text: x.peppers.length
+          ? x.peppers.map((p) => `${p.name} (Group ${p.group}${p.draft ? "*" : ""})`).join(", ")
+          : `none yet (Group ${x.groups.join(" or ")})` })))),
+      missing.length && missing.length < 3
+        ? el("p", { class: "hint", text: `If it tastes flat, the book says to ask which register is missing; it's almost always the bass or the spark. Missing here: ${missing.map((x) => x.label.toLowerCase()).join(" and ")}.` })
+        : null,
+      r.ungrouped.length ? el("p", { class: "fine", text: `${r.ungrouped.join(", ")} ${r.ungrouped.length > 1 ? "have" : "has"} no aroma group yet, so ${r.ungrouped.length > 1 ? "they aren't" : "it isn't"} placed in the chord.` }) : null,
+      anyDraft ? el("p", { class: "fine", text: "* Group not yet confirmed against the book; PepperScale assigned it from the pepper's flavor profile." }) : null,
+    );
+  }
+
+  fill(card,
+    el("header", { class: "card-head" }, el("h3", { text: "Does it pair?" })),
+    el("div", { class: `verdict verdict-${r.verdict}` },
+      el("div", { class: "verdict-title", text: v.title }),
+      el("div", { class: "verdict-text", text: verdictText }),
+      r.links.length ? el("div", { class: "verdict-counts" }, counts.filter(([, n]) => n).map(([t, n]) => el("span", {}, typeTag(t), ` ${n}`))) : null,
+    ),
+    ...groups,
+    unl,
+    outsideNote,
+    chord,
+    el("p", { class: "fine" }, "This reads the evidence we have: PepperScale's ",
+      el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairing guide" }),
+      ", key aroma compounds named in each ingredient's sources, and the pairing system from ",
+      el("a", { href: BOOK_URL, target: "_blank", rel: "noopener", text: "The Capsaicin Code" }),
+      ". It can't taste the mix, and it can't spot a clash. Synergy is found by tasting, so it only shows where PepperScale lists it."),
+  );
+}
+
 // ---------- rendering: kin ----------
 function renderKin(c) {
   const ids = new Set(c.live.map((it) => it.id).filter(Boolean));
@@ -397,6 +628,7 @@ function renderReadout() {
   renderBars("words", c.words, 1);
   renderBars("scores", c.scores, 10);
   renderTable(c);
+  renderPairing(c);
   renderKin(c);
 }
 function renderAll() {
