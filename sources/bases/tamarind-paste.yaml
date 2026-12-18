@@ -1,0 +1,21 @@
+id: paste/tamarind-paste
+name: Tamarind paste
+aliases:
+- tamarind pulp
+- tamarind concentrate
+kind: paste
+hot_sauce_lab_id: null
+spiceography_slug: tamarind
+neutral: false
+words:
+- word: sweetness
+  quote: Tamarind has a sweetness paired with a distinctive and intense sourness
+  source: sp-tamarind
+- word: sourness
+  quote: Tamarind has a sweetness paired with a distinctive and intense sourness
+  source: sp-tamarind
+- word: molasses-like
+  quote: sweet to sour molasses-like flavor
+  source: uf-tamarind
+held: []
+note: Both sources describe tamarind pulp, which is what the paste is made from.

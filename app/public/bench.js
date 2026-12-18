@@ -4,7 +4,7 @@
 
 const FORMATS = [
   { id: "hot-sauce", label: "Hot sauce",
-    hint: "Start with your peppers, then add your base: vinegar, lime juice, oil, tomato paste, onion and sugar are in the library. Add anything else (fruit, water) as another ingredient so the heat estimate accounts for it." },
+    hint: "Start with your peppers, then add your base: vinegars, citrus juice, oils, tomato, fruit, sweeteners, water and savory sauces are in the library. Add anything else as another ingredient so the heat estimate accounts for it." },
   { id: "rub", label: "Rub",
     hint: "A dry mix for the outside of meat, fish or vegetables. Peppers and spices from the library chart directly." },
   { id: "paste", label: "Paste",
@@ -18,7 +18,8 @@ const FORMATS = [
 const KIND_LABEL = {
   capsicum: "Chile pepper", herb: "Herb", spice: "Spice", seed: "Seed", salt: "Salt",
   peppercorn: "Peppercorn", root: "Root", allium: "Allium", fruit: "Fruit", flower: "Flower", other: "Other",
-  acid: "Base · acid", oil: "Base · oil", paste: "Base · paste", sweetener: "Base · sweetener",
+  acid: "Base · acid", oil: "Base · oil", paste: "Base · paste", sauce: "Base · sauce", sweetener: "Base · sweetener",
+  liquid: "Base · liquid", vegetable: "Vegetable",
 };
 // Sequential ember ramp, light to dark, one step per heat band.
 const BAND_COLORS = ["#F1E4D0", "#F6C27A", "#EFA04F", "#D9662B", "#B2441B", "#7E2A12"];

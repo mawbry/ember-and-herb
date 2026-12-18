@@ -1,0 +1,20 @@
+id: acid/rice-vinegar
+name: Rice vinegar
+aliases:
+- rice wine vinegar
+kind: acid
+hot_sauce_lab_id: rice-vinegar
+spiceography_slug: rice-vinegar
+neutral: false
+words:
+- word: sweetness
+  quote: rice vinegars all have a mild sweetness
+  source: sp-rice-vinegar
+- word: sweet
+  quote: Mild, slightly sweet
+  source: escoffier-vinegar
+- word: tart
+  quote: acetic acid is responsible for the tart and pungent flavors
+  source: harvard-vinegar
+held: []
+note: Sour comes from Harvard's general description of vinegar, not one about this vinegar in particular (same approach Matt approved for tomato paste).

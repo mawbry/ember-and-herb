@@ -1,0 +1,27 @@
+id: acid/malt-vinegar
+name: Malt vinegar
+aliases: []
+kind: acid
+hot_sauce_lab_id: null
+spiceography_slug: malt-vinegar
+neutral: false
+words:
+- word: toasted
+  quote: It’s known for having a toasted, nutty flavor profile
+  source: sp-malt-vinegar
+- word: nutty
+  quote: It’s known for having a toasted, nutty flavor profile
+  source: sp-malt-vinegar
+- word: caramel
+  quote: Some people detect a mild caramel note as well
+  source: sp-malt-vinegar
+- word: malty
+  quote: Malty, toasty, mildly sweet
+  source: escoffier-vinegar
+- word: sweet
+  quote: Malty, toasty, mildly sweet
+  source: escoffier-vinegar
+- word: acidic
+  quote: Has a strong acidic flavor
+  source: harvard-vinegar
+held: []

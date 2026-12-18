@@ -1,0 +1,15 @@
+id: sweetener/honey
+name: Honey
+aliases: []
+kind: sweetener
+hot_sauce_lab_id: honey
+spiceography_slug: honey
+neutral: false
+words:
+- word: sweet
+  quote: Honey is primarily sweet with floral notes
+  source: sp-honey
+- word: floral
+  quote: Honey is primarily sweet with floral notes
+  source: sp-honey
+held: []

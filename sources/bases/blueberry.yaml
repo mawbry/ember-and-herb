@@ -1,0 +1,17 @@
+id: fruit/blueberry
+name: Blueberry
+aliases:
+- blueberries
+kind: fruit
+hot_sauce_lab_id: blueberry
+spiceography_slug: null
+neutral: false
+words:
+- word: floral
+  quote: using different words such as “floral,” “fruity,”
+  source: uf-blueberry
+- word: fruity
+  quote: using different words such as “floral,” “fruity,”
+  source: uf-blueberry
+held: []
+note: These are tasters' words for UF's aromatic blueberry lines, not blueberries in general.

@@ -1,0 +1,24 @@
+id: acid/red-wine-vinegar
+name: Red wine vinegar
+aliases: []
+kind: acid
+hot_sauce_lab_id: null
+spiceography_slug: red-wine-vinegar
+neutral: false
+words:
+- word: tart
+  quote: Red wine vinegar is extremely tart and astringent with strong tannin notes
+  source: sp-red-wine-vinegar
+- word: astringent
+  quote: Red wine vinegar is extremely tart and astringent with strong tannin notes
+  source: sp-red-wine-vinegar
+- word: fruity
+  quote: The fragrance can be described as fruity
+  source: sp-red-wine-vinegar
+- word: acidic
+  quote: Bold, acidic, slightly fruity
+  source: escoffier-vinegar
+- word: sharp
+  quote: Has an acidic and sharp flavor that varies with the type of wine used
+  source: harvard-vinegar
+held: []

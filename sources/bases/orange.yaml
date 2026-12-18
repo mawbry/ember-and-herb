@@ -1,0 +1,12 @@
+id: fruit/orange
+name: Orange
+aliases:
+- orange juice
+- oranges
+kind: fruit
+hot_sauce_lab_id: orange
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: Colorado State's orange page describes single varieties only (blood oranges sweet, navel juice slightly bitter). Empty state for now.

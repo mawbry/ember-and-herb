@@ -1,22 +1,17 @@
 id: paste/tomato-paste
 name: Tomato paste
-aliases: [tomato concentrate]
+aliases:
+- tomato concentrate
 kind: paste
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
 words:
-  - word: sweet-sour
-    quote: "sweet-sour flavor of tomatoes or tomato products"
-    source: foods-2020-tomato-paste
-held:
-  - direction: Savory
-    word: meaty
-    quote: "Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates"
-    source: umami-info-tomato
-    reason: >-
-      This describes fresh tomatoes, not paste. Most cooks would expect paste
-      to read savory, but I didn't find a source that says so about paste
-      itself. Your call whether a tomato source is close enough.
-note: >-
-  "Sweet-sour" counts once toward Sweet and once toward Sour.
+- word: sweet-sour
+  quote: sweet-sour flavor of tomatoes or tomato products
+  source: foods-2020-tomato-paste
+- word: meaty
+  quote: Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates
+  source: umami-info-tomato
+held: []
+note: '"Sweet-sour" counts once toward Sweet and once toward Sour. Savory comes from a source about fresh tomatoes, which Matt approved for paste on 17 Dec 2026.'

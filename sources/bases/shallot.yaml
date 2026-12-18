@@ -1,0 +1,11 @@
+id: allium/shallot
+name: Shallot
+aliases:
+- shallots
+kind: allium
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: Texas A&M AgriLife only says shallots have a flavor distinct from onions. No source I opened names the flavor, so the row shows the empty state.

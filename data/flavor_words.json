@@ -8975,6 +8975,54 @@
   ]
  },
  {
+  "subject": "sweetener/agave",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "All agave nectar is primarily sweet",
+  "source_ids": [
+   "src-5757a8fc94"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/blueberry",
+  "word": "floral",
+  "layer": "sourced",
+  "quote": "using different words such as “floral,” “fruity,”",
+  "source_ids": [
+   "src-9145864de2"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "fruit/blueberry",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "using different words such as “floral,” “fruity,”",
+  "source_ids": [
+   "src-9145864de2"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "sweetener/brown-sugar",
+  "word": "caramel",
+  "layer": "sourced",
+  "quote": "Molasses gives both types of brown sugar notes of caramel and toffee",
+  "source_ids": [
+   "src-650cfa6b98"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "sweetener/cane-sugar",
   "word": "sweetness",
   "layer": "sourced",
@@ -8984,6 +9032,18 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/cane-vinegar",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "acetic acid is responsible for the tart and pungent flavors",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Sour"
   ]
  },
  {
@@ -9032,6 +9092,31 @@
   ],
   "directions": [
    "Sour"
+  ]
+ },
+ {
+  "subject": "paste/crushed-tomato",
+  "word": "sweet-sour",
+  "layer": "sourced",
+  "quote": "sweet-sour flavor of tomatoes or tomato products",
+  "source_ids": [
+   "src-ee613d3a26"
+  ],
+  "directions": [
+   "Sweet",
+   "Sour"
+  ]
+ },
+ {
+  "subject": "paste/crushed-tomato",
+  "word": "meaty",
+  "layer": "sourced",
+  "quote": "Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates",
+  "source_ids": [
+   "src-1c0767360d"
+  ],
+  "directions": [
+   "Savory"
   ]
  },
  {
@@ -9119,6 +9204,66 @@
   ]
  },
  {
+  "subject": "sauce/fish-sauce",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "However, its flavor is intensely savory",
+  "source_ids": [
+   "src-923aa5a7b7"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "sauce/fish-sauce",
+  "word": "fishy",
+  "layer": "sourced",
+  "quote": "Fish sauce has a smell that can only be described as acrid and fishy",
+  "source_ids": [
+   "src-923aa5a7b7"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "sweetener/honey",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Honey is primarily sweet with floral notes",
+  "source_ids": [
+   "src-f044dde15e"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/honey",
+  "word": "floral",
+  "layer": "sourced",
+  "quote": "Honey is primarily sweet with floral notes",
+  "source_ids": [
+   "src-f044dde15e"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "acid/lemon-juice",
+  "word": "acid",
+  "layer": "sourced",
+  "quote": "Lemons are a fruit that is high in acid",
+  "source_ids": [
+   "src-4d98b5c562"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
   "subject": "acid/lime-juice",
   "word": "acid",
   "layer": "sourced",
@@ -9140,6 +9285,174 @@
   ],
   "directions": [
    "Sour"
+  ]
+ },
+ {
+  "subject": "acid/malt-vinegar",
+  "word": "toasted",
+  "layer": "sourced",
+  "quote": "It’s known for having a toasted, nutty flavor profile",
+  "source_ids": [
+   "src-e46a646250"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "acid/malt-vinegar",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "It’s known for having a toasted, nutty flavor profile",
+  "source_ids": [
+   "src-e46a646250"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "acid/malt-vinegar",
+  "word": "caramel",
+  "layer": "sourced",
+  "quote": "Some people detect a mild caramel note as well",
+  "source_ids": [
+   "src-e46a646250"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/malt-vinegar",
+  "word": "malty",
+  "layer": "sourced",
+  "quote": "Malty, toasty, mildly sweet",
+  "source_ids": [
+   "src-e7f3db0e47"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "acid/malt-vinegar",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Malty, toasty, mildly sweet",
+  "source_ids": [
+   "src-e7f3db0e47"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/malt-vinegar",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Has a strong acidic flavor",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/mango",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "It’s hard to beat the sweet flavor and juiciness of a ripe mango",
+  "source_ids": [
+   "src-5127257168"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/maple-syrup",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "The taste of maple syrup is primarily sweet with caramel, vanilla, and toffee overtones",
+  "source_ids": [
+   "src-936bb677b8"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/maple-syrup",
+  "word": "caramel",
+  "layer": "sourced",
+  "quote": "The taste of maple syrup is primarily sweet with caramel, vanilla, and toffee overtones",
+  "source_ids": [
+   "src-936bb677b8"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/maple-syrup",
+  "word": "vanilla",
+  "layer": "sourced",
+  "quote": "The taste of maple syrup is primarily sweet with caramel, vanilla, and toffee overtones",
+  "source_ids": [
+   "src-936bb677b8"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "paste/miso",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "Miso gives food a rich umami flavor along with a strong dose of saltiness",
+  "source_ids": [
+   "src-9c819603c3"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "paste/miso",
+  "word": "saltiness",
+  "layer": "sourced",
+  "quote": "Miso gives food a rich umami flavor along with a strong dose of saltiness",
+  "source_ids": [
+   "src-9c819603c3"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "sweetener/molasses",
+  "word": "sweeter",
+  "layer": "sourced",
+  "quote": "Because light molasses still has a significant amount of its sugar, it is sweeter than the other varieties",
+  "source_ids": [
+   "src-2f8a839626"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/molasses",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "blackstrap molasses, which has the least sugar of all and tends to taste bitter",
+  "source_ids": [
+   "src-2f8a839626"
+  ],
+  "directions": [
+   "Bitter"
   ]
  },
  {
@@ -9187,6 +9500,268 @@
   ]
  },
  {
+  "subject": "fruit/papaya",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "a naturally sweet flavor",
+  "source_ids": [
+   "src-7a742bf52d"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/peach",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "softness and sweet smell",
+  "source_ids": [
+   "src-670aef912d"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "oil/peanut-oil",
+  "word": "neutral",
+  "layer": "sourced",
+  "quote": "Refined peanut oil is like any other refined cooking oil in that it has a neutral flavor and smell",
+  "source_ids": [
+   "src-58246c817b"
+  ],
+  "directions": []
+ },
+ {
+  "subject": "fruit/pineapple",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "pineapple adds a bright, tangy twist to meals and snacks",
+  "source_ids": [
+   "src-060bc0d745"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "fruit/pineapple",
+  "word": "tangy",
+  "layer": "sourced",
+  "quote": "pineapple adds a bright, tangy twist to meals and snacks",
+  "source_ids": [
+   "src-060bc0d745"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/pineapple",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "naturally sweet, making it a satisfying and healthful snack",
+  "source_ids": [
+   "src-060bc0d745"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/red-wine-vinegar",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Red wine vinegar is extremely tart and astringent with strong tannin notes",
+  "source_ids": [
+   "src-17ab5bd745"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/red-wine-vinegar",
+  "word": "astringent",
+  "layer": "sourced",
+  "quote": "Red wine vinegar is extremely tart and astringent with strong tannin notes",
+  "source_ids": [
+   "src-17ab5bd745"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "acid/red-wine-vinegar",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "The fragrance can be described as fruity",
+  "source_ids": [
+   "src-17ab5bd745"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "acid/red-wine-vinegar",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Bold, acidic, slightly fruity",
+  "source_ids": [
+   "src-e7f3db0e47"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/red-wine-vinegar",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Has an acidic and sharp flavor that varies with the type of wine used",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "acid/rice-vinegar",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "rice vinegars all have a mild sweetness",
+  "source_ids": [
+   "src-5d4a34da17"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/rice-vinegar",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Mild, slightly sweet",
+  "source_ids": [
+   "src-e7f3db0e47"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/rice-vinegar",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "acetic acid is responsible for the tart and pungent flavors",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/sherry-vinegar",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "Nutty, complex, medium-bodied",
+  "source_ids": [
+   "src-e7f3db0e47"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "acid/sherry-vinegar",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "acetic acid is responsible for the tart and pungent flavors",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "sauce/soy-sauce",
+  "word": "saltiness",
+  "layer": "sourced",
+  "quote": "Soy sauce provides saltiness and umami to a dish",
+  "source_ids": [
+   "src-9ac1a8470b"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "sauce/soy-sauce",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "Soy sauce provides saltiness and umami to a dish",
+  "source_ids": [
+   "src-9ac1a8470b"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "paste/tamarind-paste",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Tamarind has a sweetness paired with a distinctive and intense sourness",
+  "source_ids": [
+   "src-431fdfb5da"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "paste/tamarind-paste",
+  "word": "sourness",
+  "layer": "sourced",
+  "quote": "Tamarind has a sweetness paired with a distinctive and intense sourness",
+  "source_ids": [
+   "src-431fdfb5da"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "paste/tamarind-paste",
+  "word": "molasses-like",
+  "layer": "sourced",
+  "quote": "sweet to sour molasses-like flavor",
+  "source_ids": [
+   "src-1b1cb7ace4"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "oil/toasted-sesame-oil",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "Toasted sesame oil has an intensely nutty aroma and flavor",
+  "source_ids": [
+   "src-d69a0780be"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
   "subject": "paste/tomato-paste",
   "word": "sweet-sour",
   "layer": "sourced",
@@ -9196,6 +9771,124 @@
   ],
   "directions": [
    "Sweet",
+   "Sour"
+  ]
+ },
+ {
+  "subject": "paste/tomato-paste",
+  "word": "meaty",
+  "layer": "sourced",
+  "quote": "Its attractive, full, rounded 'meaty' flavour comes from its heavy load of glutamates",
+  "source_ids": [
+   "src-1c0767360d"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "liquid/water",
+  "word": "tasteless",
+  "layer": "sourced",
+  "quote": "Pure water is practically colorless, odorless, and tasteless",
+  "source_ids": [
+   "src-e8b769a79b"
+  ],
+  "directions": []
+ },
+ {
+  "subject": "acid/white-wine-vinegar",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Has an acidic and sharp flavor that varies with the type of wine used",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "acid/white-wine-vinegar",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Has an acidic and sharp flavor that varies with the type of wine used",
+  "source_ids": [
+   "src-8f9bf78a1a"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "acid/white-wine-vinegar",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Milder than red wine vinegar, lightly fruity",
+  "source_ids": [
+   "src-e7f3db0e47"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "acid/white-wine-vinegar",
+  "word": "astringent",
+  "layer": "sourced",
+  "quote": "White wine vinegar is sometimes astringent and harsh",
+  "source_ids": [
+   "src-e79a321634"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "acid/white-wine-vinegar",
+  "word": "harsh",
+  "layer": "sourced",
+  "quote": "White wine vinegar is sometimes astringent and harsh",
+  "source_ids": [
+   "src-e79a321634"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "sauce/worcestershire-sauce",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "Along with the umami character from the fish, it also contains",
+  "source_ids": [
+   "src-ad793414c6"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "sauce/worcestershire-sauce",
+  "word": "tartness",
+  "layer": "sourced",
+  "quote": "for a complementary tartness",
+  "source_ids": [
+   "src-ad793414c6"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "paste/yellow-mustard",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "It does contain vinegar, which can give it a concentrated tart note",
+  "source_ids": [
+   "src-90a9eba3c8"
+  ],
+  "directions": [
    "Sour"
   ]
  }

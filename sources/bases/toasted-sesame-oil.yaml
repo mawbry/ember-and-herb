@@ -1,0 +1,13 @@
+id: oil/toasted-sesame-oil
+name: Toasted sesame oil
+aliases:
+- dark sesame oil
+kind: oil
+hot_sauce_lab_id: null
+spiceography_slug: toasted-sesame-oil
+neutral: false
+words:
+- word: nutty
+  quote: Toasted sesame oil has an intensely nutty aroma and flavor
+  source: sp-toasted-sesame-oil
+held: []

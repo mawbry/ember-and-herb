@@ -1,0 +1,14 @@
+id: oil/peanut-oil
+name: Peanut oil (refined)
+aliases:
+- groundnut oil
+kind: oil
+hot_sauce_lab_id: null
+spiceography_slug: peanut-oil
+neutral: true
+words:
+- word: neutral
+  quote: Refined peanut oil is like any other refined cooking oil in that it has a neutral flavor and smell
+  source: sp-peanut-oil
+held: []
+note: Refined only. The same page says cold-pressed and roasted peanut oils keep a peanut flavor; those would need their own row.

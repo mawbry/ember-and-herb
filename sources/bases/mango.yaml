@@ -1,0 +1,12 @@
+id: fruit/mango
+name: Mango
+aliases: []
+kind: fruit
+hot_sauce_lab_id: mango
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: It’s hard to beat the sweet flavor and juiciness of a ripe mango
+  source: uf-mango
+held: []

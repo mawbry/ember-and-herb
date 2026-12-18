@@ -1,0 +1,15 @@
+id: sauce/worcestershire-sauce
+name: Worcestershire sauce
+aliases: []
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: worcestershire-sauce
+neutral: false
+words:
+- word: umami
+  quote: Along with the umami character from the fish, it also contains
+  source: sp-worcestershire-sauce
+- word: tartness
+  quote: for a complementary tartness
+  source: sp-worcestershire-sauce
+held: []

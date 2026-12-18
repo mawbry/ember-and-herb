@@ -1,0 +1,17 @@
+id: sauce/fish-sauce
+name: Fish sauce
+aliases:
+- nam pla
+- nuoc mam
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: fish-sauce
+neutral: false
+words:
+- word: savory
+  quote: However, its flavor is intensely savory
+  source: sp-fish-sauce
+- word: fishy
+  quote: Fish sauce has a smell that can only be described as acrid and fishy
+  source: sp-fish-sauce
+held: []

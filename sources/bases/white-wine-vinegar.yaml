@@ -1,0 +1,25 @@
+id: acid/white-wine-vinegar
+name: White wine vinegar
+aliases: []
+kind: acid
+hot_sauce_lab_id: null
+spiceography_slug: white-wine-vinegar
+neutral: false
+words:
+- word: acidic
+  quote: Has an acidic and sharp flavor that varies with the type of wine used
+  source: harvard-vinegar
+- word: sharp
+  quote: Has an acidic and sharp flavor that varies with the type of wine used
+  source: harvard-vinegar
+- word: fruity
+  quote: Milder than red wine vinegar, lightly fruity
+  source: escoffier-vinegar
+- word: astringent
+  quote: White wine vinegar is sometimes astringent and harsh
+  source: sp-white-wine-vinegar
+- word: harsh
+  quote: White wine vinegar is sometimes astringent and harsh
+  source: sp-white-wine-vinegar
+held: []
+note: Harvard's line covers wine vinegar in general. "Astringent" and "harsh" map to Bitter under the existing dictionary.
