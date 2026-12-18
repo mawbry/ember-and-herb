@@ -1,0 +1,13 @@
+id: fruit/raisin
+name: Raisin
+aliases:
+- raisins
+- golden raisin
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: No source I opened describes raisin flavor. Illinois Extension only says the sugars are concentrated,
+    which isn't a flavor word.

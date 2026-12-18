@@ -1,0 +1,11 @@
+id: spirit/white-wine
+name: Dry white wine
+aliases:
+- white wine
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: The book mentions "a herbaceous white wine" as one style, not white wine in general.

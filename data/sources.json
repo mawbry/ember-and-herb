@@ -36,6 +36,18 @@
   "found_in": "spiceography:rogan-josh-seasoning"
  },
  {
+  "id": "src-02a65499e0",
+  "title": "Mayonnaise: A Minorcan Sauce",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/mayonnaise/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:mayonnaise.yaml"
+ },
+ {
   "id": "src-02ec06fd68",
   "title": "Cardamom (Elettaria cardamomum White et Mason), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -142,6 +154,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:khmeli-suneli"
+ },
+ {
+  "id": "src-07f17964a0",
+  "title": "Ghee: India's Clarified Butter",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/ghee/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:ghee.yaml"
  },
  {
   "id": "src-0802a797d3",
@@ -504,6 +528,18 @@
   "found_in": "spiceography:cumin"
  },
  {
+  "id": "src-177b5610b8",
+  "title": "Leeks: The Gourmet's Onion (Sarah Browning, 13 Feb 2022)",
+  "publisher": "Nebraska Extension in Lancaster County",
+  "url": "https://lancaster.unl.edu/leeks-gourmets-onion/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:leek.yaml"
+ },
+ {
   "id": "src-17891b55d7",
   "title": "McCormick Pickling Spice, 1.5 oz (retailer product listing with label text)",
   "publisher": "Hannaford",
@@ -790,6 +826,42 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:tellicherry-pepper"
+ },
+ {
+  "id": "src-21a2a52fba",
+  "title": "Doubanjiang: History. Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/doubanjiang/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:doubanjiang.yaml"
+ },
+ {
+  "id": "src-221fed8479",
+  "title": "Capers: A Flavorful Bud",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/capers/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:capers.yaml"
+ },
+ {
+  "id": "src-2224b3b48b",
+  "title": "Walnut Butter: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/walnut-butter/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:walnut.yaml"
  },
  {
   "id": "src-2232ec60d7",
@@ -1368,6 +1440,18 @@
   "found_in": "spiceography:chinese-five-spice-powder"
  },
  {
+  "id": "src-3a5886629a",
+  "title": "Guava Growing in the Florida Home Landscape, HS4/MG045 (Crane & Balerdi, 6 Jan 2020)",
+  "publisher": "UF/IFAS EDIS",
+  "url": "https://ask.ifas.ufl.edu/publication/MG045",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension publication; facts and a short quote only",
+  "found_in": "bases:guava.yaml"
+ },
+ {
   "id": "src-3a58ba5bd3",
   "title": "How To Recreate Trader Joe's Everything But The Bagel Seasoning At Home (Megan Shoop-Volz, 23 Oct 2024)",
   "publisher": "Chowhound",
@@ -1632,6 +1716,18 @@
   "found_in": "spiceography:korintje-cinnamon"
  },
  {
+  "id": "src-47e48a4773",
+  "title": "Bulletin #4265, Vegetables and Fruits for Health: Plums and Pears (Reimer; Hedstrom)",
+  "publisher": "University of Maine Cooperative Extension",
+  "url": "https://extension.umaine.edu/publications/4265e/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:pear.yaml"
+ },
+ {
   "id": "src-47ee999169",
   "title": "McCormick Celery Salt, 4 oz (retailer product listing with label ingredients and Nutrition Facts)",
   "publisher": "Stop & Shop (McCormick label)",
@@ -1714,6 +1810,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:lemon-myrtle"
+ },
+ {
+  "id": "src-4a9bb5e674",
+  "title": "Cucumbers - Food Source Information (Brewton & Van Tubbergen)",
+  "publisher": "Colorado State University, College of Health and Human Sciences",
+  "url": "https://www.chhs.colostate.edu/fsi/food-articles/produce/cucumbers/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University page; facts and a short quote only",
+  "found_in": "bases:cucumber.yaml"
  },
  {
   "id": "src-4b1372be8e",
@@ -1884,6 +1992,18 @@
   "found_in": "spiceography:bronze-fennel"
  },
  {
+  "id": "src-52b06eb607",
+  "title": "Greek Yogurt: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/greek-yogurt/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:yogurt.yaml"
+ },
+ {
   "id": "src-52ecf217a3",
   "title": "Tanacetum balsamita (Costmary), North Carolina Extension Gardener Plant Toolbox",
   "publisher": "NC State Extension, North Carolina State University",
@@ -1918,6 +2038,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:harissa-powder"
+ },
+ {
+  "id": "src-5484313190",
+  "title": "Palm Oil: An African Cooking Oil",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/palm-oil/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:red-palm-oil.yaml"
  },
  {
   "id": "src-555b83f380",
@@ -2232,6 +2364,18 @@
   "found_in": "spiceography:lemon-pepper"
  },
  {
+  "id": "src-5de06d2f76",
+  "title": "Date Sugar: A Sugar Like No Other",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/date-sugar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:date-sugar.yaml"
+ },
+ {
   "id": "src-5e298f640d",
   "title": "Orange Peel: The Most Aromatic Part Of The Fruit",
   "publisher": "SPICEography",
@@ -2508,6 +2652,18 @@
   "found_in": "spiceography:kaffir-lime-leaves"
  },
  {
+  "id": "src-686805154f",
+  "title": "Ketchup: A Vietnamese Condiment",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/ketchup/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:ketchup.yaml"
+ },
+ {
   "id": "src-688a509441",
   "title": "Paprika",
   "publisher": "McCormick Science Institute",
@@ -2542,6 +2698,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:mango-powder"
+ },
+ {
+  "id": "src-6a8828c145",
+  "title": "Sauerkraut: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/sauerkraut/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:sauerkraut.yaml"
  },
  {
   "id": "src-6afe328866",
@@ -2604,6 +2772,18 @@
   "found_in": "spiceography:furikake-seasoning"
  },
  {
+  "id": "src-6dbe7abe08",
+  "title": "Fruit and Vegetable Guide Series: Celery (Stosich & Holmgren, 15 Feb 2023)",
+  "publisher": "Utah State University Extension",
+  "url": "https://extension.usu.edu/nutrition/research/celery",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:celery.yaml"
+ },
+ {
   "id": "src-6e2f7af363",
   "title": "Guajillo Pepper Guide: Heat, Flavor, Pairings, And More (Matt Bray, updated June 17, 2026)",
   "publisher": "PepperScale",
@@ -2638,6 +2818,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:vanilla-sugar"
+ },
+ {
+  "id": "src-6ff092074d",
+  "title": "Kimchi: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/kimchi/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:kimchi.yaml"
  },
  {
   "id": "src-70cdec4195",
@@ -2710,6 +2902,18 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "spiceography:chipotle-powder"
+ },
+ {
+  "id": "src-72e4a8cfdf",
+  "title": "Peanut Butter: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/peanut-butter/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:peanut-butter.yaml"
  },
  {
   "id": "src-73695430fb",
@@ -2950,6 +3154,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:cinnamon-basil"
+ },
+ {
+  "id": "src-858d023bcb",
+  "title": "Bonito Flakes: A Versatile Umami Source",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/bonito-flakes/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:bonito-flakes.yaml"
  },
  {
   "id": "src-866f2fc7f7",
@@ -3444,6 +3660,18 @@
   "found_in": "spiceography:black-pepper"
  },
  {
+  "id": "src-95b422da82",
+  "title": "All about fruit: apricots (Jenna Smith, 10 Feb 2017)",
+  "publisher": "University of Illinois Extension",
+  "url": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2017-02-10-all-about-fruit-apricots",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:apricot.yaml"
+ },
+ {
   "id": "src-9619ad9a90",
   "title": "Lavender in the Kitchen: Flavor Profiles Across Species and Cultivars (Paola Legarre, 8 Dec 2025)",
   "publisher": "The Herb Society of America blog",
@@ -3514,6 +3742,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:ginger-mint"
+ },
+ {
+  "id": "src-98fa432bb4",
+  "title": "Balsamic Vinegar: The Healing Vinegar",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/balsamic-vinegar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:balsamic-vinegar.yaml"
  },
  {
   "id": "src-9907aa0272",
@@ -3742,6 +3982,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:guajillo-powder"
+ },
+ {
+  "id": "src-9edf934e08",
+  "title": "Watermelon - Food Source Information (Marisa Bunning)",
+  "publisher": "Colorado State University, College of Health and Human Sciences",
+  "url": "https://www.chhs.colostate.edu/fsi/food-articles/produce/watermelon/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University page; facts and a short quote only",
+  "found_in": "bases:watermelon.yaml"
  },
  {
   "id": "src-9f836c082d",
@@ -4188,6 +4440,18 @@
   "found_in": "spiceography:aji-amarillo-powder"
  },
  {
+  "id": "src-afb1ab5c32",
+  "title": "Lime Zest: A Strong Citrus Note",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/lime-zest/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:lime-zest.yaml"
+ },
+ {
   "id": "src-afe3bc5153",
   "title": "McCormick Celery Flakes (product page)",
   "publisher": "McCormick & Company",
@@ -4474,6 +4738,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:harissa-powder"
+ },
+ {
+  "id": "src-b7d57a46c3",
+  "title": "Avocados - Food Source Information (David Dekevich; pending external review)",
+  "publisher": "Colorado State University, College of Health and Human Sciences",
+  "url": "https://www.chhs.colostate.edu/fsi/food-articles/produce/avocados/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University page; facts and a short quote only",
+  "found_in": "bases:avocado.yaml"
  },
  {
   "id": "src-b8ce6c3216",
@@ -4920,6 +5196,18 @@
   "found_in": "spiceography:dill"
  },
  {
+  "id": "src-ccfac83399",
+  "title": "Palm Sugar: A Healthier Sweet",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/palm-sugar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:palm-sugar.yaml"
+ },
+ {
   "id": "src-cd24b3e761",
   "title": "Chicken tikka masala (recipe by Alfred Prasad)",
   "publisher": "Great British Chefs",
@@ -5038,6 +5326,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:rogan-josh-seasoning"
+ },
+ {
+  "id": "src-d01cb89ef3",
+  "title": "Almond Butter: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/almond-butter/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:almond.yaml"
  },
  {
   "id": "src-d08dff4e48",
@@ -5352,6 +5652,30 @@
   "found_in": "spiceography:fingerroot"
  },
  {
+  "id": "src-d9fe701cd6",
+  "title": "Raspberries add a pop of color and nutrients (Jenna Smith, 29 Jul 2022)",
+  "publisher": "University of Illinois Extension",
+  "url": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2022-07-29-raspberries-add-pop-color-and-nutrients-your",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:raspberry.yaml"
+ },
+ {
+  "id": "src-da98d78c1f",
+  "title": "Fruit and Vegetable Guide Series: Apples (Kathleen Riggs, 17 Oct 2022)",
+  "publisher": "Utah State University Extension",
+  "url": "https://extension.usu.edu/nutrition/research/apples",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:apple.yaml"
+ },
+ {
   "id": "src-daf6acc1e4",
   "title": "Vorkommen von Schwefelwasserstoff in \"Schwarzsalz\" (Stellungnahme des BfR vom 25. August 2003)",
   "publisher": "Bundesinstitut für Risikobewertung (German Federal Institute for Risk Assessment)",
@@ -5422,6 +5746,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:seasoned-salt"
+ },
+ {
+  "id": "src-dd51d9b2cc",
+  "title": "Sour Cream: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/sour-cream/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:sour-cream.yaml"
  },
  {
   "id": "src-decf560bdf",
@@ -5772,6 +6108,18 @@
   "found_in": "spiceography:celtic-sea-salt"
  },
  {
+  "id": "src-e93c9330e0",
+  "title": "Doenjang Guide: History, Flavor, Benefits, Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/doenjang/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:doenjang.yaml"
+ },
+ {
   "id": "src-ea16bac2bd",
   "title": "Myristica fragrans (PROSEA), M. Flach and M. Tjeenk Willink",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -6060,6 +6408,30 @@
   "found_in": "spiceography:poultry-seasoning"
  },
  {
+  "id": "src-f16e28d360",
+  "title": "Lemon Zest: The True Flavor Of Lemon",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/lemon-zest/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:lemon-zest.yaml"
+ },
+ {
+  "id": "src-f25f700bfe",
+  "title": "Cornell researchers find a way to make grapefruit juice more appealing (Blaine Friedlander, 24 Jun 1998)",
+  "publisher": "Cornell Chronicle",
+  "url": "https://news.cornell.edu/node/278352",
+  "kind": "university-news",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University news page; facts and a short quote only",
+  "found_in": "bases:grapefruit.yaml"
+ },
+ {
   "id": "src-f2d53aba63",
   "title": "Cassia (Cinnamomum cassia (L.) Presl), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -6180,6 +6552,18 @@
   "found_in": "spiceography:paprika"
  },
  {
+  "id": "src-f682d94161",
+  "title": "Coconut Sugar: The Sustainable Sweetener",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/coconut-sugar/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; page not yet through the SPICEography content review",
+  "found_in": "bases:coconut-sugar.yaml"
+ },
+ {
   "id": "src-f72139ef3f",
   "title": "Jalapeño Powder, Green (product page)",
   "publisher": "Santa Fe School of Cooking Market",
@@ -6298,6 +6682,30 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:quatre-epices"
+ },
+ {
+  "id": "src-fab13c353a",
+  "title": "Date your dates (Jenna Smith, 6 Mar 2026)",
+  "publisher": "University of Illinois Extension",
+  "url": "https://extension.illinois.edu/blogs/simply-nutritious-quick-and-delicious/2026-03-06-date-dates",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:date.yaml"
+ },
+ {
+  "id": "src-fabccfddef",
+  "title": "It's hard to beat beets for nutrition (Linda Geist, 2 Jan 2018)",
+  "publisher": "University of Missouri Extension",
+  "url": "https://extension.missouri.edu/news/its-hard-to-beat-beets-for-nutrition",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:beet.yaml"
  },
  {
   "id": "src-fb3e89dbc4",

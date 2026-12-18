@@ -1,0 +1,20 @@
+id: fruit/lemon-zest
+name: Lemon zest
+aliases:
+- lemon peel
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: lemon-zest
+neutral: false
+words:
+- word: floral
+  quote: The oils will give your dishes a blend of floral and citrus notes.
+  source: sp-lemon-zest
+- word: citrus
+  quote: The oils will give your dishes a blend of floral and citrus notes.
+  source: sp-lemon-zest
+- word: bitterness
+  quote: Lemon zest can also be eaten in raw form where it will add a mild bitterness and sharp citrus
+    aroma
+  source: sp-lemon-zest
+held: []

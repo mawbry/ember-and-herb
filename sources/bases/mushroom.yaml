@@ -1,0 +1,17 @@
+id: vegetable/mushroom
+name: Mushroom
+aliases:
+- mushrooms
+- dried mushroom
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: earthy
+  quote: Mushroom is one of the most natural partners — both share earthy, umami, slightly funky compounds
+  source: capsaicin-code
+- word: umami
+  quote: Mushroom is one of the most natural partners — both share earthy, umami, slightly funky compounds
+  source: capsaicin-code
+held: []

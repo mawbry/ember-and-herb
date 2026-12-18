@@ -1,0 +1,19 @@
+id: paste/doubanjiang
+name: Doubanjiang
+aliases:
+- chili bean paste
+- toban djan
+kind: paste
+hot_sauce_lab_id: null
+spiceography_slug: doubanjiang
+neutral: false
+words:
+- word: salt
+  quote: One of the main flavors in doubanjiang is salt.
+  source: sp-doubanjiang
+- word: umami
+  quote: The fermentation process releases amino acids and enables doubanjiang to be a concentrated source
+    of umami.
+  source: sp-doubanjiang
+held: []
+note: Doubanjiang's chile heat has no sourced SHU, so the bench's heat estimate leaves it out.

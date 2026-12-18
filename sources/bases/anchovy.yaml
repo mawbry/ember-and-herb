@@ -1,0 +1,18 @@
+id: savory/anchovy
+name: Anchovy
+aliases:
+- anchovies
+- anchovy fillets
+- anchovy paste
+kind: savory
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: savory-salt
+  quote: anchovies (savory-salt depth that gives the bright green a savory floor)
+  source: capsaicin-code
+- word: savory
+  quote: anchovy (savory ferment that meets the Calabrian’s bright side with depth)
+  source: capsaicin-code
+held: []

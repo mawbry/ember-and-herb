@@ -8645,6 +8645,200 @@
   ]
  },
  {
+  "subject": "nut/almond",
+  "word": "roasted-nut",
+  "layer": "sourced",
+  "quote": "Toasted almonds and pecans are textbook partners — shared roasted-nut compounds, plus enough warm sweetness to ride the cascabel’s earthy side.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "nut/almond",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Toasted almonds and pecans are textbook partners — shared roasted-nut compounds, plus enough warm sweetness to ride the cascabel’s earthy side.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "nut/almond",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "roasted almonds have a naturally earthy and distinctively chocolatey flavor",
+  "source_ids": [
+   "src-d01cb89ef3"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "nut/almond",
+  "word": "chocolatey",
+  "layer": "sourced",
+  "quote": "roasted almonds have a naturally earthy and distinctively chocolatey flavor",
+  "source_ids": [
+   "src-d01cb89ef3"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "savory/anchovy",
+  "word": "savory-salt",
+  "layer": "sourced",
+  "quote": "anchovies (savory-salt depth that gives the bright green a savory floor)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory",
+   "Salty"
+  ]
+ },
+ {
+  "subject": "savory/anchovy",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "anchovy (savory ferment that meets the Calabrian’s bright side with depth)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "fruit/apple",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Fresh apples add crunch and a burst of tart flavor to salad recipes",
+  "source_ids": [
+   "src-da98d78c1f"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/apricot",
+  "word": "tartness",
+  "layer": "sourced",
+  "quote": "Their slight tartness makes them particularly good for baking.",
+  "source_ids": [
+   "src-95b422da82"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fat/avocado",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "all avocados have a smooth, creamy flesh and a delicate nutty flavor",
+  "source_ids": [
+   "src-b7d57a46c3"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "fat/avocado",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "avocado (fat shield plus mild creamy sweetness, contrast and synergy at once)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/balsamic-vinegar",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Balsamic vinegar has a sweet, fruity flavor",
+  "source_ids": [
+   "src-98fa432bb4"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "acid/balsamic-vinegar",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Balsamic vinegar has a sweet, fruity flavor",
+  "source_ids": [
+   "src-98fa432bb4"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "acid/balsamic-vinegar",
+  "word": "dark-fruit-and-sweet",
+  "layer": "sourced",
+  "quote": "dark balsamic vinegar (shared dark-fruit-and-sweet character",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet",
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "vegetable/beet",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "Beet's earthy taste and smell come from a compound called geosmin.",
+  "source_ids": [
+   "src-fabccfddef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "vegetable/black-beans",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "black beans (calm, earthy starch — the ancho gives the pot its color and body)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "fruit/black-cherry",
+  "word": "dark-fruit",
+  "layer": "sourced",
+  "quote": "Black cherry is a natural match: shared dark-fruit ester family, plus the cherry’s natural sugar buffers the heat.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
   "subject": "fruit/blueberry",
   "word": "floral",
   "layer": "sourced",
@@ -8669,12 +8863,60 @@
   ]
  },
  {
+  "subject": "savory/bonito-flakes",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "The main character of bonito flavor is umami accompanied by mild fishiness.",
+  "source_ids": [
+   "src-858d023bcb"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "savory/bonito-flakes",
+  "word": "fishiness",
+  "layer": "sourced",
+  "quote": "The main character of bonito flavor is umami accompanied by mild fishiness.",
+  "source_ids": [
+   "src-858d023bcb"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "spirit/bourbon",
+  "word": "vanilla",
+  "layer": "sourced",
+  "quote": "the spirit’s barrel-aged vanilla notes meet the pepper’s floral side",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "sweetener/brown-sugar",
   "word": "caramel",
   "layer": "sourced",
   "quote": "Molasses gives both types of brown sugar notes of caramel and toffee",
   "source_ids": [
    "src-650cfa6b98"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "vegetable/butternut-squash",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "roasted root vegetables like sweet potato, butternut squash, and parsnips (sweetness meets the pepper’s heat)",
+  "source_ids": [
+   "src-3ac3fe7fef"
   ],
   "directions": [
    "Sweet"
@@ -8705,6 +8947,42 @@
   ]
  },
  {
+  "subject": "savory/capers",
+  "word": "mustard",
+  "layer": "sourced",
+  "quote": "The flavor of capers is similar to a combination of mustard and black peppercorn.",
+  "source_ids": [
+   "src-221fed8479"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "savory/capers",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Only after being pickled or salt-cured do they develop their sharp flavor profile.",
+  "source_ids": [
+   "src-221fed8479"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "savory/capers",
+  "word": "briny",
+  "layer": "sourced",
+  "quote": "capers and olives (briny partners that add savory salt the Calabrian can ride on)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "vegetable/carrot",
   "word": "sweetness",
   "layer": "sourced",
@@ -8714,6 +8992,30 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "vegetable/celery",
+  "word": "crisp",
+  "layer": "sourced",
+  "quote": "Celery has a crisp and fresh taste",
+  "source_ids": [
+   "src-6dbe7abe08"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "vegetable/celery",
+  "word": "fresh",
+  "layer": "sourced",
+  "quote": "Celery has a crisp and fresh taste",
+  "source_ids": [
+   "src-6dbe7abe08"
+  ],
+  "directions": [
+   "Green"
   ]
  },
  {
@@ -8777,6 +9079,79 @@
   ]
  },
  {
+  "subject": "sweetener/coconut-sugar",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "It is sweet, with light caramel notes.",
+  "source_ids": [
+   "src-f682d94161"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/coconut-sugar",
+  "word": "caramel",
+  "layer": "sourced",
+  "quote": "It is sweet, with light caramel notes.",
+  "source_ids": [
+   "src-f682d94161"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "other/coffee",
+  "word": "roasted-earthy",
+  "layer": "sourced",
+  "quote": "since the shared roasted-earthy notes are why poblanos quietly show up in some moles and rubs",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "vegetable/corn",
+  "word": "sweet kernels",
+  "layer": "sourced",
+  "quote": "charred corn (sweet kernels for synergy, smoky char for congruence with a roasted or pickled jalapeño)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/cranberry",
+  "word": "tart-sweet",
+  "layer": "sourced",
+  "quote": "Dried cranberry and pomegranate molasses rhyme for the same reason; both add tart-sweet body.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet",
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fat/crema",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "yogurt or crema (bright dairy contrast that lifts the heavy stews)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
   "subject": "paste/crushed-tomato",
   "word": "sweet-sour",
   "layer": "sourced",
@@ -8799,6 +9174,54 @@
   ],
   "directions": [
    "Savory"
+  ]
+ },
+ {
+  "subject": "vegetable/cucumber",
+  "word": "cool",
+  "layer": "sourced",
+  "quote": "As a mild and cool vegetable, cucumbers are commonly consumed in the summer.",
+  "source_ids": [
+   "src-4a9bb5e674"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "vegetable/cucumber",
+  "word": "green-fresh",
+  "layer": "sourced",
+  "quote": "cucumber (shared green-fresh notes plus cooling water that softens the burn)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "spirit/dark-beer",
+  "word": "roasted-grain",
+  "layer": "sourced",
+  "quote": "Dark beer and stout (especially Mexican dark beers) belong here too — shared roasted-grain compounds",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spirit/dark-beer",
+  "word": "malty",
+  "layer": "sourced",
+  "quote": "Dark, malty beers (stout, porter) and aged dark rums round out the family.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
   ]
  },
  {
@@ -8839,6 +9262,42 @@
   ]
  },
  {
+  "subject": "sweetener/date-sugar",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Aside from its sweetness, its predominant flavor note is that of butterscotch.",
+  "source_ids": [
+   "src-5de06d2f76"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/date-sugar",
+  "word": "butterscotch",
+  "layer": "sourced",
+  "quote": "Aside from its sweetness, its predominant flavor note is that of butterscotch.",
+  "source_ids": [
+   "src-5de06d2f76"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/date",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "They add moisture and sweetness to breads, muffins, bars and cookies.",
+  "source_ids": [
+   "src-fab13c353a"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "acid/distilled-vinegar",
   "word": "sharp",
   "layer": "sourced",
@@ -8872,6 +9331,54 @@
   ],
   "directions": [
    "Sour"
+  ]
+ },
+ {
+  "subject": "paste/doenjang",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "In general, they are intensely savory.",
+  "source_ids": [
+   "src-e93c9330e0"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "paste/doenjang",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "The breakdown of the soybean by fermentation gives the soybean paste a rich, umami flavor profile.",
+  "source_ids": [
+   "src-e93c9330e0"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "paste/doubanjiang",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "One of the main flavors in doubanjiang is salt.",
+  "source_ids": [
+   "src-21a2a52fba"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "paste/doubanjiang",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "The fermentation process releases amino acids and enables doubanjiang to be a concentrated source of umami.",
+  "source_ids": [
+   "src-21a2a52fba"
+  ],
+  "directions": [
+   "Savory"
   ]
  },
  {
@@ -8923,6 +9430,19 @@
   ]
  },
  {
+  "subject": "spirit/fino-sherry",
+  "word": "savory-mineral-clean",
+  "layer": "sourced",
+  "quote": "Manchego cheese, Iberian ham, and a fino sherry all rhyme for the same reason — all live in the savory-mineral-clean register",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory",
+   "Salty"
+  ]
+ },
+ {
   "subject": "sauce/fish-sauce",
   "word": "savory",
   "layer": "sourced",
@@ -8960,6 +9480,30 @@
   "added_by": "ember-and-herb"
  },
  {
+  "subject": "fat/ghee",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Ghee’s flavor profile is primarily rich and buttery with a slight sweetness.",
+  "source_ids": [
+   "src-07f17964a0"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fat/ghee",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "it takes on a subtle nutty flavor to complement the butteriness",
+  "source_ids": [
+   "src-07f17964a0"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
   "subject": "paste/gochujang",
   "word": "umami",
   "layer": "sourced",
@@ -8969,6 +9513,67 @@
   ],
   "directions": [
    "Savory"
+  ]
+ },
+ {
+  "subject": "fruit/grapefruit",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "The bitter taste commonly associated with packaged grapefruit juice has long soured many potential consumers.",
+  "source_ids": [
+   "src-f25f700bfe"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "fruit/green-mango",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "green papaya and green mango — tart unripe fruits that share the pepper’s brightness",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/green-mango",
+  "word": "sharp tart",
+  "layer": "sourced",
+  "quote": "The sharp tart mango pulls focus from the burn",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sour",
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "fruit/guava",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "There is a wide range in flavor and aroma, ranging from sweet to highly acid",
+  "source_ids": [
+   "src-3a5886629a"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/guava",
+  "word": "acid",
+  "layer": "sourced",
+  "quote": "There is a wide range in flavor and aroma, ranging from sweet to highly acid",
+  "source_ids": [
+   "src-3a5886629a"
+  ],
+  "directions": [
+   "Sour"
   ]
  },
  {
@@ -8996,6 +9601,66 @@
   ]
  },
  {
+  "subject": "sauce/ketchup",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "Ketchup has a strong acidic flavor profile due to its vinegar content.",
+  "source_ids": [
+   "src-686805154f"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "sauce/ketchup",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "It also has an umami component and some background complexity due to the spices.",
+  "source_ids": [
+   "src-686805154f"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "ferment/kimchi",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "The seasoning paste may include any item from a long list of seafood, including oysters and salted squid, which give it a strong umami flavor.",
+  "source_ids": [
+   "src-6ff092074d"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "ferment/kimchi",
+  "word": "sourness",
+  "layer": "sourced",
+  "quote": "Most kimchi will have a concentrated sourness along with heat from chili peppers.",
+  "source_ids": [
+   "src-6ff092074d"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "allium/leek",
+  "word": "mild onion",
+  "layer": "sourced",
+  "quote": "They're easy to grow and delicious, with a taste all their own, very much like a mild onion.",
+  "source_ids": [
+   "src-177b5610b8"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
   "subject": "acid/lemon-juice",
   "word": "acid",
   "layer": "sourced",
@@ -9008,6 +9673,42 @@
   ]
  },
  {
+  "subject": "fruit/lemon-zest",
+  "word": "floral",
+  "layer": "sourced",
+  "quote": "The oils will give your dishes a blend of floral and citrus notes.",
+  "source_ids": [
+   "src-f16e28d360"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "fruit/lemon-zest",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "The oils will give your dishes a blend of floral and citrus notes.",
+  "source_ids": [
+   "src-f16e28d360"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "fruit/lemon-zest",
+  "word": "bitterness",
+  "layer": "sourced",
+  "quote": "Lemon zest can also be eaten in raw form where it will add a mild bitterness and sharp citrus aroma",
+  "source_ids": [
+   "src-f16e28d360"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
   "subject": "acid/lime-juice",
   "word": "tangy",
   "layer": "sourced",
@@ -9017,6 +9718,30 @@
   ],
   "directions": [
    "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/lime-zest",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Zest offers some of the tart notes that you would get from lime juice",
+  "source_ids": [
+   "src-afb1ab5c32"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/lime-zest",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "lime juice and lime zest (bright acid plus shared citrus character)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright"
   ]
  },
  {
@@ -9140,6 +9865,40 @@
   ]
  },
  {
+  "subject": "fat/mayonnaise",
+  "word": "tanginess",
+  "layer": "sourced",
+  "quote": "Mayonnaise has a subtle tanginess from the mustard seed it contains and from its vinegar.",
+  "source_ids": [
+   "src-02a65499e0"
+  ],
+  "directions": []
+ },
+ {
+  "subject": "spirit/mezcal",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "mezcal (bright spirit with shared regional smoke notes)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "spirit/mezcal",
+  "word": "smoke",
+  "layer": "sourced",
+  "quote": "mezcal (bright spirit with shared regional smoke notes)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Smoky"
+  ]
+ },
+ {
   "subject": "paste/miso",
   "word": "umami",
   "layer": "sourced",
@@ -9188,6 +9947,30 @@
   ]
  },
  {
+  "subject": "vegetable/mushroom",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "Mushroom is one of the most natural partners — both share earthy, umami, slightly funky compounds",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "vegetable/mushroom",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "Mushroom is one of the most natural partners — both share earthy, umami, slightly funky compounds",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
   "subject": "oil/neutral-oil",
   "word": "neutral",
   "layer": "sourced",
@@ -9206,6 +9989,30 @@
    "src-9a9c4961e4"
   ],
   "directions": []
+ },
+ {
+  "subject": "savory/olive",
+  "word": "briny",
+  "layer": "sourced",
+  "quote": "capers and olives (briny partners that add savory salt the Calabrian can ride on)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "savory/olive",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "capers and olives (briny partners that add savory salt the Calabrian can ride on)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory"
+  ]
  },
  {
   "subject": "allium/onion",
@@ -9251,6 +10058,30 @@
   "quote": "Orange fruits have a distinctive aroma and sweetness",
   "source_ids": [
    "src-5e298f640d"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/palm-sugar",
+  "word": "caramel",
+  "layer": "sourced",
+  "quote": "Palm sugar's flavor is similar to that of brown sugar, but with strong notes of caramel and butterscotch.",
+  "source_ids": [
+   "src-ccfac83399"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/palm-sugar",
+  "word": "butterscotch",
+  "layer": "sourced",
+  "quote": "Palm sugar's flavor is similar to that of brown sugar, but with strong notes of caramel and butterscotch.",
+  "source_ids": [
+   "src-ccfac83399"
   ],
   "directions": [
    "Sweet"
@@ -9318,6 +10149,55 @@
   ]
  },
  {
+  "subject": "paste/peanut-butter",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "Peanut butter has a strong nutty taste with a subtle roasted coffee-like note.",
+  "source_ids": [
+   "src-72e4a8cfdf"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "paste/peanut-butter",
+  "word": "roasted coffee-like",
+  "layer": "sourced",
+  "quote": "Peanut butter has a strong nutty taste with a subtle roasted coffee-like note.",
+  "source_ids": [
+   "src-72e4a8cfdf"
+  ],
+  "directions": [
+   "Sweet",
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "paste/peanut-butter",
+  "word": "saltiness",
+  "layer": "sourced",
+  "quote": "Most versions have a mild amount of saltiness with some sweetness.",
+  "source_ids": [
+   "src-72e4a8cfdf"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "paste/peanut-butter",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Most versions have a mild amount of saltiness with some sweetness.",
+  "source_ids": [
+   "src-72e4a8cfdf"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "oil/peanut-oil",
   "word": "neutral",
   "layer": "sourced",
@@ -9326,6 +10206,43 @@
    "src-58246c817b"
   ],
   "directions": []
+ },
+ {
+  "subject": "fruit/pear",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Eaten at the peak of ripeness, pears are sweet and succulent.",
+  "source_ids": [
+   "src-47e48a4773"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "nut/pecan",
+  "word": "roasted-nut",
+  "layer": "sourced",
+  "quote": "Toasted almonds and pecans are textbook partners — shared roasted-nut compounds, plus enough warm sweetness to ride the cascabel’s earthy side.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "nut/pecan",
+  "word": "tannic-earthy",
+  "layer": "sourced",
+  "quote": "Dark roasted nuts, especially walnut and pecan, share the pasilla’s slightly tannic-earthy quality.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy",
+   "Bitter"
+  ]
  },
  {
   "subject": "fruit/pineapple",
@@ -9361,6 +10278,116 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "sweetener/pomegranate-molasses",
+  "word": "tart-sweet",
+  "layer": "sourced",
+  "quote": "Dried cranberry and pomegranate molasses rhyme for the same reason; both add tart-sweet body.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet",
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/prune",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Prune-type plums—sweet types that dry well—are primarily available as dried fruit from California.",
+  "source_ids": [
+   "src-47e48a4773"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "nut/pumpkin-seeds",
+  "word": "toasted",
+  "layer": "sourced",
+  "quote": "pumpkin seeds, pepitas (toasted seeds that meet the mulato’s nutty-roasted compounds)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "fruit/raspberry",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Depending on the variety and the maturity of the raspberry, the taste may vary from tart to sweet.",
+  "source_ids": [
+   "src-d9fe701cd6"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/raspberry",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Depending on the variety and the maturity of the raspberry, the taste may vary from tart to sweet.",
+  "source_ids": [
+   "src-d9fe701cd6"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "allium/red-onion",
+  "word": "sulfur-savory",
+  "layer": "sourced",
+  "quote": "onion, especially red (sulfur-savory partner — pickled red onion plus manzano is a near-perfect cold condiment)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory",
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "oil/red-palm-oil",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "The taste of the red palm oil used in Brazil and parts of Africa can be described as earthy and nutty.",
+  "source_ids": [
+   "src-5484313190"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "oil/red-palm-oil",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "The taste of the red palm oil used in Brazil and parts of Africa can be described as earthy and nutty.",
+  "source_ids": [
+   "src-5484313190"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "oil/red-palm-oil",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "Red palm oil (dendê) brings deep earthy weight",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
   ]
  },
  {
@@ -9484,6 +10511,55 @@
   ]
  },
  {
+  "subject": "vegetable/roasted-tomato",
+  "word": "acid",
+  "layer": "sourced",
+  "quote": "roasted tomato (natural Mexican partner that brings acid and umami)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "vegetable/roasted-tomato",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "roasted tomato (natural Mexican partner that brings acid and umami)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "ferment/sauerkraut",
+  "word": "sour",
+  "layer": "sourced",
+  "quote": "Sauerkraut is known for its sour flavor profile",
+  "source_ids": [
+   "src-6a8828c145"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "allium/scallion",
+  "word": "sulfur-savory",
+  "layer": "sourced",
+  "quote": "scallion and onion (sulfur-savory partners that deepen the Scotch bonnet’s natural savory floor)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Savory",
+   "Pungent"
+  ]
+ },
+ {
   "subject": "allium/shallot",
   "word": "savory",
   "layer": "sourced",
@@ -9520,6 +10596,28 @@
   ]
  },
  {
+  "subject": "fat/sour-cream",
+  "word": "creamy",
+  "layer": "sourced",
+  "quote": "Sour cream’s flavor is mainly creamy.",
+  "source_ids": [
+   "src-dd51d9b2cc"
+  ],
+  "directions": []
+ },
+ {
+  "subject": "fat/sour-cream",
+  "word": "sour",
+  "layer": "sourced",
+  "quote": "As the name suggests, it is also sour, but the sourness can vary depending on the product.",
+  "source_ids": [
+   "src-dd51d9b2cc"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
   "subject": "sauce/soy-sauce",
   "word": "saltiness",
   "layer": "sourced",
@@ -9541,6 +10639,30 @@
   ],
   "directions": [
    "Savory"
+  ]
+ },
+ {
+  "subject": "fruit/strawberry",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "the berry’s sweetness softens the pepper’s bitter edge",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "vegetable/sweet-potato",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "carrot and sweet potato (natural sweetness in a savory form that lets the habanero’s fruit lead)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
   ]
  },
  {
@@ -9725,6 +10847,54 @@
   ]
  },
  {
+  "subject": "nut/walnut",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "shared earthy, slightly astringent character means each one tastes more like itself",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "nut/walnut",
+  "word": "astringent",
+  "layer": "sourced",
+  "quote": "shared earthy, slightly astringent character means each one tastes more like itself",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "nut/walnut",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "Walnut butter consists mainly of walnuts, which means that it will have a strong and nutty flavor profile.",
+  "source_ids": [
+   "src-2224b3b48b"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "nut/walnut",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "It will also be mildly bitter.",
+  "source_ids": [
+   "src-2224b3b48b"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
   "subject": "liquid/water",
   "word": "tasteless",
   "layer": "sourced",
@@ -9733,6 +10903,30 @@
    "src-e8b769a79b"
   ],
   "directions": []
+ },
+ {
+  "subject": "fruit/watermelon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Watermelons are considered optimal for eating when flesh matures to a sweet flavor, crisp texture, and deep red color.",
+  "source_ids": [
+   "src-9edf934e08"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/watermelon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Mango, peach, watermelon, and pineapple all work the same magic for the same reason — sweet, juicy fruit plus a moderate pepper produces a flavor neither alone can achieve.",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Sweet"
+  ]
  },
  {
   "subject": "acid/white-wine-vinegar",
@@ -9828,6 +11022,30 @@
   ],
   "directions": [
    "Sour"
+  ]
+ },
+ {
+  "subject": "fat/yogurt",
+  "word": "sourness",
+  "layer": "sourced",
+  "quote": "It has the fermented sourness that you expect from yogurt and other cultured dairy products.",
+  "source_ids": [
+   "src-52b06eb607"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fat/yogurt",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "yogurt or crema (bright dairy contrast that lifts the heavy stews)",
+  "source_ids": [
+   "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Bright"
   ]
  }
 ]

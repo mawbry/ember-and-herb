@@ -1,0 +1,15 @@
+id: vegetable/black-beans
+name: Black beans
+aliases:
+- black bean
+- frijoles negros
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: earthy
+  quote: black beans (calm, earthy starch — the ancho gives the pot its color and body)
+  source: capsaicin-code
+held: []
+note: Cooked black beans. Fermented black beans (douchi) taste different and would need their own row.

@@ -1,0 +1,16 @@
+id: sauce/ketchup
+name: Ketchup
+aliases:
+- catsup
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: ketchup
+neutral: false
+words:
+- word: acidic
+  quote: Ketchup has a strong acidic flavor profile due to its vinegar content.
+  source: sp-ketchup
+- word: umami
+  quote: It also has an umami component and some background complexity due to the spices.
+  source: sp-ketchup
+held: []

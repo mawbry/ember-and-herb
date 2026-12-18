@@ -1,0 +1,19 @@
+id: fruit/guava
+name: Guava
+aliases:
+- guavas
+- guava pulp
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: There is a wide range in flavor and aroma, ranging from sweet to highly acid
+  source: uf-guava
+- word: acid
+  quote: There is a wide range in flavor and aroma, ranging from sweet to highly acid
+  source: uf-guava
+held: []
+note: UF gives sweet and highly acid as the two ends of a range across cultivars. The bench shows both
+  notes.

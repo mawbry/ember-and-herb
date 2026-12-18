@@ -1,0 +1,17 @@
+id: fruit/raspberry
+name: Raspberry
+aliases:
+- raspberries
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tart
+  quote: Depending on the variety and the maturity of the raspberry, the taste may vary from tart to sweet.
+  source: illinois-raspberries
+- word: sweet
+  quote: Depending on the variety and the maturity of the raspberry, the taste may vary from tart to sweet.
+  source: illinois-raspberries
+held: []
+note: Tart and sweet are the two ends of a range by variety and ripeness.

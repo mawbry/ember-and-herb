@@ -200,6 +200,18 @@
  ],
  "base_words_held_for_review": [
   {
+   "subject": "fat/butter",
+   "source": "sp-butter",
+   "quote": "Butter’s flavor is typically described as rich, creamy, and milky.",
+   "reason": "Rich, creamy and milky map to no direction in the current dictionary."
+  },
+  {
+   "subject": "vegetable/butternut-squash",
+   "source": "ndsu-squash",
+   "quote": "This type of squash is slightly elongated with light tan skin and orange flesh, and a nutlike flavor.",
+   "reason": "\"Nutlike\" maps to no direction in the current dictionary."
+  },
+  {
    "subject": "acid/cane-vinegar",
    "note": "Tatler Asia (2026) describes Ilocano cane vinegar (sukang Iloko) as bitter, smoky-sweet and faintly earthy, but that is one regional style, not cane vinegar in general."
   },
@@ -208,8 +220,16 @@
    "note": "The extension sources I found describe carrot flavor only by cultivar or as a defect (harsh, bitter when stressed), so they aren't used."
   },
   {
+   "subject": "fruit/fig",
+   "note": "No source I opened describes fig flavor."
+  },
+  {
    "subject": "paste/gochujang",
    "note": "The page calls gochujang spicy and lists sweet rice as an ingredient, but doesn't describe its taste as sweet, so Sweet isn't recorded. \"Spicy\" is chile heat, which the bench reads from SHU only."
+  },
+  {
+   "subject": "vegetable/green-tomato",
+   "note": "No source I opened describes green tomato flavor. The pairing tool's note for it is a derived suggestion, not the book."
   },
   {
    "subject": "acid/lemon-juice",
@@ -222,11 +242,43 @@
    "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
   },
   {
+   "subject": "liquid/pickle-brine",
+   "note": "No source I opened describes pickle brine flavor in general."
+  },
+  {
+   "subject": "fruit/plum",
+   "note": "UMaine's plum section describes juiciness, not flavor, and no other source I opened names plum flavor in general."
+  },
+  {
+   "subject": "sweetener/pomegranate-molasses",
+   "source": "csu-pomegranate",
+   "quote": "The tart flavor and refreshing sweetness of pomegranate is popular with consumers.",
+   "reason": "About the fresh fruit, not the molasses; would fit a pomegranate row."
+  },
+  {
+   "subject": "fruit/raisin",
+   "note": "No source I opened describes raisin flavor. Illinois Extension only says the sugars are concentrated, which isn't a flavor word."
+  },
+  {
+   "subject": "spirit/rum",
+   "source": "capsaicin-code",
+   "quote": "brown sugar, molasses, dark rum (all bring barrel-aged or burnt-sugar notes that hold heat at bay",
+   "reason": "\"Barrel-aged\" and \"burnt-sugar\" map to no direction in the current dictionary."
+  },
+  {
    "subject": "allium/shallot",
    "direction": "Bitter",
    "source": "illinois-onions",
    "quote": "They're mild in flavor and shouldn't be overcooked or they will turn bitter.",
    "reason": "Bitter only describes overcooked shallots, a cooking fault, so it isn't counted (the same call as carrot's stress bitterness)."
+  },
+  {
+   "subject": "spirit/tequila",
+   "note": "The book only says aged tequila brings \"barrel notes\", which map to no direction."
+  },
+  {
+   "subject": "spirit/white-wine",
+   "note": "The book mentions \"a herbaceous white wine\" as one style, not white wine in general."
   }
  ]
 }

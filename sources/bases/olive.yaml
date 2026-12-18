@@ -1,0 +1,18 @@
+id: savory/olive
+name: Olive
+aliases:
+- olives
+- green olive
+- black olive
+kind: savory
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: briny
+  quote: capers and olives (briny partners that add savory salt the Calabrian can ride on)
+  source: capsaicin-code
+- word: savory
+  quote: capers and olives (briny partners that add savory salt the Calabrian can ride on)
+  source: capsaicin-code
+held: []

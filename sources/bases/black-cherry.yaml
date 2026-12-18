@@ -1,0 +1,17 @@
+id: fruit/black-cherry
+name: Black cherry
+aliases:
+- cherry
+- cherries
+- dark cherry
+- dried cherry
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: dark-fruit
+  quote: 'Black cherry is a natural match: shared dark-fruit ester family, plus the cherry’s natural sugar
+    buffers the heat.'
+  source: capsaicin-code
+held: []

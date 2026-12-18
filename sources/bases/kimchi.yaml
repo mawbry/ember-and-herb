@@ -1,0 +1,18 @@
+id: ferment/kimchi
+name: Kimchi
+aliases:
+- kimchee
+kind: ferment
+hot_sauce_lab_id: null
+spiceography_slug: kimchi
+neutral: false
+words:
+- word: umami
+  quote: The seasoning paste may include any item from a long list of seafood, including oysters and salted
+    squid, which give it a strong umami flavor.
+  source: sp-kimchi
+- word: sourness
+  quote: Most kimchi will have a concentrated sourness along with heat from chili peppers.
+  source: sp-kimchi
+held: []
+note: Kimchi's chile heat has no sourced SHU, so the bench's heat estimate leaves it out.

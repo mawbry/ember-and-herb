@@ -1,0 +1,15 @@
+id: sweetener/coconut-sugar
+name: Coconut sugar
+aliases: []
+kind: sweetener
+hot_sauce_lab_id: null
+spiceography_slug: coconut-sugar
+neutral: false
+words:
+- word: sweet
+  quote: It is sweet, with light caramel notes.
+  source: sp-coconut-sugar
+- word: caramel
+  quote: It is sweet, with light caramel notes.
+  source: sp-coconut-sugar
+held: []

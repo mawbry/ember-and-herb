@@ -1,0 +1,13 @@
+id: fruit/strawberry
+name: Strawberry
+aliases:
+- strawberries
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweetness
+  quote: the berry’s sweetness softens the pepper’s bitter edge
+  source: capsaicin-code
+held: []

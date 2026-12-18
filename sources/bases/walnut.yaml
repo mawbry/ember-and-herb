@@ -1,0 +1,24 @@
+id: nut/walnut
+name: Walnut
+aliases:
+- walnuts
+- walnut butter
+kind: nut
+hot_sauce_lab_id: null
+spiceography_slug: walnut-butter
+neutral: false
+words:
+- word: earthy
+  quote: shared earthy, slightly astringent character means each one tastes more like itself
+  source: capsaicin-code
+- word: astringent
+  quote: shared earthy, slightly astringent character means each one tastes more like itself
+  source: capsaicin-code
+- word: nutty
+  quote: Walnut butter consists mainly of walnuts, which means that it will have a strong and nutty flavor
+    profile.
+  source: sp-walnut-butter
+- word: bitter
+  quote: It will also be mildly bitter.
+  source: sp-walnut-butter
+held: []

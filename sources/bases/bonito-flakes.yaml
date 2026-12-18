@@ -1,0 +1,17 @@
+id: savory/bonito-flakes
+name: Bonito flakes
+aliases:
+- katsuobushi
+- bonito
+kind: savory
+hot_sauce_lab_id: null
+spiceography_slug: bonito-flakes
+neutral: false
+words:
+- word: umami
+  quote: The main character of bonito flavor is umami accompanied by mild fishiness.
+  source: sp-bonito-flakes
+- word: fishiness
+  quote: The main character of bonito flavor is umami accompanied by mild fishiness.
+  source: sp-bonito-flakes
+held: []

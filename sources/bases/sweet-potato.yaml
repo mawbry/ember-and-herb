@@ -1,0 +1,14 @@
+id: vegetable/sweet-potato
+name: Sweet potato
+aliases:
+- sweet potatoes
+- yam
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweetness
+  quote: carrot and sweet potato (natural sweetness in a savory form that lets the habanero’s fruit lead)
+  source: capsaicin-code
+held: []

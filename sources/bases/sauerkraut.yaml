@@ -1,0 +1,12 @@
+id: ferment/sauerkraut
+name: Sauerkraut
+aliases: []
+kind: ferment
+hot_sauce_lab_id: null
+spiceography_slug: sauerkraut
+neutral: false
+words:
+- word: sour
+  quote: Sauerkraut is known for its sour flavor profile
+  source: sp-sauerkraut
+held: []

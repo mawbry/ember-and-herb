@@ -1,0 +1,16 @@
+id: fat/ghee
+name: Ghee
+aliases:
+- clarified butter
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: ghee
+neutral: false
+words:
+- word: sweetness
+  quote: Ghee’s flavor profile is primarily rich and buttery with a slight sweetness.
+  source: sp-ghee
+- word: nutty
+  quote: it takes on a subtle nutty flavor to complement the butteriness
+  source: sp-ghee
+held: []

@@ -1,0 +1,19 @@
+id: spirit/dark-beer
+name: Dark beer or stout
+aliases:
+- stout
+- porter
+- dark beer
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: roasted-grain
+  quote: Dark beer and stout (especially Mexican dark beers) belong here too — shared roasted-grain compounds
+  source: capsaicin-code
+- word: malty
+  quote: Dark, malty beers (stout, porter) and aged dark rums round out the family.
+  source: capsaicin-code
+held: []
+note: Dark beers only. Lager and pilsner would need their own row.

@@ -1,0 +1,23 @@
+id: oil/red-palm-oil
+name: Red palm oil
+aliases:
+- dende
+- dendê
+- palm oil
+kind: oil
+hot_sauce_lab_id: null
+spiceography_slug: palm-oil
+neutral: false
+words:
+- word: earthy
+  quote: The taste of the red palm oil used in Brazil and parts of Africa can be described as earthy and
+    nutty.
+  source: sp-palm-oil
+- word: nutty
+  quote: The taste of the red palm oil used in Brazil and parts of Africa can be described as earthy and
+    nutty.
+  source: sp-palm-oil
+- word: earthy
+  quote: Red palm oil (dendê) brings deep earthy weight
+  source: capsaicin-code
+held: []

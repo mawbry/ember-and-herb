@@ -1,0 +1,18 @@
+id: allium/scallion
+name: Scallion
+aliases:
+- scallions
+- green onion
+- green onions
+- spring onion
+kind: allium
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sulfur-savory
+  quote: scallion and onion (sulfur-savory partners that deepen the Scotch bonnet’s natural savory floor)
+  source: capsaicin-code
+held: []
+note: Illinois Extension calls scallions mild. The bench counts words, not strength, so "mild" is not
+  shown.

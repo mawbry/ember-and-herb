@@ -1,0 +1,16 @@
+id: vegetable/corn
+name: Corn
+aliases:
+- sweet corn
+- charred corn
+- corn kernels
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet kernels
+  quote: charred corn (sweet kernels for synergy, smoky char for congruence with a roasted or pickled
+    jalapeño)
+  source: capsaicin-code
+held: []

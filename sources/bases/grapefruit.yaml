@@ -1,0 +1,16 @@
+id: fruit/grapefruit
+name: Grapefruit
+aliases:
+- grapefruit juice
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: bitter
+  quote: The bitter taste commonly associated with packaged grapefruit juice has long soured many potential
+    consumers.
+  source: cornell-grapefruit
+held: []
+note: The source is about packaged grapefruit juice; it names naringin as the bitter compound found in
+  most fresh citrus too.

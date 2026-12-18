@@ -1,0 +1,17 @@
+id: fat/avocado
+name: Avocado
+aliases:
+- avocados
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: nutty
+  quote: all avocados have a smooth, creamy flesh and a delicate nutty flavor
+  source: csu-avocado
+- word: sweetness
+  quote: avocado (fat shield plus mild creamy sweetness, contrast and synergy at once)
+  source: capsaicin-code
+held: []
+note: Kind "fat", so the pairing read gives it the book's fat contrast.

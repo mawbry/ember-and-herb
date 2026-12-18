@@ -1,0 +1,16 @@
+id: vegetable/cucumber
+name: Cucumber
+aliases:
+- cucumbers
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: cool
+  quote: As a mild and cool vegetable, cucumbers are commonly consumed in the summer.
+  source: csu-cucumber
+- word: green-fresh
+  quote: cucumber (shared green-fresh notes plus cooling water that softens the burn)
+  source: capsaicin-code
+held: []

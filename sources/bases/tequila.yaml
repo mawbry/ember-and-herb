@@ -1,0 +1,12 @@
+id: spirit/tequila
+name: Tequila
+aliases:
+- aged tequila
+- añejo tequila
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: The book only says aged tequila brings "barrel notes", which map to no direction.

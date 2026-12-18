@@ -1,0 +1,17 @@
+id: fruit/watermelon
+name: Watermelon
+aliases: []
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: Watermelons are considered optimal for eating when flesh matures to a sweet flavor, crisp texture,
+    and deep red color.
+  source: csu-watermelon
+- word: sweet
+  quote: Mango, peach, watermelon, and pineapple all work the same magic for the same reason — sweet,
+    juicy fruit plus a moderate pepper produces a flavor neither alone can achieve.
+  source: capsaicin-code
+held: []

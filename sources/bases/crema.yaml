@@ -1,0 +1,15 @@
+id: fat/crema
+name: Crema
+aliases:
+- mexican crema
+- crème fraîche
+kind: fat
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: bright
+  quote: yogurt or crema (bright dairy contrast that lifts the heavy stews)
+  source: capsaicin-code
+held: []
+note: Book line covers yogurt and crema together.

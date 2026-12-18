@@ -1,0 +1,12 @@
+id: fruit/fig
+name: Fig
+aliases:
+- figs
+- dried fig
+kind: fruit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: No source I opened describes fig flavor.

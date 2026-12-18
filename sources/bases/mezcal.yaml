@@ -1,0 +1,15 @@
+id: spirit/mezcal
+name: Mezcal
+aliases: []
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: bright
+  quote: mezcal (bright spirit with shared regional smoke notes)
+  source: capsaicin-code
+- word: smoke
+  quote: mezcal (bright spirit with shared regional smoke notes)
+  source: capsaicin-code
+held: []

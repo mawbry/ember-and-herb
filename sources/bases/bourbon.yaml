@@ -1,0 +1,13 @@
+id: spirit/bourbon
+name: Bourbon
+aliases:
+- bourbon whiskey
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: vanilla
+  quote: the spirit’s barrel-aged vanilla notes meet the pepper’s floral side
+  source: capsaicin-code
+held: []

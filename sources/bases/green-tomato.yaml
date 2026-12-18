@@ -1,0 +1,13 @@
+id: vegetable/green-tomato
+name: Green tomato
+aliases:
+- green tomatoes
+- unripe tomato
+kind: vegetable
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words: []
+held:
+- note: No source I opened describes green tomato flavor. The pairing tool's note for it is a derived
+    suggestion, not the book.
