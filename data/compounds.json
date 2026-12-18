@@ -7,11 +7,12 @@
   "share": "1.6–5.3% bixin on an oven-dry basis in seed from Papua New Guinea (PROSEA); total pigment commonly 2–5% of seed dry mass (Katzer)",
   "part": "seed",
   "descriptor": null,
-  "quote": "Bixin dissolves in oil; its partner norbixin dissolves in water.",
+  "quote": null,
   "source_ids": [
    "src-172faeaf57",
    "src-d7537969d2"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/achiote-powder",
@@ -138,11 +139,12 @@
   "share": "50–80% of the berry oil (PROSEA); about 8% to about 86% in individual studies",
   "part": "berry oil",
   "descriptor": "clove note",
-  "quote": "The main compounds are eugenol, methyl eugenol and myrcene.",
+  "quote": null,
   "source_ids": [
    "src-bafdec6080",
    "src-8ae8240f39"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/allspice",
@@ -243,10 +245,11 @@
   "share": "80–95% of the essential oil",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA gives the oil as 80–95% trans-anethole, which it calls the character-impact compound, with up to 5% methyl chavicol (estragole).",
+  "quote": null,
   "source_ids": [
    "src-eb4f8f6437"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/anise-seed",
@@ -256,10 +259,11 @@
   "share": "up to 5% of the essential oil",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA gives the oil as 80–95% trans-anethole, which it calls the character-impact compound, with up to 5% methyl chavicol (estragole).",
+  "quote": null,
   "source_ids": [
    "src-eb4f8f6437"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/annatto-seeds",
@@ -412,12 +416,13 @@
   "share": "20–43% of sweet basil oil (EU assessment); 53.3% in French-type oil and 84.7% in Réunion-type oil (PROSEA)",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "Methyl chavicol (estragole) and linalool, in proportions that vary by type",
+  "quote": null,
   "source_ids": [
    "src-98e93660ad",
    "src-c68ec6cbc3",
    "src-a06598223d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/basil",
@@ -427,11 +432,12 @@
   "share": "22.0% in French-type oil distilled in the Philippines (PROSEA)",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "Methyl chavicol (estragole) and linalool, in proportions that vary by type",
+  "quote": null,
   "source_ids": [
    "src-98e93660ad",
    "src-c68ec6cbc3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/basil",
@@ -441,10 +447,11 @@
   "share": "1.4% in French-type oil distilled in the Philippines (PROSEA)",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "Scope | Methyl chavicol (estragole) | Linalool | Eugenol | Source",
+  "quote": null,
   "source_ids": [
    "src-c68ec6cbc3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/basil",
@@ -454,10 +461,11 @@
   "share": null,
   "part": "leaf oil (selections)",
   "descriptor": null,
-  "quote": "It also records selections rich in methyl cinnamate and camphor, and says a single gene is an important source of variation in the oil.",
+  "quote": null,
   "source_ids": [
    "src-c68ec6cbc3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/basil",
@@ -467,10 +475,11 @@
   "share": null,
   "part": "leaf oil (selections)",
   "descriptor": null,
-  "quote": "It also records selections rich in methyl cinnamate and camphor, and says a single gene is an important source of variation in the oil.",
+  "quote": null,
   "source_ids": [
    "src-c68ec6cbc3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/bay-leaves",
@@ -701,10 +710,11 @@
   "share": null,
   "part": "crushed, wetted seed",
   "descriptor": "aggressive; responsible for the pungent taste",
-  "quote": "PROSEA calls allyl isothiocyanate aggressive and responsible for the pungent taste, and notes that it irritates mucous membranes and skin.",
+  "quote": null,
   "source_ids": [
    "src-016fdf1caf"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/black-mustard-seeds",
@@ -714,11 +724,12 @@
   "share": "110–140 µmol/g (PROSEA); about 1% (Katzer)",
   "part": "seed",
   "descriptor": null,
-  "quote": "Sinigrin in seed | 110–140 µmol/g (PROSEA); about 1% (Katzer)",
+  "quote": null,
   "source_ids": [
    "src-016fdf1caf",
    "src-4b1372be8e"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/black-pepper",
@@ -728,12 +739,13 @@
   "share": "4.9–7.7% of black pepper",
   "part": null,
   "descriptor": "bite",
-  "quote": "Britannica says pepper's characteristic flavor comes mainly from piperine, and a 2005 receptor study calls it the primary pungent alkaloid of black peppercorns.",
+  "quote": null,
   "source_ids": [
    "src-958ac861bb",
    "src-f4927fcffb",
    "src-e79d811089"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/black-pepper",
@@ -743,10 +755,11 @@
   "share": "24.0% in one Indian oil sample",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "the main components were limonene (24.0%), sabinene (17.9%), β-pinene (15.7%) and β-caryophyllene (5.3%).",
+  "quote": null,
   "source_ids": [
    "src-f4927fcffb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/black-pepper",
@@ -756,10 +769,11 @@
   "share": "17.9% in one Indian oil sample",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "the main components were limonene (24.0%), sabinene (17.9%), β-pinene (15.7%) and β-caryophyllene (5.3%).",
+  "quote": null,
   "source_ids": [
    "src-f4927fcffb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/black-pepper",
@@ -769,10 +783,11 @@
   "share": "15.7% in one Indian oil sample",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "the main components were limonene (24.0%), sabinene (17.9%), β-pinene (15.7%) and β-caryophyllene (5.3%).",
+  "quote": null,
   "source_ids": [
    "src-f4927fcffb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/black-pepper",
@@ -782,10 +797,11 @@
   "share": "5.3% in one Indian oil sample",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "the main components were limonene (24.0%), sabinene (17.9%), β-pinene (15.7%) and β-caryophyllene (5.3%).",
+  "quote": null,
   "source_ids": [
    "src-f4927fcffb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "salt/black-salt",
@@ -822,10 +838,11 @@
   "share": "0.1–0.6%",
   "part": "oil",
   "descriptor": null,
-  "quote": "The oil carries the lignans sesamin (0.1–0.6%) and sesamolin (0.25–0.3%), which PROSEA credits with giving sesame oil its remarkable resistance to oxidation.",
+  "quote": null,
   "source_ids": [
    "src-4087e29b1c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/black-sesame-seeds",
@@ -835,10 +852,11 @@
   "share": "0.25–0.3%",
   "part": "oil",
   "descriptor": null,
-  "quote": "The oil carries the lignans sesamin (0.1–0.6%) and sesamolin (0.25–0.3%), which PROSEA credits with giving sesame oil its remarkable resistance to oxidation.",
+  "quote": null,
   "source_ids": [
    "src-4087e29b1c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/black-sesame-seeds",
@@ -848,10 +866,11 @@
   "share": null,
   "part": "seed",
   "descriptor": "slightly bitter (with calcium)",
-  "quote": "Sesame seed is also rich in phytic and oxalic acid, which with calcium give it a slightly bitter taste.",
+  "quote": null,
   "source_ids": [
    "src-4087e29b1c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/black-sesame-seeds",
@@ -874,10 +893,11 @@
   "share": null,
   "part": null,
   "descriptor": null,
-  "quote": "Sesame seed is also rich in phytic and oxalic acid, which with calcium give it a slightly bitter taste.",
+  "quote": null,
   "source_ids": [
    "src-4087e29b1c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/borage",
@@ -900,11 +920,12 @@
   "share": null,
   "part": "oil",
   "descriptor": "anise smell and sweet taste",
-  "quote": "Britannica and PROSEA name anethole as the main component of sweet fennel oil, behind its anise smell and sweet taste.",
+  "quote": null,
   "source_ids": [
    "src-bf1f131c42",
    "src-52795365a8"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/brown-mustard-seeds",
@@ -953,10 +974,11 @@
   "share": "45–60% of caraway oil (as d-carvone)",
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "Carvone is the one that gives caraway its characteristic flavor.",
+  "quote": null,
   "source_ids": [
    "src-8b83ad436d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/cardamom",
@@ -966,11 +988,12 @@
   "share": "20–53% (PROSEA range); 35.99–62.28% in eight commercial samples, the largest component in every sample (2025 study)",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Key aroma compounds | 1,8-cineole and α-terpinyl acetate",
+  "quote": null,
   "source_ids": [
    "src-b33149a72c",
    "src-a21f9dd1f3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/cardamom",
@@ -980,11 +1003,12 @@
   "share": "20–60% (PROSEA range); 0.24–30.62% in eight commercial samples (2025 study)",
   "part": "essential oil",
   "descriptor": "camphor-like",
-  "quote": "Key aroma compounds | 1,8-cineole and α-terpinyl acetate",
+  "quote": null,
   "source_ids": [
    "src-b33149a72c",
    "src-a21f9dd1f3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/carom-seeds",
@@ -1111,10 +1135,11 @@
   "share": "70–95% of Chinese cassia bark oil",
   "part": "bark oil",
   "descriptor": null,
-  "quote": "Cinnamaldehyde, 70–95% of Chinese cassia bark oil",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/cassia-cinnamon",
@@ -1124,10 +1149,11 @@
   "share": "About 3,000 mg/kg on average in German monitoring data (BfR); brand means 2,650 to 7,017 mg/kg in Czech ground cinnamon",
   "part": "bark",
   "descriptor": null,
-  "quote": "Among the less volatile compounds, coumarin is the only one that adds much to the taste and smell.",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/cassia-cinnamon",
@@ -1137,10 +1163,11 @@
   "share": "only traces in Chinese cassia bark oil",
   "part": "bark oil",
   "descriptor": null,
-  "quote": "PROSEA gives Chinese cassia bark oil as 70–95% cinnamaldehyde with only traces of eugenol.",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "capsicum/cayenne-pepper#powder",
@@ -1176,10 +1203,11 @@
   "share": null,
   "part": null,
   "descriptor": null,
-  "quote": "PROSEA credits celery's signature smell to a lactone it calls sedanolid",
+  "quote": null,
   "source_ids": [
    "src-9ae1c6eef6"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "other/celery-flakes",
@@ -1241,10 +1269,11 @@
   "share": null,
   "part": "volatile oil (whole plant)",
   "descriptor": null,
-  "quote": "PROSEA says the plant contains the glucoside apiin and a volatile oil made up mostly of terpenes, and that the signature smell seems to come from the lactone sedanolid.",
+  "quote": null,
   "source_ids": [
    "src-9ae1c6eef6"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/celery-leaves",
@@ -1254,10 +1283,11 @@
   "share": null,
   "part": "volatile oil (whole plant)",
   "descriptor": null,
-  "quote": "PROSEA says the plant contains the glucoside apiin and a volatile oil made up mostly of terpenes, and that the signature smell seems to come from the lactone sedanolid.",
+  "quote": null,
   "source_ids": [
    "src-9ae1c6eef6"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/celery-leaves",
@@ -1267,10 +1297,11 @@
   "share": null,
   "part": "plant",
   "descriptor": null,
-  "quote": "PROSEA says the plant contains the glucoside apiin and a volatile oil made up mostly of terpenes, and that the signature smell seems to come from the lactone sedanolid.",
+  "quote": null,
   "source_ids": [
    "src-9ae1c6eef6"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/celery-powder",
@@ -1389,10 +1420,11 @@
   "share": "50–75% of bark oil",
   "part": "bark oil",
   "descriptor": null,
-  "quote": "PROSEA puts Ceylon bark oil at 50–75% cinnamaldehyde, with eugenol at 5–18%.",
+  "quote": null,
   "source_ids": [
    "src-1c03f478a0"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/ceylon-cinnamon",
@@ -1402,10 +1434,11 @@
   "share": "5–18% of bark oil",
   "part": "bark oil",
   "descriptor": null,
-  "quote": "PROSEA puts Ceylon bark oil at 50–75% cinnamaldehyde, with eugenol at 5–18%.",
+  "quote": null,
   "source_ids": [
    "src-1c03f478a0"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/chervil",
@@ -1441,10 +1474,11 @@
   "share": "1.75% of the oil in one wild Turkish sample",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA characterizes chervil oil by three constituents: undecane, methyl chavicol (also called estragole) and methyl eugenol",
+  "quote": null,
   "source_ids": [
    "src-a8efea1a87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/chervil",
@@ -1454,10 +1488,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA characterizes chervil oil by three constituents: undecane, methyl chavicol (also called estragole) and methyl eugenol",
+  "quote": null,
   "source_ids": [
    "src-a8efea1a87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "capsicum/chile-de-arbol#powder",
@@ -1493,11 +1528,12 @@
   "share": "15.6% of the leaf volatile oil",
   "part": "leaf",
   "descriptor": "soapy, fatty, \"like cilantro\" or pungent",
-  "quote": "The biggest components in its table are (E)-2-dodecenal (15.6%), (E)-2-tetradecenal (12.7%) and (E)-2-decenal (12.1%).",
+  "quote": null,
   "source_ids": [
    "src-42b4f0ed9f",
    "src-66ffac9367"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/cilantro",
@@ -1507,10 +1543,11 @@
   "share": "12.7% of the leaf volatile oil",
   "part": "leaf",
   "descriptor": null,
-  "quote": "The biggest components in its table are (E)-2-dodecenal (15.6%), (E)-2-tetradecenal (12.7%) and (E)-2-decenal (12.1%).",
+  "quote": null,
   "source_ids": [
    "src-42b4f0ed9f"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/cilantro",
@@ -1520,11 +1557,12 @@
   "share": "12.1% of the leaf volatile oil",
   "part": "leaf",
   "descriptor": "soapy, fatty, \"like cilantro\" or pungent",
-  "quote": "The biggest components in its table are (E)-2-dodecenal (15.6%), (E)-2-tetradecenal (12.7%) and (E)-2-decenal (12.1%).",
+  "quote": null,
   "source_ids": [
    "src-42b4f0ed9f",
    "src-66ffac9367"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/cinnamon-basil",
@@ -1600,11 +1638,12 @@
   "share": "70–90% of bud oil (PROSEA); about 85–92% of clove oil (Batiha et al., 2020)",
   "part": "bud oil",
   "descriptor": null,
-  "quote": "Up to 18% of a clove bud can be essential oil, and most of that oil is eugenol, a compound widely used in dentistry",
+  "quote": null,
   "source_ids": [
    "src-5929b2d0f7",
    "src-761fdd5795"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/cloves",
@@ -1614,10 +1653,11 @@
   "share": "up to 17% of bud oil",
   "part": "bud oil",
   "descriptor": null,
-  "quote": "Eugenyl acetate, share of bud oil | up to 17% | PROSEA",
+  "quote": null,
   "source_ids": [
    "src-761fdd5795"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/cloves",
@@ -1627,10 +1667,11 @@
   "share": "5–12% of bud oil",
   "part": "bud oil",
   "descriptor": null,
-  "quote": "β-caryophyllene, share of bud oil | 5–12% | PROSEA",
+  "quote": null,
   "source_ids": [
    "src-761fdd5795"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/coriander",
@@ -1640,10 +1681,11 @@
   "share": "usually more than 60% of the seed oil",
   "part": "seed oil",
   "descriptor": "sweet, floral",
-  "quote": "Linalool, usually more than 60% of the seed oil",
+  "quote": null,
   "source_ids": [
    "src-42b4f0ed9f"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/coriander",
@@ -1653,11 +1695,12 @@
   "share": null,
   "part": "seed oil",
   "descriptor": null,
-  "quote": "PROSEA says the main component of the seed oil, usually more than 60% of it, is always linalool, and its composition table gives 63.8% linalool with camphor and p-cymene as minor components.",
+  "quote": null,
   "source_ids": [
    "src-42b4f0ed9f",
    "src-3039ebc07b"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/coriander",
@@ -1667,11 +1710,12 @@
   "share": null,
   "part": "seed oil",
   "descriptor": null,
-  "quote": "PROSEA says the main component of the seed oil, usually more than 60% of it, is always linalool, and its composition table gives 63.8% linalool with camphor and p-cymene as minor components.",
+  "quote": null,
   "source_ids": [
    "src-42b4f0ed9f",
    "src-3039ebc07b"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/costmary",
@@ -1851,10 +1895,11 @@
   "share": "59.7% of the leaf oil in one Malaysian sample",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "In a Malaysian sample summarized by PROSEA, (E)-2-dodecenal made up 59.7% of the oil",
+  "quote": null,
   "source_ids": [
    "src-8890d10a9e"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/culantro",
@@ -1864,10 +1909,11 @@
   "share": "above 5% of the leaf oil",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "with 2,3,6-trimethylbenzaldehyde and dodecanal the only other components above 5%",
+  "quote": null,
   "source_ids": [
    "src-8890d10a9e"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/culantro",
@@ -1877,10 +1923,11 @@
   "share": "above 5% of the leaf oil",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "with 2,3,6-trimethylbenzaldehyde and dodecanal the only other components above 5%",
+  "quote": null,
   "source_ids": [
    "src-8890d10a9e"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/cumin",
@@ -1890,11 +1937,12 @@
   "share": "20–72% of the oil (range across the literature summarized by PROSEA)",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Cuminaldehyde (also spelled \"cumaldehyde\") is the compound most often named as cumin's signature, and Britannica calls it the principal component of the oil.",
+  "quote": null,
   "source_ids": [
    "src-70e28af7c3",
    "src-67a693adfa"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/cumin",
@@ -1956,10 +2004,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA, for its part, puts cumin's characteristic flavor down to dihydrocuminaldehyde and monoterpenes, but only \"probably\".",
+  "quote": null,
   "source_ids": [
    "src-67a693adfa"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/cumin",
@@ -1969,10 +2018,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA, for its part, puts cumin's characteristic flavor down to dihydrocuminaldehyde and monoterpenes, but only \"probably\".",
+  "quote": null,
   "source_ids": [
    "src-67a693adfa"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/curry-leaves",
@@ -2047,10 +2097,11 @@
   "share": "about 35% of the leaf (herb) oil",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "Dill herb (leaf) oil | 0.1–1.5% of dry herb | Phellandrene about 35%, 3,9-epoxy-p-menth-1-ene (\"dill ether\") about 25%",
+  "quote": null,
   "source_ids": [
    "src-afa55c9340"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/dill",
@@ -2060,10 +2111,11 @@
   "share": "about 25% of the leaf (herb) oil",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "Dill herb (leaf) oil | 0.1–1.5% of dry herb | Phellandrene about 35%, 3,9-epoxy-p-menth-1-ene (\"dill ether\") about 25%",
+  "quote": null,
   "source_ids": [
    "src-afa55c9340"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/dill",
@@ -2073,11 +2125,12 @@
   "share": "up to 60% of the seed oil; 50–60% in US oils, 35–60% in European oils",
   "part": "seed oil",
   "descriptor": null,
-  "quote": "Limonene up to 70%, carvone up to 60%; Britannica calls carvone the principal component",
+  "quote": null,
   "source_ids": [
    "src-afa55c9340",
    "src-cce47d7dc0"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/dill",
@@ -2087,11 +2140,12 @@
   "share": "up to 70% of the seed oil",
   "part": "seed oil",
   "descriptor": null,
-  "quote": "Limonene up to 70%, carvone up to 60%; Britannica calls carvone the principal component",
+  "quote": null,
   "source_ids": [
    "src-afa55c9340",
    "src-cce47d7dc0"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/dill",
@@ -2101,10 +2155,11 @@
   "share": "20.7% of one Indian dill seed oil sample",
   "part": "Indian dill seed oil",
   "descriptor": null,
-  "quote": "Indian dill fruit oil (one sample) | | Less carvone; dillapiole 20.7%",
+  "quote": null,
   "source_ids": [
    "src-afa55c9340"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/epazote",
@@ -2153,10 +2208,11 @@
   "share": "up to 70–80% of sweet-fennel oil",
   "part": "sweet fennel oil",
   "descriptor": "anise smell, sweet taste",
-  "quote": "Anethole. The major compound of sweet-fennel oil, at up to 70–80%, and the source of the anise smell and sweet taste.",
+  "quote": null,
   "source_ids": [
    "src-52795365a8"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/fennel-seed",
@@ -2166,11 +2222,12 @@
   "share": "2.1% in sweet fennel oil against 10.2% in bitter (Italian oils cited by PROSEA)",
   "part": "bitter fennel oil",
   "descriptor": null,
-  "quote": "Fenchone. The character-impact compound of bitter-fennel oil. Italian oils PROSEA cites had 2.1% fenchone in sweet fennel against 10.2% in bitter.",
+  "quote": null,
   "source_ids": [
    "src-52795365a8",
    "src-bf1f131c42"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/fennel-seed",
@@ -2180,10 +2237,11 @@
   "share": null,
   "part": "fruit",
   "descriptor": null,
-  "quote": "Estragole. Also present. PROSEA notes it's a liver carcinogen in mice.",
+  "quote": null,
   "source_ids": [
    "src-52795365a8"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/fenugreek",
@@ -2193,10 +2251,11 @@
   "share": null,
   "part": "seed",
   "descriptor": "characteristic \"curry\" aroma; the source of the maple-syrup odor of maple syrup urine disease",
-  "quote": "PROSEA credits sotolon with fenugreek's characteristic \"curry\" aroma",
+  "quote": null,
   "source_ids": [
    "src-c4d10c10d3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/fenugreek",
@@ -2219,10 +2278,11 @@
   "share": "0.5–2%",
   "part": "seed",
   "descriptor": null,
-  "quote": "PROSEA gives 0.5–2% diosgenin, a steroid used as a starting material for making hormones, and an industrial galactomannan mucilage",
+  "quote": null,
   "source_ids": [
    "src-c4d10c10d3"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/fingerroot",
@@ -2232,10 +2292,11 @@
   "share": "18–41% of the oil",
   "part": "rhizome and root oil",
   "descriptor": null,
-  "quote": "1–3% of dry weight; main compounds 1,8-cineole (18–41%) and camphor (13%)",
+  "quote": null,
   "source_ids": [
    "src-43800d624f"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/fingerroot",
@@ -2245,10 +2306,11 @@
   "share": "13% of the oil",
   "part": "rhizome and root oil",
   "descriptor": null,
-  "quote": "1–3% of dry weight; main compounds 1,8-cineole (18–41%) and camphor (13%)",
+  "quote": null,
   "source_ids": [
    "src-43800d624f"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/fingerroot",
@@ -2284,10 +2346,11 @@
   "share": null,
   "part": "rhizome",
   "descriptor": null,
-  "quote": "PROSEA mentions dihydrochalcone derivatives like boesenbergin A and compounds related to panduratin A.",
+  "quote": null,
   "source_ids": [
    "src-43800d624f"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/fingerroot",
@@ -2297,11 +2360,12 @@
   "share": null,
   "part": "rhizome",
   "descriptor": null,
-  "quote": "A 2025 review covers panduratin A, pinostrobin, pinocembrin and cardamonin among roughly 205 identified metabolites.",
+  "quote": null,
   "source_ids": [
    "src-320a52aa8b",
    "src-43800d624f"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/fingerroot",
@@ -2350,10 +2414,11 @@
   "share": "20–30% in older literature",
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "Studies from the 1980s confirmed 1,8-cineole as its main component; older literature had also reported camphor, cineole (20–30%) and methyl cinnamate (48%).",
+  "quote": null,
   "source_ids": [
    "src-a37344567c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/galangal",
@@ -2363,10 +2428,11 @@
   "share": "48% in older literature",
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "Studies from the 1980s confirmed 1,8-cineole as its main component; older literature had also reported camphor, cineole (20–30%) and methyl cinnamate (48%).",
+  "quote": null,
   "source_ids": [
    "src-a37344567c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/galangal",
@@ -2376,10 +2442,11 @@
   "share": null,
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "Studies from the 1980s confirmed 1,8-cineole as its main component; older literature had also reported camphor, cineole (20–30%) and methyl cinnamate (48%).",
+  "quote": null,
   "source_ids": [
    "src-a37344567c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/galangal",
@@ -2624,11 +2691,12 @@
   "share": null,
   "part": "rhizome",
   "descriptor": null,
-  "quote": "PROSEA likewise credits the pungent taste to non-volatile phenols, the gingerols and shogaols.",
+  "quote": null,
   "source_ids": [
    "src-f8fffc0fca",
    "src-e2a62c4671"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/ginger",
@@ -2638,11 +2706,12 @@
   "share": null,
   "part": "rhizome",
   "descriptor": null,
-  "quote": "PROSEA likewise credits the pungent taste to non-volatile phenols, the gingerols and shogaols.",
+  "quote": null,
   "source_ids": [
    "src-f8fffc0fca",
    "src-e2a62c4671"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/ginger",
@@ -2678,10 +2747,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "The compounds usually detected include α-zingiberene, β-zingiberene, ar-curcumene and β-sesquiphellandrene.",
+  "quote": null,
   "source_ids": [
    "src-f8fffc0fca"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/ginger",
@@ -2691,10 +2761,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "The compounds usually detected include α-zingiberene, β-zingiberene, ar-curcumene and β-sesquiphellandrene.",
+  "quote": null,
   "source_ids": [
    "src-f8fffc0fca"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/ginger",
@@ -2704,10 +2775,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "The compounds usually detected include α-zingiberene, β-zingiberene, ar-curcumene and β-sesquiphellandrene.",
+  "quote": null,
   "source_ids": [
    "src-f8fffc0fca"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/ginger",
@@ -2717,10 +2789,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "The compounds usually detected include α-zingiberene, β-zingiberene, ar-curcumene and β-sesquiphellandrene.",
+  "quote": null,
   "source_ids": [
    "src-f8fffc0fca"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "capsicum/gochugaru",
@@ -3651,10 +3724,11 @@
   "share": null,
   "part": "bark oil",
   "descriptor": null,
-  "quote": "1 to 4%, mainly cinnamaldehyde, with no eugenol",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/korintje-cinnamon",
@@ -3664,11 +3738,12 @@
   "share": "substantial",
   "part": "bark",
   "descriptor": null,
-  "quote": "only coumarin contributes much to flavor and aroma.",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c",
    "src-47afbf3f48"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/lampong-pepper",
@@ -3678,10 +3753,11 @@
   "share": "4.9 to 7.7% (black pepper in general)",
   "part": "berry",
   "descriptor": null,
-  "quote": "For black pepper in general, PROSEA puts piperine at 4.9 to 7.7%.",
+  "quote": null,
   "source_ids": [
    "src-f4927fcffb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/lampong-pepper",
@@ -3915,10 +3991,11 @@
   "share": null,
   "part": null,
   "descriptor": null,
-  "quote": "PROSEA notes that hoary basil contains citral, camphor and methyl cinnamate in varying proportions, giving cinnamon, clove and lemon smells.",
+  "quote": null,
   "source_ids": [
    "src-09ed8a4494"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemon-basil",
@@ -3928,10 +4005,11 @@
   "share": null,
   "part": null,
   "descriptor": null,
-  "quote": "PROSEA notes that hoary basil contains citral, camphor and methyl cinnamate in varying proportions, giving cinnamon, clove and lemon smells.",
+  "quote": null,
   "source_ids": [
    "src-09ed8a4494"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemon-myrtle",
@@ -4178,10 +4256,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "its scent comes from an essential oil whose main constituent is citral",
+  "quote": null,
   "source_ids": [
    "src-23721ae22d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemongrass",
@@ -4191,10 +4270,11 @@
   "share": "40–62% (general range for C. citratus oil)",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Citral is a mix of two stereoisomers, geranial and neral, and myrcene, limonene and geraniol are among the other components",
+  "quote": null,
   "source_ids": [
    "src-23721ae22d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemongrass",
@@ -4204,10 +4284,11 @@
   "share": "25–38% (general range for C. citratus oil)",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Citral is a mix of two stereoisomers, geranial and neral, and myrcene, limonene and geraniol are among the other components",
+  "quote": null,
   "source_ids": [
    "src-23721ae22d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemongrass",
@@ -4217,10 +4298,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Citral is a mix of two stereoisomers, geranial and neral, and myrcene, limonene and geraniol are among the other components",
+  "quote": null,
   "source_ids": [
    "src-23721ae22d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemongrass",
@@ -4230,10 +4312,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Citral is a mix of two stereoisomers, geranial and neral, and myrcene, limonene and geraniol are among the other components",
+  "quote": null,
   "source_ids": [
    "src-23721ae22d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/lemongrass",
@@ -4243,10 +4326,11 @@
   "share": null,
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Citral is a mix of two stereoisomers, geranial and neral, and myrcene, limonene and geraniol are among the other components",
+  "quote": null,
   "source_ids": [
    "src-23721ae22d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/long-pepper",
@@ -4347,10 +4431,11 @@
   "share": null,
   "part": "aril",
   "descriptor": null,
-  "quote": "PROSEA says it's stored in the dark after drying so its color shifts from the original red to orange-yellow, and that the red pigment is lycopene",
+  "quote": null,
   "source_ids": [
    "src-ea16bac2bd"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/mace",
@@ -4621,10 +4706,11 @@
   "share": "40% to 60% of the oil",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Key aroma compounds | Thymol 40% to 60% and carvacrol 3% to 25% of the oil (PROSEA)",
+  "quote": null,
   "source_ids": [
    "src-1985dccc29"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
@@ -4634,10 +4720,11 @@
   "share": "3% to 25% of the oil",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Key aroma compounds | Thymol 40% to 60% and carvacrol 3% to 25% of the oil (PROSEA)",
+  "quote": null,
   "source_ids": [
    "src-1985dccc29"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
@@ -5234,11 +5321,12 @@
   "share": "main component of the essential oil (Britannica); as apiole, 33.3% of a French flat-leaved seed oil (PROSEA)",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "Britannica puts parsley's essential oil at less than 0.5% and names apiol as its main component.",
+  "quote": null,
   "source_ids": [
    "src-c703986e60",
    "src-90d7b4b455"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/parsley",
@@ -5248,10 +5336,11 @@
   "share": "about 20% of leaf oil in both flat-leaved and curly (German-grown samples)",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "In PROSEA's figures for German-grown samples, flat-leaved and curly parsley both had about 20% 1,3,8-p-menthatriene.",
+  "quote": null,
   "source_ids": [
    "src-90d7b4b455"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/parsley",
@@ -5261,10 +5350,11 @@
   "share": "about 32% of curly leaf oil against 9.1% in flat-leaved; 22.5% (flat-leaved) and 56% (curly) in French seed oils",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "But the curly type's oil carried about 32% myristicin against 9.1% in flat-leaved, and limonene ran 18% in flat-leaved against 14% in curly.",
+  "quote": null,
   "source_ids": [
    "src-90d7b4b455"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/parsley",
@@ -5274,10 +5364,11 @@
   "share": "18% of flat-leaved leaf oil against 14% in curly",
   "part": "leaf oil",
   "descriptor": null,
-  "quote": "But the curly type's oil carried about 32% myristicin against 9.1% in flat-leaved, and limonene ran 18% in flat-leaved against 14% in curly.",
+  "quote": null,
   "source_ids": [
    "src-90d7b4b455"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/peppermint",
@@ -5589,11 +5680,12 @@
   "share": null,
   "part": "leaf essential oil",
   "descriptor": "pungent, camphor-like smell and burning taste",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
+  "quote": null,
   "source_ids": [
    "src-30c0a2ccda",
    "src-cfcaffb5a8"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/rosemary",
@@ -5603,11 +5695,12 @@
   "share": "13.5–37.7% across oils from six countries",
   "part": "leaf essential oil",
   "descriptor": "warm, piny note",
-  "quote": "PROSEA links rosemary's pungent, camphor-like smell and burning taste to borneol, and its warm, piny note to α-pinene.",
+  "quote": null,
   "source_ids": [
    "src-30c0a2ccda",
    "src-cb7db7fa0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/rosemary",
@@ -5617,11 +5710,12 @@
   "share": "16.1–29.3% across oils from six countries",
   "part": "leaf essential oil",
   "descriptor": null,
-  "quote": "Key aroma compounds | α-pinene, 1,8-cineole, camphor, borneol",
+  "quote": null,
   "source_ids": [
    "src-30c0a2ccda",
    "src-cb7db7fa0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/rosemary",
@@ -5631,11 +5725,12 @@
   "share": "0.7–7.0% across oils from six countries; 35.3% in one Spanish camphor-type oil",
   "part": "leaf essential oil",
   "descriptor": null,
-  "quote": "Key aroma compounds | α-pinene, 1,8-cineole, camphor, borneol",
+  "quote": null,
   "source_ids": [
    "src-30c0a2ccda",
    "src-cb7db7fa0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/rosemary",
@@ -5645,10 +5740,11 @@
   "share": null,
   "part": "leaf",
   "descriptor": null,
-  "quote": "carnosic acid, the main phenolic diterpene in the leaves, outperformed the synthetic antioxidants BHA and BHT in soybean oil.",
+  "quote": null,
   "source_ids": [
    "src-30c0a2ccda"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "flower/safflower",
@@ -5658,10 +5754,11 @@
   "share": null,
   "part": "florets",
   "descriptor": null,
-  "quote": "The florets hold two kinds of pigment: a water-soluble yellow, carthamidin, and carthamin, an orange-red dye that was once commercially important",
+  "quote": null,
   "source_ids": [
    "src-9a06061ba5"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "flower/safflower",
@@ -5671,10 +5768,11 @@
   "share": null,
   "part": "florets",
   "descriptor": null,
-  "quote": "The florets hold two kinds of pigment: a water-soluble yellow, carthamidin, and carthamin, an orange-red dye that was once commercially important",
+  "quote": null,
   "source_ids": [
    "src-9a06061ba5"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "flower/saffron",
@@ -5724,10 +5822,11 @@
   "share": "22.8% (one Spanish sage oil); 23.0% (one Italian sage oil)",
   "part": "leaf essential oil",
   "descriptor": null,
-  "quote": "The main components are α-thujone, β-thujone, 1,8-cineole and camphor, but the balance shifts from source to source",
+  "quote": null,
   "source_ids": [
    "src-ee49d08b0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/sage",
@@ -5737,10 +5836,11 @@
   "share": "4.3% (one Spanish sage oil); 26.9% (one Italian sage oil)",
   "part": "leaf essential oil",
   "descriptor": null,
-  "quote": "The main components are α-thujone, β-thujone, 1,8-cineole and camphor, but the balance shifts from source to source",
+  "quote": null,
   "source_ids": [
    "src-ee49d08b0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/sage",
@@ -5750,10 +5850,11 @@
   "share": "15.7% (one Spanish sage oil); 11.8% (one Italian sage oil)",
   "part": "leaf essential oil",
   "descriptor": null,
-  "quote": "The main components are α-thujone, β-thujone, 1,8-cineole and camphor, but the balance shifts from source to source",
+  "quote": null,
   "source_ids": [
    "src-ee49d08b0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/sage",
@@ -5763,10 +5864,11 @@
   "share": "5.0% (one Spanish sage oil)",
   "part": "leaf essential oil",
   "descriptor": null,
-  "quote": "The main components are α-thujone, β-thujone, 1,8-cineole and camphor, but the balance shifts from source to source",
+  "quote": null,
   "source_ids": [
    "src-ee49d08b0d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/saigon-cinnamon",
@@ -5776,10 +5878,11 @@
   "share": "main constituent; PROSEA gives no percentage for Vietnamese bark oil",
   "part": "bark oil",
   "descriptor": null,
-  "quote": "1–7%, mainly cinnamaldehyde with traces of eugenol",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/saigon-cinnamon",
@@ -5789,10 +5892,11 @@
   "share": "traces",
   "part": "bark oil",
   "descriptor": null,
-  "quote": "1–7%, mainly cinnamaldehyde with traces of eugenol",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/saigon-cinnamon",
@@ -5802,11 +5906,12 @@
   "share": "\"Substantial\" in authenticated C. loureiroi bark (US study, no figure)",
   "part": "bark",
   "descriptor": null,
-  "quote": "PROSEA also notes that of cassia's less volatile compounds, only coumarin adds much to taste and smell.",
+  "quote": null,
   "source_ids": [
    "src-8d32e0ac9c",
    "src-47afbf3f48"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/sand-ginger",
@@ -5962,11 +6067,12 @@
   "share": "about 60% of the leaf oil (Katzer); 59.7% in a Malaysian sample (PROSEA)",
   "part": "leaf oil",
   "descriptor": "the impact compound",
-  "quote": "Katzer names (E)-2-dodecenal (about 60%) as the impact compound",
+  "quote": null,
   "source_ids": [
    "src-73695430fb",
    "src-8890d10a9e"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/sesame-seeds",
@@ -6002,10 +6108,11 @@
   "share": null,
   "part": "seed",
   "descriptor": "slight bitterness (when bound with calcium)",
-  "quote": "PROSEA notes a slight bitterness in sesame that comes from phytic and oxalic acids binding with calcium.",
+  "quote": null,
   "source_ids": [
    "src-4087e29b1c"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "seed/sesame-seeds",
@@ -6199,10 +6306,11 @@
   "share": "70–93% of the essential oil",
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "PROSEA reports an essential-oil yield of 3–3.5% from the fruit, with trans-anethole as the oil's chief compound at 70–93%.",
+  "quote": null,
   "source_ids": [
    "src-0b81ba2a3d"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/star-anise",
@@ -6399,11 +6507,12 @@
   "share": "60–75% of tarragon oil (EU opinion); about 77% and 80% in two samples cited by PROSEA; up to 82% across regional samples (2011 review)",
   "part": "essential oil (French tarragon)",
   "descriptor": null,
-  "quote": "Key aroma compound | Estragole (methyl chavicol) in French tarragon; elemicin and sabinene in Russian",
+  "quote": null,
   "source_ids": [
    "src-18c1c93948",
    "src-e4b2139ebb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/tarragon",
@@ -6413,10 +6522,11 @@
   "share": "about 7% (US sample); about 9% (Werker et al.)",
   "part": "essential oil (French tarragon)",
   "descriptor": null,
-  "quote": "A US sample (Tucker and Maciarello, 1987, as cited by PROSEA) | About 80%, with (E)-β-ocimene at about 7%",
+  "quote": null,
   "source_ids": [
    "src-18c1c93948"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/tarragon",
@@ -6426,10 +6536,11 @@
   "share": "about 8% (Werker et al.)",
   "part": "essential oil (French tarragon)",
   "descriptor": null,
-  "quote": "French tarragon oil (Werker et al., 1994, as cited by PROSEA) | About 77%, with (E)- and (Z)-β-ocimene at about 9% and 8%",
+  "quote": null,
   "source_ids": [
    "src-18c1c93948"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/tarragon",
@@ -6452,11 +6563,12 @@
   "share": null,
   "part": "essential oil (Russian tarragon)",
   "descriptor": null,
-  "quote": "Key aroma compound | Estragole (methyl chavicol) in French tarragon; elemicin and sabinene in Russian",
+  "quote": null,
   "source_ids": [
    "src-18c1c93948",
    "src-e4b2139ebb"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/tarragon",
@@ -6544,12 +6656,13 @@
   "share": "60–80% of the fruit oil (PROSEA); 84.38% of oil from shoots in a 2020 Thai study",
   "part": "fruit oil",
   "descriptor": "camphor-like",
-  "quote": "1,8-cineole, 60–80% of the fruit oil (PROSEA)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859",
    "src-ed5e4e95ef",
    "src-fb8da14bde"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6559,10 +6672,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6572,10 +6686,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6585,10 +6700,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6598,10 +6714,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6611,10 +6728,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6624,10 +6742,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "spice/thai-cardamom",
@@ -6637,10 +6756,11 @@
   "share": null,
   "part": "fruit oil",
   "descriptor": null,
-  "quote": "1,8-cineole 60–80% (with camphene, p-cymene, humulene, limonene, pinene, terpinene, terpineol)",
+  "quote": null,
   "source_ids": [
    "src-cbb390e859"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/thyme",
@@ -6650,10 +6770,11 @@
   "share": "39.1% (Danish oil) and 22.5% (New Zealand oil) per PROSEA; 42.44% in one T. vulgaris oil (2023 study); below 5% in one chemotype",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA names thymol and carvacrol as the oil's characteristic compounds, and both are phenols.",
+  "quote": null,
   "source_ids": [
    "src-8c0c6d9ade"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/thyme",
@@ -6663,10 +6784,11 @@
   "share": "5.1% (Danish oil) and 6.2% (New Zealand oil) per PROSEA; 2.28% in one T. vulgaris oil (2023 study); below 5% in one chemotype",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "PROSEA names thymol and carvacrol as the oil's characteristic compounds, and both are phenols.",
+  "quote": null,
   "source_ids": [
    "src-8c0c6d9ade"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/thyme",
@@ -6702,10 +6824,11 @@
   "share": "with camphor and monoterpene alcohols, more than half the oil in one low-phenol chemotype",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "One profile it cites had thymol and carvacrol each below 5%, with more than half the oil made up of 1,8-cineole, camphor and monoterpene alcohols.",
+  "quote": null,
   "source_ids": [
    "src-8c0c6d9ade"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "herb/thyme",
@@ -6715,10 +6838,11 @@
   "share": "with 1,8-cineole and monoterpene alcohols, more than half the oil in one low-phenol chemotype",
   "part": "essential oil",
   "descriptor": null,
-  "quote": "One profile it cites had thymol and carvacrol each below 5%, with more than half the oil made up of 1,8-cineole, camphor and monoterpene alcohols.",
+  "quote": null,
   "source_ids": [
    "src-8c0c6d9ade"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "peppercorn/timut-pepper",
@@ -7386,10 +7510,11 @@
   "share": null,
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
+  "quote": null,
   "source_ids": [
    "src-f490a63b87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/zedoary",
@@ -7399,10 +7524,11 @@
   "share": null,
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
+  "quote": null,
   "source_ids": [
    "src-f490a63b87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/zedoary",
@@ -7412,10 +7538,11 @@
   "share": null,
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
+  "quote": null,
   "source_ids": [
    "src-f490a63b87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/zedoary",
@@ -7425,10 +7552,11 @@
   "share": null,
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
+  "quote": null,
   "source_ids": [
    "src-f490a63b87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  },
  {
   "subject": "root/zedoary",
@@ -7438,9 +7566,10 @@
   "share": null,
   "part": "rhizome essential oil",
   "descriptor": null,
-  "quote": "smells like ginger oil mixed with camphor, and lists pinene, camphene, cineole, camphor, borneol and sesquiterpenes among its components",
+  "quote": null,
   "source_ids": [
    "src-f490a63b87"
-  ]
+  ],
+  "quote_withheld": "non-commercial source; facts only"
  }
 ]

@@ -113,9 +113,19 @@ for p in load("pairings"):
     if p["source"] != "book":
         check(p["pro_eligible"] is False, f"derived pairing marked Pro: {p['partner']}")
 
+# Non-commercial sources (PROSEA, CC BY-NC-SA): facts may stay with credit,
+# but no flavor word rests on them and no compound row carries their wording.
+nc_ids = {s["id"] for s in load("sources") if s["license"] == "cc_by_nc_sa"}
+for w in load("flavor_words"):
+    check(not (set(w["source_ids"]) & nc_ids), f"flavor word cites a non-commercial source: {w['subject']} {w['word']}")
+for c in load("compounds"):
+    if set(c["source_ids"]) & nc_ids:
+        check(c["quote"] is None, f"compound row carries non-commercial wording: {c['subject']} {c['compound']}")
+
 if fails:
     print(f"{len(fails)} check(s) failed:")
     for f in fails[:50]:
         print(" -", f)
     sys.exit(1)
 print("All checks passed.")
+
