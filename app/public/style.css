@@ -218,5 +218,8 @@ select { width: 100%; font: 15px var(--sans); padding: 8px 10px; border: 1px sol
 .plinks { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
 .plinks li { padding: 8px 10px; background: var(--paper); border-radius: 10px; font-size: 14px; line-height: 1.4; }
 .pl-why { color: var(--ink-2); }
+.pmore { margin-top: 6px; }
+.pmore summary { cursor: pointer; color: var(--ink-2); font-size: 14px; padding: 4px 0; }
+.pmore[open] summary { margin-bottom: 6px; }
 .punlinked { font-size: 14px; color: var(--ink-2); margin: 12px 0 0; }
 .pgroup h4 .t-sub { font: 14px var(--sans); color: var(--ink-2); }

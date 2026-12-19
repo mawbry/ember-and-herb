@@ -347,8 +347,38 @@ function renderTable(c) {
 // The Capsaicin Code is an optional "go deeper" link; nothing here needs the book.
 const BOOK_URL = "https://shop.pepperscale.com/p/the-capsaicin-code";
 const PAIRING_URL = "https://pepperscale.com/chili-pepper-flavor-pairing/";
+const SHOW_ROWS = 6;
 const ACID_CATS = new Set(["Citrus & Acid"]);
 const FAT_CATS = new Set(["Dairy & Fat"]);
+
+// Which classic blends put two ingredients together: "a|b" -> blend names.
+let BLEND_PAIRS = null;
+function blendPairs() {
+  if (BLEND_PAIRS) return BLEND_PAIRS;
+  BLEND_PAIRS = new Map();
+  for (const b of DATA.blends) {
+    // Only ingredients in the same version count as used together.
+    for (const v of b.versions) {
+      const ids = new Set();
+      for (const c of v.components) {
+        const g = c.id && BY_ID.get(c.id);
+        if (!g || g.kind === "salt" || g.neutral) continue;
+        ids.add(c.id);
+        if (g.parent) ids.add(g.parent);
+      }
+      const list = [...ids];
+      for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+        const k = [list[i], list[j]].sort().join("|");
+        if (!BLEND_PAIRS.has(k)) BLEND_PAIRS.set(k, []);
+        const names = BLEND_PAIRS.get(k);
+        if (!names.includes(b.name)) names.push(b.name);
+      }
+    }
+  }
+  return BLEND_PAIRS;
+}
+// Salt and neutral bases go with everything, so they never make a match.
+function pairable(it) { const g = itemInfo(it); return g && g.kind !== "salt" && !g.neutral; }
 
 function nameKey(s) {
   let k = s.toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g, "").replace(/[^a-z0-9 ]/g, " ").split(/\s+/).filter(Boolean).join(" ");
@@ -400,7 +430,28 @@ function computePairing(c) {
       if (shared.length) add(items[i], items[j], { kind: "compound", type: "congruence", compounds: shared });
     }
   }
-  // 3. Acid and fat against the heat.
+  // 3. Used together in a classic blend.
+  for (let i = 0; i < items.length; i++) {
+    for (let j = i + 1; j < items.length; j++) {
+      const a = items[i], b = items[j];
+      if (!pairable(a) || !pairable(b) || samePepper(a, b)) continue;
+      const names = new Set();
+      for (const x of idsOf(a)) for (const y of idsOf(b)) {
+        for (const n of blendPairs().get([x, y].sort().join("|")) || []) names.add(n);
+      }
+      if (names.size) add(a, b, { kind: "blend", type: "blend", blends: [...names] });
+    }
+  }
+  // 4. Flavor notes in common, from each ingredient's sources ("both earthy").
+  for (let i = 0; i < items.length; i++) {
+    for (let j = i + 1; j < items.length; j++) {
+      const a = items[i], b = items[j];
+      if (!pairable(a) || !pairable(b) || samePepper(a, b)) continue;
+      const ws = sharedWords(a, b);
+      if (ws.length) add(a, b, { kind: "words", type: "words", words: ws });
+    }
+  }
+  // 5. Acid and fat against the heat.
   const heatItems = items.filter((it) => { const g = itemInfo(it); return g && g.shu && g.shu[1] > 0; });
   if (heatItems.length) {
     for (const b of items) {
@@ -426,7 +477,8 @@ function computePairing(c) {
     return !(g.kind === "salt" || g.neutral);
   });
   const unlinked = considered.filter((it) => !linked.has(it.key));
-  const specific = links.filter((l) => l.kind !== "rule").length;
+  // Shared notes and general rules alone don't make "Good matches".
+  const specific = links.filter((l) => l.kind !== "rule" && l.kind !== "words").length;
   let verdict;
   if (considered.length < 2) verdict = "single";
   else if (!links.length) verdict = "none";
@@ -447,14 +499,22 @@ function joinWords(ws) {
   return ws.length < 3 ? ws.join(" and ") : `${ws.slice(0, -1).join(", ")} and ${ws[ws.length - 1]}`;
 }
 // The flavor words two ingredients share in their sourced notes ("earthy", "warm").
+// Bitter, salty and pungent in common aren't a reason to put two things together.
+const NOT_A_REASON = new Set(["Bitter", "Salty", "Pungent"]);
 function sharedWords(a, b) {
   const A = itemInfo(a), B = itemInfo(b);
   if (!A || !B || !A.words || !B.words) return [];
-  return Object.keys(A.words).filter((w) => B.words[w]).map((w) => w.toLowerCase());
+  return Object.keys(A.words).filter((w) => B.words[w] && !NOT_A_REASON.has(w)).map((w) => w.toLowerCase());
 }
 // One plain reason per link.
 function reasonOf(l) {
   if (l.kind === "pepperscale") return l.hook;
+  if (l.kind === "blend") {
+    const n = l.blends.length;
+    return n <= 2 ? `Used together in ${joinWords(l.blends)}.`
+      : `Used together in ${l.blends.slice(0, 2).join(", ")} and ${n - 2} more classic ${n - 2 > 1 ? "blends" : "blend"}.`;
+  }
+  if (l.kind === "words") return `Both ${joinWords(l.words)}.`;
   if (l.kind === "compound") {
     const ws = sharedWords(l.a, l.b);
     return ws.length
@@ -472,7 +532,7 @@ function pairName(l) {
 }
 // One row per pair: a PepperScale pairing wins over a shared aroma.
 function pairRows(links) {
-  const order = { pepperscale: 0, compound: 1, rule: 2 };
+  const order = { pepperscale: 0, blend: 1, compound: 2, words: 3, rule: 4 };
   const best = new Map();
   for (const l of links) {
     const k = l.kind === "rule" ? `rule|${l.a.key}` : [l.a.key, l.b.key].sort().join("|");
@@ -483,7 +543,9 @@ function pairRows(links) {
 }
 function linkRow(l) {
   const tip = l.kind === "compound" ? `Shared key aroma compound: ${l.compounds.join(", ")}`
-    : l.near ? `PepperScale lists this pairing for ${l.partner.toLowerCase()}.` : null;
+    : l.kind === "blend" && l.blends.length > 2 ? `Classic blends: ${l.blends.join(", ")}`
+    : l.kind === "pepperscale" ? (l.near ? `From PepperScale's pepper pairings, listed for ${l.partner.toLowerCase()}.` : "From PepperScale's pepper pairings.")
+    : l.kind === "words" ? "Shared flavor notes from each ingredient's sources." : null;
   return el("li", tip ? { title: tip } : {},
     el("strong", { text: pairName(l) }),
     el("span", { class: "pl-why", text: ` ${reasonOf(l)}` }));
@@ -519,12 +581,15 @@ function renderPairing(c) {
     el("div", { class: `verdict verdict-${r.verdict}` },
       el("div", { class: "verdict-title", text: v.title }),
       el("div", { class: "verdict-text", text: verdictText })),
-    rows.length ? el("ul", { class: "plinks" }, rows.map(linkRow)) : null,
+    rows.length ? el("ul", { class: "plinks" }, rows.slice(0, SHOW_ROWS).map(linkRow)) : null,
+    rows.length > SHOW_ROWS ? el("details", { class: "pmore" },
+      el("summary", { text: `Show ${rows.length - SHOW_ROWS} more` }),
+      el("ul", { class: "plinks" }, rows.slice(SHOW_ROWS).map(linkRow))) : null,
     unl,
     outsideNote,
-    el("p", { class: "fine" }, "Matches come from PepperScale's ",
-      el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairing guide" }),
-      " and the key aromas named in each ingredient's sources. It can't taste the mix or spot a clash."),
+    el("p", { class: "fine" }, "Matches come from the classic blends on this bench, PepperScale's ",
+      el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairings" }),
+      ", and the flavor notes and key aromas in each ingredient's sources. It can't taste the mix or spot a clash."),
     el("p", { class: "fine godeeper" }, "Want the why behind pairings? ",
       el("a", { href: BOOK_URL, target: "_blank", rel: "noopener", text: "Go deeper in The Capsaicin Code" }), "."),
   );

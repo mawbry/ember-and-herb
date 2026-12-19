@@ -30,13 +30,15 @@ Estimated SHU = sum of (each pepper's share of the parts × its SHU range), givi
 
 ## How the pairing read works
 
-The "Does it pair?" card stays top-level: it lists pairs that go together, one plain line each, and never scores or guesses. It is free in the prototype and works without the book; *The Capsaicin Code* appears only as an optional "go deeper" link. Each pair shows one reason, picked in this order:
+The "Does it pair?" card stays top-level: it lists pairs that go together, one plain line each, and never scores or guesses. It works for any mix, with or without a pepper. It is free in the prototype and works without the book; *The Capsaicin Code* appears only as an optional "go deeper" link. Each pair shows one reason, picked in this order:
 
-- **PepperScale's pepper pairings** (`data/pairings.json`, from the PepperScale pairing tool). The line is the tool's own one-line note. When PepperScale's partner name differs from the library's (lime → lime juice, tomato → tomato paste, vinegar → the vinegars, red onion → onion, sesame → sesame seeds), hovering the row says "PepperScale lists this pairing for tomato". Typed-in ingredients match by name (mango, honey, crema).
-- **Shared key aroma compounds**: two ingredients whose sourced profiles both name the same compound as dominant or characteristic. If their sourced flavor notes share a word, the line says so ("Both warm and earthy"). The compound shows on hover.
+- **PepperScale's pepper pairings** (`data/pairings.json`, from the PepperScale pairing tool). The line is the tool's own one-line note. When PepperScale's partner name differs from the library's (lime → lime juice, tomato → tomato paste, vinegar → the vinegars, red onion → onion, sesame → sesame seeds), hovering the row says so. Typed-in ingredients match by name (mango, honey, crema).
+- **Classic blends**: two ingredients that appear in the same version of a classic blend on the bench ("Used together in baharat, curry powder and 17 more classic blends"). Ingredients only count as together when one version lists both. Salt and neutral bases are left out.
+- **Shared key aroma compounds**: two ingredients whose sourced profiles both name the same compound as dominant or characteristic. The compound shows on hover.
+- **Flavor notes in common**: two ingredients whose sourced flavor notes share a direction ("Both earthy"). Bitter, salty and pungent in common don't count.
 - **Acid and fat against the heat**: an acid or oil base in a mix with heat gets a general line, shown only when PepperScale doesn't already list that pairing.
 
-The headline is about evidence, not taste: "Good matches" means every flavor ingredient has a match and at least one is a listed pairing or shared compound; "Some good matches" counts how many do; "No matches on record yet" says that missing data isn't a clash. Salt and neutral bases aren't expected to match. Typed-in ingredients the pairing data doesn't know (water) are listed as not in our data.
+The first six pairs show; the rest sit behind "Show more". The headline is about evidence, not taste: "Good matches" means every flavor ingredient has a match and at least one is a listed pairing, a blend or a shared compound; "Some good matches" counts how many do; "No matches on record yet" says that missing data isn't a clash. Salt and neutral bases aren't expected to match. Typed-in ingredients the pairing data doesn't know (water) are listed as not in our data.
 
 Congruence/contrast/synergy labels and the flavor chord were removed from the bench on 2026-12-19 so the tool doesn't lean on the book. The data build still carries pairing types and aroma groups.
 
