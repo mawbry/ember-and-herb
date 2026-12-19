@@ -643,7 +643,7 @@ function renderPairing(c) {
     el("p", { class: "fine" }, "Matches come from SPICEography's pairing notes, the classic blends on this bench, PepperScale's recipes and ",
       el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairings" }),
       ", and the flavor notes and key aromas in each ingredient's sources. It can't taste the mix or spot a clash."),
-    el("p", { class: "fine godeeper" }, "Want the why behind pairings? ",
+    el("p", { class: "fine godeeper" }, "Want the why behind pepper pairings? ",
       el("a", { href: BOOK_URL, target: "_blank", rel: "noopener", text: "Go deeper in The Capsaicin Code" }), "."),
   );
 }
