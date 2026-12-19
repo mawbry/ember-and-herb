@@ -210,34 +210,20 @@ select { width: 100%; font: 15px var(--sans); padding: 8px 10px; border: 1px sol
 }
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
 
-/* Pairing read: congruence, contrast, synergy (The Capsaicin Code) */
+/* Pairing read: plain matches, one line each */
 .pair .verdict { border-radius: 12px; padding: 12px 14px; background: var(--paper); border-left: 4px solid var(--line); margin: 4px 0 12px; }
 .pair .verdict-strong { border-left-color: var(--herb); background: #EEF5F0; }
 .pair .verdict-partial { border-left-color: var(--ember-glow); }
 .pair .verdict-none, .pair .verdict-single { border-left-color: var(--line); }
 .verdict-title { font: 600 18px/1.2 var(--serif); }
 .verdict-text { color: var(--ink-2); font-size: 14px; margin-top: 2px; }
-.verdict-counts { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 8px; font-size: 14px; color: var(--ink-2); }
-.ptag { display: inline-block; font: 600 12px var(--sans); letter-spacing: .02em; padding: 1px 8px; border-radius: 99px; border: 1px solid; }
-.ptag-congruence { color: #00604F; border-color: #7FB8A8; background: #EAF4EF; }
-.ptag-contrast { color: var(--ember-deep); border-color: #EBA77F; background: #FBEDE3; }
-.ptag-synergy { color: #6B4A12; border-color: #D9B66A; background: #FAF1DC; }
 .pgroup h4 { margin: 14px 0 6px; font-weight: 400; }
 .plinks { list-style: none; padding: 0; margin: 0; display: grid; gap: 6px; }
-.plinks li { padding: 8px 10px; background: var(--paper); border-radius: 10px; font-size: 14px; }
-.pl-head { display: flex; gap: 8px; align-items: baseline; flex-wrap: wrap; }
-.pbadge { font-size: 11px; text-transform: uppercase; letter-spacing: .06em; background: var(--hearth-2); color: var(--ember-glow); padding: 1px 7px; border-radius: 99px; }
-.pl-why { color: var(--ink); margin-top: 2px; }
-.pl-src { color: var(--ink-3); font-size: 12.5px; margin-top: 2px; }
+.plinks li { padding: 8px 10px; background: var(--paper); border-radius: 10px; font-size: 14px; line-height: 1.4; }
+.pl-why { color: var(--ink-2); }
+.pl-more { font-size: 13px; margin-left: 4px; }
+.pmore { margin-top: 6px; }
+.pmore summary { cursor: pointer; color: var(--ink-2); font-size: 14px; padding: 4px 0; }
+.pmore[open] summary { margin-bottom: 6px; }
 .punlinked { font-size: 14px; color: var(--ink-2); margin: 12px 0 0; }
-.chord { margin-top: 16px; border-top: 1px dashed var(--line); padding-top: 10px; }
-.chord h4 { font: 600 15px var(--serif); margin: 0; }
-.chord .hint { margin: 2px 0 8px; }
-.chord-list { list-style: none; padding: 0; margin: 0; display: grid; gap: 4px; }
-.chord-list li { display: grid; grid-template-columns: 56px 1fr; column-gap: 10px; padding: 6px 10px; border-radius: 10px; font-size: 14px; }
-.chord-list li.on { background: #FBEDE3; }
-.chord-list li.off { background: var(--paper); color: var(--ink-3); }
-.chord-list .reg { font-weight: 600; grid-row: span 2; }
-.chord-list .reg-role { color: var(--ink-2); font-size: 13px; }
-.chord-list li.off .reg-role { color: var(--ink-3); }
 .pgroup h4 .t-sub { font: 14px var(--sans); color: var(--ink-2); }

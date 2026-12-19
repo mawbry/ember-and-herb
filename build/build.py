@@ -152,7 +152,7 @@ PEPPERSCALE_SOURCES = {
                            "url": "https://pepperscale.com/hot-pepper-list/"},
     "ps-editorial": {"title": "PepperScale flavor tags and 0-10 flavor axes (peppers.spine.json)",
                      "publisher": "PepperScale", "url": "https://pepperscale.com/"},
-    "ps-capsaicin-code": {"title": "The Capsaicin Code", "publisher": "PepperScale (Matt Bray)",
+    "ps-capsaicin-code": {"title": "The Capsaicin Code", "publisher": "PepperScale",
                           "url": "https://shop.pepperscale.com/p/the-capsaicin-code"},
     "ps-pairing-derived": {"title": "PepperScale pairing tool, derived suggestions (not from the book)",
                            "publisher": "PepperScale", "url": "https://pepperscale.com/"},
@@ -229,6 +229,13 @@ def license_for(src):
     return "facts_only", "Assumed all rights reserved; facts only (not checked)"
 
 
+# Matt asked (2026-12-19) that PepperScale credits name PepperScale only, without his byline.
+def ps_title(title, publisher):
+    if not title or publisher != "PepperScale":
+        return title
+    return re.sub(r"\s*\(Matt Bray\)", "", title).replace("(Matt Bray, ", "(")
+
+
 class Sources:
     def __init__(self):
         self.by_key = {}
@@ -241,7 +248,7 @@ class Sources:
             sid = "src-" + hashlib.sha1(key.encode()).hexdigest()[:10]
             lic, note = (src["license"], src.get("license_note")) if src.get("license") else license_for(src)
             self.by_key[key] = {
-                "id": sid, "title": src.get("title"), "publisher": src.get("publisher"),
+                "id": sid, "title": ps_title(src.get("title"), src.get("publisher")), "publisher": src.get("publisher"),
                 "url": url or None, "kind": src.get("kind"), "accessed": str(src.get("accessed")) if src.get("accessed") else None,
                 "owned_by_matt": lic == "owned", "license": lic, "license_note": note,
                 "found_in": origin,

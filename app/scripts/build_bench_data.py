@@ -328,6 +328,24 @@ def main():
                            "url": f.get("profile_url"), "versions": versions})
 
     pairing_block = build_pairing_block(rows, by_id)
+    # Editorial pairings from Matt's own sites (build/spiceography_pairings.py).
+    editorial = {}
+    ep = os.path.join(DATA, "editorial_pairings.json")
+    if os.path.exists(ep):
+        ids = {r["id"] for r in rows}
+        for e in load("editorial_pairings"):
+            if e["a"] in ids and e["b"] in ids:
+                editorial[f"{e['a']}|{e['b']}"] = [{"q": l["quote"], "u": l["url"], "s": e["source"]} for l in e["lines"]]
+    pairing_block["editorial"] = editorial
+    # PepperScale's own recipe cards (build/pepperscale_recipes.py): who is used with whom.
+    recipes = []
+    if os.path.exists(os.path.join(DATA, "recipes.json")):
+        ids = {r["id"] for r in rows}
+        for rc in load("recipes"):
+            keep = [i for i in rc["ids"] if i in ids]
+            if len(keep) >= 2:
+                recipes.append({"n": rc["name"], "u": rc["url"], "i": keep})
+    pairing_block["recipes"] = recipes
 
     out = {
         "datasetBuilt": load("manifest").get("built"),
