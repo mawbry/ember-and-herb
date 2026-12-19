@@ -30,15 +30,15 @@ Estimated SHU = sum of (each pepper's share of the parts × its SHU range), givi
 
 ## How the pairing read works
 
-The "Does it pair?" card uses the pairing system from *The Capsaicin Code*: congruence, contrast and synergy. It is free in the prototype. It reads three kinds of evidence and never scores or guesses:
+The "Does it pair?" card stays top-level: it lists pairs that go together, one plain line each, and never scores or guesses. It is free in the prototype and works without the book; *The Capsaicin Code* appears only as an optional "go deeper" link. Each pair shows one reason, picked in this order:
 
-- **PepperScale's pepper pairings** (`data/pairings.json`, from the PepperScale pairing tool). "From the book" marks the ones drawn from the book's field guide; the rest are the tool's own suggestions. When PepperScale's partner name differs from the library's (lime → lime juice, tomato → tomato paste, vinegar → the vinegars, red onion → onion, sesame → sesame seeds), the card says "PepperScale lists this pairing for tomato". Typed-in ingredients match by name (mango, honey, crema).
-- **Shared key aroma compounds**: two ingredients whose sourced profiles both name the same compound as dominant or characteristic. That is the book's definition of congruence. Minor and major compounds are not counted.
-- **The book's two contrast workhorses**: an acid or oil base in a mix with heat is shown as contrast, labelled as a general rule, not a listed pairing.
+- **PepperScale's pepper pairings** (`data/pairings.json`, from the PepperScale pairing tool). The line is the tool's own one-line note. When PepperScale's partner name differs from the library's (lime → lime juice, tomato → tomato paste, vinegar → the vinegars, red onion → onion, sesame → sesame seeds), hovering the row says "PepperScale lists this pairing for tomato". Typed-in ingredients match by name (mango, honey, crema).
+- **Shared key aroma compounds**: two ingredients whose sourced profiles both name the same compound as dominant or characteristic. If their sourced flavor notes share a word, the line says so ("Both warm and earthy"). The compound shows on hover.
+- **Acid and fat against the heat**: an acid or oil base in a mix with heat gets a general line, shown only when PepperScale doesn't already list that pairing.
 
-The verdict is about evidence, not taste: "Well supported" means every flavor ingredient connects to another and at least one link is a listed pairing or shared compound; "Partly supported" counts how many connect; "No pairing evidence yet" says that missing data isn't a clash. Salt and neutral bases aren't expected to connect. Typed-in ingredients the pairing data doesn't know (water) are listed as not read.
+The headline is about evidence, not taste: "Good matches" means every flavor ingredient has a match and at least one is a listed pairing or shared compound; "Some good matches" counts how many do; "No matches on record yet" says that missing data isn't a clash. Salt and neutral bases aren't expected to match. Typed-in ingredients the pairing data doesn't know (water) are listed as not in our data.
 
-The **flavor chord** places each pepper by its aroma group: bass (Group C), heart (A or B), spark (D). Groups marked * are PepperScale drafts not yet checked against the book. Chipotle powder takes the pairing tool's "chipotle" entry (its pairings and Group C), since PepperScale has no plain chipotle row.
+Congruence/contrast/synergy labels and the flavor chord were removed from the bench on 2026-12-19 so the tool doesn't lean on the book. The data build still carries pairing types and aroma groups.
 
 ## What it doesn't do
 
