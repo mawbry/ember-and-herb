@@ -3,134 +3,208 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Flavor Architect · Flavor bench (prototype)</title>
-  <meta name="description" content="Build a sauce, hot sauce, rub, paste, blend or finishing oil and read its heat and flavor.">
+  <title>Flavor Architect · Design sauces, rubs and blends</title>
+  <meta name="description" content="A flavor bench for hot sauces, sauces, rubs, pastes, spice blends and finishing oils. Add ingredients in parts and read flavor, heat and pairings as you go. Free to use.">
   <meta name="theme-color" content="#F7F3EA">
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='%23FBF6EE' stroke='%231F3A5F' stroke-width='2'/%3E%3Cpath d='M16 5c3 4.5 7.5 6.5 7.5 13a7.5 7.5 0 0 1-15 0c0-3.5 1.8-5.5 2.8-7.3.9 2.8 1.8 3.7 3.7 3.7-1-3.7-1-6.5 1-9.4z' fill='none' stroke='%231F3A5F' stroke-width='2' stroke-linejoin='round'/%3E%3Cpath d='M16 15.5c1.8 2.6 3.5 3.5 3.5 6.1a3.5 3.5 0 0 1-7 0c0-1.8.9-2.6 1.8-3.5 0 .9.9 1.8 1.7 1.8 0-1.8-.9-2.6 0-4.4z' fill='%23D9662B'/%3E%3C/svg%3E">
+  <script>
+    // The bench used to live at "/", so old share links look like /#b=...
+    // Send them on to the bench at /bench/ with the build intact.
+    if (/^#b=/.test(location.hash)) location.replace("/bench/" + location.hash);
+  </script>
   <link rel="stylesheet" href="/style.css">
+  <link rel="stylesheet" href="/home.css">
 </head>
-<body>
+<body class="home">
   <header class="hearth">
-    <div class="hearth-inner">
-      <div class="brand">
+    <div class="hearth-inner home-bar">
+      <a class="brand" href="/">
         <svg class="brand-mark" viewBox="0 0 44 44" aria-hidden="true">
           <rect x="1" y="1" width="42" height="42" rx="6" fill="#FBF6EE" stroke="#1F3A5F" stroke-width="1.5"/>
           <path d="M1 15h42M1 29h42M15 1v42M29 1v42" stroke="#C9D6E3" stroke-width="1"/>
           <path d="M22 7c4 6 10 9 10 18a10 10 0 0 1-20 0c0-5 2.5-7.5 3.8-10 1.2 3.8 2.5 5 5 5-1.3-5-1.3-8.7 1.2-13z" fill="none" stroke="#1F3A5F" stroke-width="2" stroke-linejoin="round"/>
           <path d="M22 21c2.4 3.6 4.8 4.8 4.8 8.4a4.8 4.8 0 0 1-9.6 0c0-2.4 1.2-3.6 2.4-4.8 0 1.2 1.2 2.4 2.4 2.4 0-2.4-1.2-3.6 0-6z" fill="#D9662B"/>
         </svg>
-        <div>
-          <h1>Flavor Architect</h1>
-          <p class="tagline">The flavor bench <span class="proto">prototype</span></p>
+        <span class="wordmark">Flavor Architect</span>
+      </a>
+      <nav class="home-nav" aria-label="Page">
+        <a href="#how">How it works</a>
+        <a href="#pricing">Free and Pro</a>
+        <a href="#questions">Questions</a>
+        <a class="btn btn-ember" href="/bench/">Open the bench</a>
+      </nav>
+    </div>
+
+    <div class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">A flavor bench for makers</p>
+        <h1>Draw up your sauce, rub or blend before you cook it.</h1>
+        <p class="lede">Add ingredients in parts and Flavor Architect reads the mix as you go: its flavor, its heat if it has any, which ingredients go together, and which classic blends and bottled sauces share your ingredients. Hot sauce or no heat at all, it works the same way.</p>
+        <div class="hero-cta">
+          <a class="btn btn-ember btn-lg" href="/bench/">Start a build, free</a>
+          <a class="btn btn-lg" href="#pricing">See Free and Pro</a>
         </div>
+        <p class="hero-note">No account needed. The bench runs in your browser.</p>
       </div>
-      <nav class="formats" role="tablist" aria-label="What are you making?" id="formats"></nav>
+      <figure class="hero-shot">
+        <img src="/img/bench-preview.png" width="1200" height="820" alt="The flavor bench with a hot sauce build: ingredients and parts on the left, the heat estimate, pairing read and flavor charts on the right.">
+      </figure>
     </div>
   </header>
 
-  <main class="bench" id="bench">
-    <section class="panel build" aria-labelledby="build-h">
-      <div class="build-head">
-        <h2 id="build-h" class="sr-only">Your build</h2>
-        <input id="build-name" class="build-name" type="text" value="Untitled build" aria-label="Build name" maxlength="80">
-        <div class="build-actions">
-          <button type="button" id="btn-save" class="btn">Save</button>
-          <button type="button" id="btn-share" class="btn">Copy link</button>
-          <button type="button" id="btn-clear" class="btn btn-quiet">Clear</button>
-        </div>
+  <main>
+    <section class="band" id="make" aria-labelledby="make-h">
+      <div class="wrap">
+        <h2 id="make-h">What you can make</h2>
+        <p class="section-lede">Six formats share one bench. Pick the one you're making and the bench adjusts its hints and readings.</p>
+        <ul class="formats-grid">
+          <li><h3>Sauce</h3><p>Salsas, dressings, marinades, glazes, curry and pan sauces. Heat is optional.</p></li>
+          <li><h3>Hot sauce</h3><p>Start with your peppers, then add vinegars, citrus, fruit, vegetables, ferments or sweeteners.</p></li>
+          <li><h3>Rub</h3><p>A dry mix for the outside of meat, fish or vegetables.</p></li>
+          <li><h3>Paste</h3><p>A wet, ground mix of chiles, aromatics and spices.</p></li>
+          <li><h3>Blend</h3><p>A dry seasoning blend, from scratch or from a classic.</p></li>
+          <li><h3>Finishing oil</h3><p>An oil with chiles, spices or herbs, read as one mix.</p></li>
+        </ul>
       </div>
-      <p class="hint" id="format-hint"></p>
-
-      <div class="picker">
-        <label for="search" class="label">Add an ingredient</label>
-        <div class="search-wrap">
-          <input id="search" type="search" autocomplete="off" placeholder="Try habanero, cumin, smoked paprika…" role="combobox" aria-expanded="false" aria-controls="results" aria-autocomplete="list">
-          <ul id="results" class="results" role="listbox" hidden></ul>
-        </div>
-        <button type="button" id="btn-other" class="link-btn">+ Add something not in the library</button>
-      </div>
-
-      <div class="rows-head" aria-hidden="true"><span>Ingredient</span><span>Parts</span><span>Share</span><span></span></div>
-      <ol id="rows" class="rows"></ol>
-      <p id="rows-empty" class="empty">Your bench is empty. Add an ingredient above, or start from a classic below.</p>
-      <p class="hint parts-hint">Parts are relative: 2 parts tomato to 1 part garlic is the same mix in grams or ounces. If you add a chile, the heat estimate assumes parts by weight.</p>
-
-      <details class="classics" id="classics">
-        <summary>Start from a classic blend</summary>
-        <div class="classics-body">
-          <label for="blend-select" class="label">Blend</label>
-          <select id="blend-select"></select>
-          <label for="version-select" class="label">Version</label>
-          <select id="version-select"></select>
-          <div id="version-info" class="version-info"></div>
-          <button type="button" id="btn-load" class="btn btn-ember">Load onto the bench</button>
-        </div>
-      </details>
-
-      <details class="saved" id="saved-wrap">
-        <summary>Saved builds <span id="saved-count"></span></summary>
-        <ul id="saved" class="saved-list"></ul>
-        <p class="hint">Saved in this browser only.</p>
-      </details>
     </section>
 
-    <section class="panel readout" aria-labelledby="readout-h">
-      <h2 id="readout-h" class="sr-only">Readout</h2>
+    <section class="band band-paper" id="how" aria-labelledby="how-h">
+      <div class="wrap">
+        <h2 id="how-h">How it works</h2>
+        <ol class="steps">
+          <li>
+            <span class="step-n" aria-hidden="true">1</span>
+            <h3>Pick what you're making</h3>
+            <p>Choose a format, or start from one of 56 classic blends and load a version onto the bench.</p>
+          </li>
+          <li>
+            <span class="step-n" aria-hidden="true">2</span>
+            <h3>Add ingredients in parts</h3>
+            <p>Search a library of 472 ingredients: chile peppers, herbs, spices, seeds, aromatics and bases like vinegars, oils, pastes and sweeteners. Anything missing can go in as your own ingredient.</p>
+          </li>
+          <li>
+            <span class="step-n" aria-hidden="true">3</span>
+            <h3>Read the mix</h3>
+            <p>Every change updates the readings on the right. Save the build, or copy a link that carries the whole recipe.</p>
+          </li>
+        </ol>
 
-      <article class="card heat" id="heat-card" aria-live="polite"></article>
-
-      <article class="card pair" id="pair-card" aria-live="polite"></article>
-
-      <article class="card flavor">
-        <header class="card-head">
-          <h3>Flavor</h3>
-          <button type="button" class="link-btn" id="btn-table" aria-pressed="false">Show as table</button>
-        </header>
-        <p class="coverage" id="coverage"></p>
-        <div class="charts" id="charts">
-          <figure class="chart" id="chart-words">
-            <figcaption>
-              <span class="swatch swatch-herb" aria-hidden="true"></span>
-              <strong>Sourced flavor notes</strong>
-              <span class="sub">Share of the mix with a sourced note in each direction</span>
-            </figcaption>
-            <div class="bars" data-series="words"></div>
-            <div class="axis"><span>0%</span><span>50%</span><span>100%</span></div>
-          </figure>
-          <figure class="chart" id="chart-scores">
-            <figcaption>
-              <span class="swatch swatch-ember" aria-hidden="true"></span>
-              <strong>Pepper scores</strong>
-              <span class="sub">PepperScale's 0–10 scores, weighted by each pepper's share</span>
-            </figcaption>
-            <div class="bars" data-series="scores"></div>
-            <div class="axis"><span>0</span><span>5</span><span>10</span></div>
-          </figure>
+        <div class="reads">
+          <article class="read">
+            <h3><span class="swatch swatch-herb" aria-hidden="true"></span>Flavor</h3>
+            <p>How much of your mix carries each flavor direction, from bright and fruity to earthy and smoky, based on each ingredient's sourced flavor notes. Peppers also show PepperScale's flavor scores.</p>
+          </article>
+          <article class="read">
+            <h3><span class="swatch swatch-ember" aria-hidden="true"></span>Heat, if you want it</h3>
+            <p>A rough Scoville range for the whole mix, worked out from each pepper's share and its PepperScale range. With no chile in the build, heat steps aside.</p>
+          </article>
+          <article class="read">
+            <h3><span class="swatch swatch-ink" aria-hidden="true"></span>Does it pair?</h3>
+            <p>Which of your ingredients go together, each with one plain reason: a listed pairing, a classic blend that uses both, a recipe, or aroma compounds they share.</p>
+          </article>
+          <article class="read">
+            <h3><span class="swatch swatch-ink" aria-hidden="true"></span>Kindred recipes</h3>
+            <p>Classic blends and 80 label-reviewed commercial sauces that share your ingredients, so you can see where your idea sits.</p>
+          </article>
         </div>
-        <div class="table-view" id="table-view" hidden></div>
-        <p class="fine">The two charts read different things and are never added together. Sourced notes count whether an ingredient's reviewed SPICEography page, or a base's cited source, names a flavor in that direction, not how strong it is. Pepper scores are PepperScale's 0–10 flavor scores for each pepper. Heat is its own scale and never counts toward Pungent.</p>
-      </article>
+      </div>
+    </section>
 
-      <article class="card kin">
-        <header class="card-head"><h3 id="kin-h">Kindred recipes</h3></header>
-        <div id="kin"></div>
-      </article>
+    <section class="band" id="sources" aria-labelledby="sources-h">
+      <div class="wrap narrow">
+        <h2 id="sources-h">Built on sourced data, not guesses</h2>
+        <p>Pepper heat ranges, flavor scores and pairings come from <a href="https://pepperscale.com/">PepperScale</a>. Herbs, spices, aroma compounds and classic blends come from <a href="https://www.spiceography.com/">SPICEography</a>. Bases such as vinegars and oils credit their own sources on the bench.</p>
+        <p>When the data doesn't cover an ingredient, the bench says so instead of filling the gap. Classic blend versions carry their credit and a link back to where they came from.</p>
+      </div>
+    </section>
 
-      <article class="card credits" id="credits-card" hidden>
-        <header class="card-head"><h3>Credit</h3></header>
-        <div id="credits"></div>
-      </article>
+    <section class="band band-grid" id="pricing" aria-labelledby="pricing-h">
+      <div class="wrap">
+        <h2 id="pricing-h">Free and Pro</h2>
+        <p class="section-lede">Every fact and every reading on the bench is free. Pro adds workshop tools for people who build, tweak and scale recipes often.</p>
+
+        <div class="plans">
+          <article class="plan">
+            <header>
+              <h3>Free</h3>
+              <p class="price"><strong>$0</strong></p>
+              <p class="plan-for">The whole bench, no account.</p>
+            </header>
+            <ul class="ticks">
+              <li>All six formats: sauce, hot sauce, rub, paste, blend and finishing oil</li>
+              <li>The full ingredient library, plus your own ingredients in any build</li>
+              <li>Flavor charts and table view</li>
+              <li>Heat estimate</li>
+              <li>Does it pair?</li>
+              <li>Kindred recipes</li>
+              <li>Every classic blend version, with credits</li>
+              <li>Save builds in this browser</li>
+              <li>Share any build with a link</li>
+            </ul>
+            <a class="btn btn-lg plan-btn" href="/bench/">Open the bench</a>
+          </article>
+
+          <article class="plan plan-pro">
+            <header>
+              <h3>Pro <span class="soon">Coming soon</span></h3>
+              <p class="price"><strong>$3</strong> a month <span class="or">or</span> <strong>$20</strong> a year</p>
+              <p class="plan-for">Everything in Free, plus:</p>
+            </header>
+            <ul class="ticks">
+              <li><strong>An account with cloud saves.</strong> Unlimited saved builds on every device.</li>
+              <li><strong>Batch scaler.</strong> Turn parts into grams or ounces for the batch size you want.</li>
+              <li><strong>Recipe cards.</strong> A clean printable card of any build, with amounts, notes and credits.</li>
+            </ul>
+            <p class="later-h">Planned next for Pro</p>
+            <ul class="later">
+              <li>Versions you can compare side by side</li>
+              <li>Tasting notes for each build</li>
+              <li>Your own ingredient library</li>
+            </ul>
+            <button type="button" class="btn btn-ember btn-lg plan-btn" disabled aria-describedby="pro-note">Pro isn't open yet</button>
+            <p class="fine" id="pro-note">Pro is still being built. Prices are in US dollars.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="band band-paper" id="questions" aria-labelledby="q-h">
+      <div class="wrap narrow">
+        <h2 id="q-h">Questions</h2>
+        <details>
+          <summary>Is it only for hot sauce?</summary>
+          <p>No. The bench opens on Sauce, and heat is optional in every format. Rubs, spice blends, pastes and sauces with no chile at all read flavor and pairings the same way.</p>
+        </details>
+        <details>
+          <summary>Do I need an account?</summary>
+          <p>Not for Free. The bench runs in your browser and saves there. Pro will add an account so your builds follow you between devices.</p>
+        </details>
+        <details>
+          <summary>How exact is the heat number?</summary>
+          <p>It's a rough estimate. The bench scales each pepper's published Scoville range by its share of the mix and assumes parts by weight. Real peppers vary from plant to plant, so treat it as a guide to how hot the mix leans, not a lab reading.</p>
+        </details>
+        <details>
+          <summary>Will it tell me whether my sauce is safe to bottle or store?</summary>
+          <p>No. Flavor Architect reads flavor and heat only. It doesn't judge acidity, shelf life, canning or bottling safety. For anything you plan to store or sell, work with a process authority.</p>
+        </details>
+        <details>
+          <summary>Where does the data come from?</summary>
+          <p>Peppers from PepperScale, herbs, spices and classic blends from SPICEography, and bases from the sources credited on each ingredient. The bench links back to each one.</p>
+        </details>
+      </div>
+    </section>
+
+    <section class="band closing">
+      <div class="wrap closing-inner">
+        <h2>Got an idea for a sauce, rub or blend?</h2>
+        <a class="btn btn-ember btn-lg" href="/bench/">Open the bench</a>
+      </div>
     </section>
   </main>
 
-  <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
-  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
-
-  <footer class="foot">
-    <p>Pepper data from <a href="https://pepperscale.com/">PepperScale</a>; herb, spice and blend data from <a href="https://www.spiceography.com/">SPICEography</a>. Bases (vinegars, oils, pastes, sugar) credit their sources on each row.</p>
-    <p>This bench reads flavor and heat only. It does not judge whether a recipe is safe to bottle, can or store; take that to a process authority.</p>
+  <footer class="foot home-foot">
+    <p>Pepper data from <a href="https://pepperscale.com/">PepperScale</a>; herb, spice and blend data from <a href="https://www.spiceography.com/">SPICEography</a>.</p>
+    <p>Flavor Architect reads flavor and heat only. It does not judge whether a recipe is safe to bottle, can or store; take that to a process authority.</p>
   </footer>
-
-  <script src="/bench.js" type="module"></script>
 </body>
 </html>
