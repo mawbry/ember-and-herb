@@ -3,7 +3,11 @@
 // and computes everything in the browser. Nothing is sent anywhere.
 
 const FORMATS = [
+  { id: "sauce", label: "Sauce",
+    placeholder: "Try tomato, garlic, cumin, lime juice…",
+    hint: "Any sauce, with or without heat: salsas, dressings, marinades, glazes, curry and pan sauces. Mix spices, herbs, aromatics and the library's bases. Heat is optional; add a chile only if you want one." },
   { id: "hot-sauce", label: "Hot sauce",
+    placeholder: "Try habanero, garlic, cider vinegar…",
     hint: "Start with your peppers, then add your base: vinegars, citrus juice, oils, tomato and tomatillo, fruit, vegetables, chocolate, coconut milk, fermented pastes, sweeteners, water and savory sauces are in the library. Add anything else as another ingredient so the heat estimate accounts for it." },
   { id: "rub", label: "Rub",
     hint: "A dry mix for the outside of meat, fish or vegetables. Peppers and spices from the library chart directly." },
@@ -44,7 +48,7 @@ const el = (tag, attrs = {}, ...kids) => {
 };
 
 function blankState() {
-  return { format: "hot-sauce", name: "Untitled build", items: [], startedFrom: null };
+  return { format: "sauce", name: "Untitled build", items: [], startedFrom: null };
 }
 // replaceChildren that skips null/false, like el() does.
 const fill = (node, ...kids) => node.replaceChildren(...kids.flat().filter((k) => k != null && k !== false));
@@ -134,7 +138,9 @@ function renderFormats() {
     role: "tab", type: "button", "aria-selected": String(state.format === f.id), text: f.label,
     onclick: () => { state.format = f.id; persistDraft(); renderAll(); },
   })));
-  $("#format-hint").textContent = FORMATS.find((f) => f.id === state.format).hint;
+  const f = FORMATS.find((x) => x.id === state.format);
+  $("#format-hint").textContent = f.hint;
+  $("#search").placeholder = f.placeholder || "Try habanero, cumin, smoked paprika…";
 }
 
 // ---------- rendering: rows ----------
@@ -211,6 +217,26 @@ function renderHeat(c) {
   const card = $("#heat-card");
   const h = c.heat;
   const notes = [];
+  // Heat is optional. With no chile on the bench, show a quiet line instead of an empty meter
+  // (except an empty Hot sauce bench, where the meter shows what the build is for).
+  const noHeatItems = !h.peppers && !h.left.length;
+  const quiet = noHeatItems && (c.live.length > 0 || state.format !== "hot-sauce");
+  card.classList.toggle("heat-quiet", quiet);
+  if (quiet) {
+    if (h.hasCustom) notes.push(el("li", { text: "Other ingredients count as no heat. If one carries heat (a hot sauce, chile flakes), add the chile from the library instead so it's counted." }));
+    if (h.bite.length) notes.push(el("li", { text: `${h.bite.map((x) => x.name).join(", ")} ${h.bite.length > 1 ? "bring" : "brings"} bite that isn't capsaicin heat. It shows under Pungent.` }));
+    card.style.setProperty("--glow", "rgba(0,0,0,0)");
+    fill(card,
+      el("div", { class: "heat-top" },
+        el("div", { class: "heat-label" }, "Heat ", el("span", { class: "opt", text: "optional" })),
+      ),
+      el("p", { class: "heat-quiet-text", text: c.live.length
+        ? "No chile in this build, so there's no heat to read. Add a pepper any time and the heat estimate shows here."
+        : "Add a pepper if you want heat; the estimate shows here. A build doesn't need one." }),
+      notes.length ? el("ul", { class: "heat-notes" }, notes) : null,
+    );
+    return;
+  }
   let big, bandText;
   if (!c.live.length) {
     big = el("div", { class: "heat-num", text: "—" });
@@ -599,7 +625,7 @@ function renderKin(c) {
       el("span", { class: "shared" }, shared.map(nameOf).join(", "), " ",
         el("button", { type: "button", class: "link-btn", text: "Look", onclick: () => openClassic(b.id) })))))
       : el("p", { class: "hint", text: "No classic blend in the library uses these." }));
-  const sauceFirst = ["hot-sauce", "paste", "finishing-oil"].includes(state.format);
+  const sauceFirst = ["sauce", "hot-sauce", "paste", "finishing-oil"].includes(state.format);
   fill(box, ...(sauceFirst ? [sauceGroup, blendGroup] : [blendGroup, sauceGroup]));
 }
 
@@ -628,6 +654,10 @@ function renderReadout() {
   renderCoverage(c);
   renderBars("words", c.words, 1);
   renderBars("scores", c.scores, 10);
+  // Pepper scores only exist for peppers; hide the empty chart for builds without one.
+  const noScores = c.live.length > 0 && !c.cov.scores;
+  $("#chart-scores").hidden = noScores;
+  $("#charts").classList.toggle("one", noScores);
   renderTable(c);
   renderPairing(c);
   renderKin(c);
@@ -797,7 +827,7 @@ function deserialize(o) {
     if (!isCustom && !id) return null;
     return { key: newKey(), id, name: isCustom ? ref.slice(1) : undefined, parts: typeof parts === "number" ? parts : null, note: note || undefined };
   }).filter(Boolean);
-  return { format: FORMATS.some((f) => f.id === o.f) ? o.f : "hot-sauce", name: String(o.n || "Untitled build").slice(0, 80), items,
+  return { format: FORMATS.some((f) => f.id === o.f) ? o.f : "sauce", name: String(o.n || "Untitled build").slice(0, 80), items,
     startedFrom: Array.isArray(o.s) ? { blend: o.s[0], version: o.s[1] } : null };
 }
 function persistDraft() { try { localStorage.setItem(DRAFT_KEY, JSON.stringify(serialize(state))); } catch {} }
