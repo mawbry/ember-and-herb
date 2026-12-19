@@ -30,6 +30,7 @@ const BAND_COLORS = ["#F1E4D0", "#F6C27A", "#EFA04F", "#D9662B", "#B2441B", "#7E
 const BAND_TOP = 3_200_000; // upper end of the meter's last band (hottest spine pepper is ~3,000,000)
 
 let DATA, BY_ID, DIRS, BANDS;
+let AMAZON = {}; // ingredient id -> { url }, from /data/amazon-links.json
 let state = blankState();
 let tableMode = false;
 
@@ -170,6 +171,8 @@ function renderRows(c) {
       ing && ing.credit && ing.credit.length ? el("span", {}, "Notes from ",
         ing.credit.flatMap((c, i) => [i ? ", " : "", el("a", { href: c.url, target: "_blank", rel: "noopener", text: c.publisher })])) : null,
       it.note ? el("span", { class: "warn", text: `source: "${it.note}"` }) : null,
+      it.id && AMAZON[it.id] ? el("a", { class: "buy", href: AMAZON[it.id].url, target: "_blank", rel: "sponsored nofollow noopener",
+        text: "Find on Amazon", title: "Paid link: opens an Amazon search" }) : null,
     );
     const input = el("input", {
       type: "number", min: "0", step: "any", inputmode: "decimal", value: it.parts ?? "",
@@ -192,6 +195,7 @@ function renderRows(c) {
     );
   }));
   $("#rows-empty").hidden = state.items.length > 0;
+  $("#aff-note").hidden = !state.items.some((it) => it.id && AMAZON[it.id]);
   $(".rows-head").style.visibility = state.items.length ? "visible" : "hidden";
 }
 
@@ -371,7 +375,13 @@ function renderTable(c) {
 // ---------- pairing read ----------
 // Top-level on purpose: one plain line per pair saying why they go together.
 // The Capsaicin Code is an optional "go deeper" link; nothing here needs the book.
-const BOOK_URL = "https://shop.pepperscale.com/p/the-capsaicin-code";
+const BOOKS = {
+  code: { title: "The Capsaicin Code", url: "https://shop.pepperscale.com/p/the-capsaicin-code" },
+  sauces: { title: "50 Spicy Sauces & Salsas", url: "https://shop.pepperscale.com/p/spicy-salsas-and-sauces" },
+  jalapeno: { title: "50 Easy Jalape\u00f1o Recipes", url: "https://shop.pepperscale.com/p/easy-jalapeno-recipes" },
+  global: { title: "100 Spicy Recipes from Around the World", url: "https://shop.pepperscale.com/p/100-spicy-recipes-from-around-the-world" },
+};
+const BOOK_URL = BOOKS.code.url;
 const PAIRING_URL = "https://pepperscale.com/chili-pepper-flavor-pairing/";
 const SHOW_ROWS = 6;
 const ACID_CATS = new Set(["Citrus & Acid"]);
@@ -630,6 +640,10 @@ function linkRow(l) {
       : l.kind === "recipe" ? el("a", { class: "pl-more", href: l.recipes[0].u, target: "_blank", rel: "noopener", text: " Recipe" }) : null);
 }
 
+function hasPepper(c) {
+  return c.live.some((it) => { const ing = itemInfo(it); return ing && ing.kind === "capsicum"; });
+}
+
 function renderPairing(c) {
   const card = $("#pair-card");
   const r = computePairing(c);
@@ -669,7 +683,7 @@ function renderPairing(c) {
     el("p", { class: "fine" }, "Matches come from SPICEography's pairing notes, the classic blends on this bench, PepperScale's recipes and ",
       el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairings" }),
       ", and the flavor notes and key aromas in each ingredient's sources. It can't taste the mix or spot a clash."),
-    el("p", { class: "fine godeeper" }, "Want the why behind pepper pairings? ",
+    hasPepper(c) && el("p", { class: "fine godeeper" }, "Want the why behind pepper pairings? ",
       el("a", { href: BOOK_URL, target: "_blank", rel: "noopener", text: "Go deeper in The Capsaicin Code" }), "."),
   );
 }
@@ -701,7 +715,19 @@ function renderKin(c) {
         el("button", { type: "button", class: "link-btn", text: "Look", onclick: () => openClassic(b.id) })))))
       : el("p", { class: "hint", text: "No classic blend in the library uses these." }));
   const sauceFirst = ["sauce", "hot-sauce", "paste", "finishing-oil"].includes(state.format);
-  fill(box, ...(sauceFirst ? [sauceGroup, blendGroup] : [blendGroup, sauceGroup]));
+  fill(box, ...(sauceFirst ? [sauceGroup, blendGroup] : [blendGroup, sauceGroup]), kinBookLine(ids));
+}
+
+// One optional cookbook line, only when the build gives it a reason. First match wins.
+function kinBookLine(ids) {
+  let pick = null;
+  if (ids.has("capsicum/jalapeno-peppers")) pick = ["Cooking with jalape\u00f1os? ", BOOKS.jalapeno, " has 50 ways to use them."];
+  else if (state.format === "sauce" || state.format === "hot-sauce") pick = ["More sauces to make: ", BOOKS.sauces, "."];
+  else if (state.startedFrom) pick = ["More dishes from around the world: ", BOOKS.global, "."];
+  if (!pick) return null;
+  const [lead, book, tail] = pick;
+  return el("p", { class: "fine godeeper" }, lead,
+    el("a", { href: book.url, target: "_blank", rel: "noopener", text: book.title }), tail, " A PepperScale cookbook.");
 }
 
 // ---------- rendering: credits ----------
@@ -953,6 +979,8 @@ async function boot() {
   DATA = await res.json();
   DIRS = DATA.directions; BANDS = DATA.heatBands;
   BY_ID = new Map(DATA.ingredients.map((i) => [i.id, i]));
+  // Affiliate links are optional: the bench works the same if this file is missing.
+  try { const a = await fetch("/data/amazon-links.json"); if (a.ok) AMAZON = (await a.json()).links || {}; } catch {}
   buildIndex();
   if (!loadFromHash()) {
     try { const d = localStorage.getItem(DRAFT_KEY); if (d) state = deserialize(JSON.parse(d)); } catch {}
