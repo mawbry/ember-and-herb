@@ -379,7 +379,8 @@ def main():
             # PepperScale pepper on the bench. Say the form in the name.
             form_name = sp["name"]
             if form.lower() not in form_name.lower():
-                form_name = f"{form_name} {form}"
+                base = re.sub(r"\s+peppers?$", "", form_name, flags=re.I)
+                form_name = f"{base} {form}"
             out["ingredient_forms"].append({
                 "id": fid, "ingredient_id": f"capsicum/{pid}", "form": form, "name": form_name,
                 "home_site": "spiceography", "home_slug": slug,
