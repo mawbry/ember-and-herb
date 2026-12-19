@@ -377,6 +377,26 @@ function blendPairs() {
   }
   return BLEND_PAIRS;
 }
+// Which PepperScale recipes use two ingredients together: "a|b" -> recipes.
+let RECIPE_PAIRS = null;
+function recipePairs() {
+  if (RECIPE_PAIRS) return RECIPE_PAIRS;
+  RECIPE_PAIRS = new Map();
+  for (const r of DATA.recipes || []) {
+    const ids = new Set();
+    for (const id of r.i) { const g = BY_ID.get(id); if (!g) continue; ids.add(id); if (g.parent) ids.add(g.parent); }
+    const list = [...ids];
+    for (let i = 0; i < list.length; i++) for (let j = i + 1; j < list.length; j++) {
+      const k = [list[i], list[j]].sort().join("|");
+      if (!RECIPE_PAIRS.has(k)) RECIPE_PAIRS.set(k, []);
+      const rs = RECIPE_PAIRS.get(k);
+      if (!rs.includes(r)) rs.push(r);
+    }
+  }
+  // Lead with the simplest recipe: a short list is usually a sauce or paste, not a full dish.
+  for (const rs of RECIPE_PAIRS.values()) rs.sort((x, y) => x.i.length - y.i.length);
+  return RECIPE_PAIRS;
+}
 // Salt and neutral bases go with everything, so they never make a match.
 function pairable(it) { const g = itemInfo(it); return g && g.kind !== "salt" && !g.neutral; }
 
@@ -453,7 +473,19 @@ function computePairing(c) {
       if (names.size) add(a, b, { kind: "blend", type: "blend", blends: [...names] });
     }
   }
-  // 5. Flavor notes in common, from each ingredient's sources ("both earthy").
+  // 5. Used together in PepperScale's own recipes.
+  for (let i = 0; i < items.length; i++) {
+    for (let j = i + 1; j < items.length; j++) {
+      const a = items[i], b = items[j];
+      if (!pairable(a) || !pairable(b) || samePepper(a, b)) continue;
+      const rs = new Set();
+      for (const x of idsOf(a)) for (const y of idsOf(b)) {
+        for (const r of recipePairs().get([x, y].sort().join("|")) || []) rs.add(r);
+      }
+      if (rs.size) add(a, b, { kind: "recipe", type: "recipe", recipes: [...rs] });
+    }
+  }
+  // 6. Flavor notes in common, from each ingredient's sources ("both earthy").
   for (let i = 0; i < items.length; i++) {
     for (let j = i + 1; j < items.length; j++) {
       const a = items[i], b = items[j];
@@ -462,7 +494,7 @@ function computePairing(c) {
       if (ws.length) add(a, b, { kind: "words", type: "words", words: ws });
     }
   }
-  // 6. Acid and fat against the heat.
+  // 7. Acid and fat against the heat.
   const heatItems = items.filter((it) => { const g = itemInfo(it); return g && g.shu && g.shu[1] > 0; });
   if (heatItems.length) {
     for (const b of items) {
@@ -527,6 +559,11 @@ function reasonOf(l) {
       : `Used together in ${l.blends.slice(0, 2).join(", ")} and ${n - 2} more classic ${n - 2 > 1 ? "blends" : "blend"}.`;
   }
   if (l.kind === "words") return `Both ${joinWords(l.words)}.`;
+  if (l.kind === "recipe") {
+    const n = l.recipes.length;
+    return n === 1 ? `Used together in PepperScale's ${l.recipes[0].n}.`
+      : `Used together in PepperScale's ${l.recipes[0].n} and ${n - 1} more ${n - 1 > 1 ? "recipes" : "recipe"}.`;
+  }
   if (l.kind === "compound") {
     const ws = sharedWords(l.a, l.b);
     return ws.length
@@ -544,7 +581,7 @@ function pairName(l) {
 }
 // One row per pair: a PepperScale pairing wins over a shared aroma.
 function pairRows(links) {
-  const order = { pepperscale: 0, editorial: 1, blend: 2, compound: 3, words: 4, rule: 5 };
+  const order = { pepperscale: 0, editorial: 1, blend: 2, recipe: 3, compound: 4, words: 5, rule: 6 };
   const best = new Map();
   for (const l of links) {
     const k = l.kind === "rule" ? `rule|${l.a.key}` : [l.a.key, l.b.key].sort().join("|");
@@ -558,11 +595,13 @@ function linkRow(l) {
     : l.kind === "blend" && l.blends.length > 2 ? `Classic blends: ${l.blends.join(", ")}`
     : l.kind === "pepperscale" ? (l.near ? `From PepperScale's pepper pairings, listed for ${l.partner.toLowerCase()}.` : "From PepperScale's pepper pairings.")
     : l.kind === "words" ? "Shared flavor notes from each ingredient's sources."
-    : l.kind === "editorial" ? "From SPICEography." : null;
+    : l.kind === "editorial" ? "From SPICEography."
+    : l.kind === "recipe" && l.recipes.length > 1 ? `PepperScale recipes: ${l.recipes.slice(0, 12).map((r) => r.n).join(", ")}${l.recipes.length > 12 ? "…" : ""}` : null;
   return el("li", tip ? { title: tip } : {},
     el("strong", { text: pairName(l) }),
     el("span", { class: "pl-why", text: ` ${reasonOf(l)}` }),
-    l.kind === "editorial" ? el("a", { class: "pl-more", href: l.line.u, target: "_blank", rel: "noopener", text: " More" }) : null);
+    l.kind === "editorial" ? el("a", { class: "pl-more", href: l.line.u, target: "_blank", rel: "noopener", text: " More" })
+      : l.kind === "recipe" ? el("a", { class: "pl-more", href: l.recipes[0].u, target: "_blank", rel: "noopener", text: " Recipe" }) : null);
 }
 
 function renderPairing(c) {
@@ -601,7 +640,7 @@ function renderPairing(c) {
       el("ul", { class: "plinks" }, rows.slice(SHOW_ROWS).map(linkRow))) : null,
     unl,
     outsideNote,
-    el("p", { class: "fine" }, "Matches come from SPICEography's pairing notes, the classic blends on this bench, PepperScale's ",
+    el("p", { class: "fine" }, "Matches come from SPICEography's pairing notes, the classic blends on this bench, PepperScale's recipes and ",
       el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairings" }),
       ", and the flavor notes and key aromas in each ingredient's sources. It can't taste the mix or spot a clash."),
     el("p", { class: "fine godeeper" }, "Want the why behind pairings? ",
