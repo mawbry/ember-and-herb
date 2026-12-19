@@ -374,8 +374,15 @@ def main():
                 warn.append(f"{slug}: mapped parent {pid} not in spine; skipped")
                 continue
             fid = f"capsicum/{pid}#{form}"
+            # SPICEography names some forms after the pepper alone ("Cayenne
+            # pepper" is its ground spice), which read as a duplicate of the
+            # PepperScale pepper on the bench. Say the form in the name.
+            form_name = sp["name"]
+            if form.lower() not in form_name.lower():
+                base = re.sub(r"\s+peppers?$", "", form_name, flags=re.I)
+                form_name = f"{base} {form}"
             out["ingredient_forms"].append({
-                "id": fid, "ingredient_id": f"capsicum/{pid}", "form": form, "name": sp["name"],
+                "id": fid, "ingredient_id": f"capsicum/{pid}", "form": form, "name": form_name,
                 "home_site": "spiceography", "home_slug": slug,
                 "profile_url": f"https://www.spiceography.com/{slug}/",
             })
