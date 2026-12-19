@@ -328,6 +328,15 @@ def main():
                            "url": f.get("profile_url"), "versions": versions})
 
     pairing_block = build_pairing_block(rows, by_id)
+    # Editorial pairings from Matt's own sites (build/spiceography_pairings.py).
+    editorial = {}
+    ep = os.path.join(DATA, "editorial_pairings.json")
+    if os.path.exists(ep):
+        ids = {r["id"] for r in rows}
+        for e in load("editorial_pairings"):
+            if e["a"] in ids and e["b"] in ids:
+                editorial[f"{e['a']}|{e['b']}"] = [{"q": l["quote"], "u": l["url"], "s": e["source"]} for l in e["lines"]]
+    pairing_block["editorial"] = editorial
 
     out = {
         "datasetBuilt": load("manifest").get("built"),

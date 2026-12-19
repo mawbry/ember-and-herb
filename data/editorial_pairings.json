@@ -1,0 +1,995 @@
+[
+ {
+  "a": "acid/lemon-juice",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Cumin also has a subtle citrus note that combines well with the lemon juice component in hummus.",
+    "url": "https://www.spiceography.com/hummus-spices/"
+   }
+  ]
+ },
+ {
+  "a": "allium/black-garlic",
+  "b": "allium/onion-powder",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Black garlic powder turns up the standard garlic powder flavor and pairs well with other typical dry rub ingredients like onion powder and paprika.",
+    "url": "https://www.spiceography.com/black-garlic-powder-uses/"
+   }
+  ]
+ },
+ {
+  "a": "allium/black-garlic",
+  "b": "capsicum/paprika",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Black garlic powder turns up the standard garlic powder flavor and pairs well with other typical dry rub ingredients like onion powder and paprika.",
+    "url": "https://www.spiceography.com/black-garlic-powder-uses/"
+   }
+  ]
+ },
+ {
+  "a": "allium/chives",
+  "b": "herb/dill",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Listed among the pairings on SPICEography's dill page.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic-powder",
+  "b": "herb/marjoram",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Marjoram pairs well with most other standard dry rub ingredients like garlic powder and cumin.",
+    "url": "https://www.spiceography.com/marjoram-uses/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic-powder",
+  "b": "herb/summer-savory",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The thyme, pine, and mint notes of summer savory blend well with common dry rub and marinade ingredients like garlic powder and paprika.",
+    "url": "https://www.spiceography.com/summer-savory-uses/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "herb/dill",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Adds depth to creamy sauces and marinades.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "herb/marjoram",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Marjoram will complement both the garlic and the acidity of the tomatoes.",
+    "url": "https://www.spiceography.com/marjoram-uses/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "herb/rosemary",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Garlic's robust flavor harmonizes with rosemary's piney notes, making them a classic combination for seasoning meats and vegetables.",
+    "url": "https://www.spiceography.com/rosemary/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The pungent, savory taste of garlic pairs well with thyme in various dishes, such as roasted vegetables, marinades, and sauces.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "oil/extra-virgin-olive-oil",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Extra virgin olive oil has a bright grassy flavor profile that perfectly complements garlic and other seasonings used on baked potatoes and can help to provide a rich flavor to the tubers.",
+    "url": "https://www.spiceography.com/baked-potato-spices/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "root/ginger",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The warm, sweet heat from the ginger rhizome will pair nicely with garlic and cumin to provide a spicy and complex flavor profile for the vegetable.",
+    "url": "https://www.spiceography.com/spices-for-cauliflower/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "seed/annatto-seeds",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Annatto seeds pair well with spices like cumin, garlic, and chili peppers.",
+    "url": "https://www.spiceography.com/cooking-with-annatto-seeds/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Garlic's strong, pungent flavor complements the warm, earthy flavor of cumin, adding depth to dishes.",
+    "url": "https://www.spiceography.com/cumin/"
+   }
+  ]
+ },
+ {
+  "a": "allium/garlic",
+  "b": "vegetable/butternut-squash",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Garlic brings a pungent umami note that complements the sweetness of butternut squash.",
+    "url": "https://www.spiceography.com/spices-for-butternut-squash/"
+   }
+  ]
+ },
+ {
+  "a": "allium/onion",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Thyme pairs well with onions, red wine and other pot roast seasonings.",
+    "url": "https://www.spiceography.com/pot-roast-spices/"
+   }
+  ]
+ },
+ {
+  "a": "allium/onion",
+  "b": "seed/annatto-seeds",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "It also complements other seasonings like onion and bay leaves.",
+    "url": "https://www.spiceography.com/annatto-seeds/"
+   }
+  ]
+ },
+ {
+  "a": "capsicum/cayenne-pepper",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The heat of cayenne pepper complements the warm, earthy flavor of cumin.",
+    "url": "https://www.spiceography.com/cumin/"
+   }
+  ]
+ },
+ {
+  "a": "capsicum/paprika",
+  "b": "herb/dill",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Adds gentle smokiness to creamy or tomato-based recipes.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "capsicum/paprika",
+  "b": "herb/summer-savory",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The thyme, pine, and mint notes of summer savory blend well with common dry rub and marinade ingredients like garlic powder and paprika.",
+    "url": "https://www.spiceography.com/summer-savory-uses/"
+   }
+  ]
+ },
+ {
+  "a": "capsicum/paprika",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Paprika, especially the smoked variety, pairs well with cumin due to its sweet, smoky flavor.",
+    "url": "https://www.spiceography.com/cumin/"
+   }
+  ]
+ },
+ {
+  "a": "chocolate/dark-chocolate",
+  "b": "herb/peppermint",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Peppermint pairs well with chocolate, which means that you can use it in recipes for brownies and cakes.",
+    "url": "https://www.spiceography.com/peppermint/"
+   },
+   {
+    "quote": "Peppermint is best suited for dessert applications and pairs well with chocolate, which is why it is used in mint chocolate chip ice cream and chocolate mint brownies.",
+    "url": "https://www.spiceography.com/mint-uses/"
+   }
+  ]
+ },
+ {
+  "a": "chocolate/dark-chocolate",
+  "b": "root/ginger",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Although it may seem unlikely, ginger pairs well with a broad range of flavors and is often matched with everything from chocolate, ice cream, and fruit to chicken, ham, and carrots.",
+    "url": "https://www.spiceography.com/ginger/"
+   }
+  ]
+ },
+ {
+  "a": "fat/avocado",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Cumin pairs well with a variety of fatty ingredients ranging from avocados to lard.",
+    "url": "https://www.spiceography.com/too-much-cumin/"
+   }
+  ]
+ },
+ {
+  "a": "fat/coconut-milk",
+  "b": "herb/lemongrass",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Lemongrass pairs well with coconut milk, ginger, and other common ingredients from this part of the world.",
+    "url": "https://www.spiceography.com/lemongrass-uses/"
+   }
+  ]
+ },
+ {
+  "a": "fat/mayonnaise",
+  "b": "herb/chervil",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Chervil works well in potato salads as well — its flavor pairs well with those of mayonnaise and it can add an appetizing green color to an otherwise pale dish.",
+    "url": "https://www.spiceography.com/chervil-uses/"
+   }
+  ]
+ },
+ {
+  "a": "fat/yogurt",
+  "b": "herb/dill",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "A base that carries dill’s flavor beautifully in dips and dressings.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "fruit/apple",
+  "b": "sweetener/molasses",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "It pairs well with allspice, cinnamon, and other components of pumpkin and apple pie spice mixes.",
+    "url": "https://www.spiceography.com/molasses/"
+   }
+  ]
+ },
+ {
+  "a": "fruit/cranberry",
+  "b": "root/ginger",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The sweet fragrance and peppery bite of fresh ginger pair nicely with the acidity of the cranberries as well as the assertive pungency of other warm spices like cinnamon and allspice.",
+    "url": "https://www.spiceography.com/cranberry-sauce-spices/"
+   }
+  ]
+ },
+ {
+  "a": "fruit/juniper-berries",
+  "b": "herb/marjoram",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "This spice and pairs well with other herbs and spices like marjoram, black pepper, and laurel berries.",
+    "url": "https://www.spiceography.com/juniper-berries/"
+   }
+  ]
+ },
+ {
+  "a": "fruit/juniper-berries",
+  "b": "peppercorn/black-pepper",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "This spice and pairs well with other herbs and spices like marjoram, black pepper, and laurel berries.",
+    "url": "https://www.spiceography.com/juniper-berries/"
+   }
+  ]
+ },
+ {
+  "a": "fruit/lemon-zest",
+  "b": "herb/rosemary",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The bright, citrusy notes of lemon zest or juice can cut through the intensity of rosemary, adding a fresh lift to heavier dishes.",
+    "url": "https://www.spiceography.com/rosemary/"
+   }
+  ]
+ },
+ {
+  "a": "fruit/lemon-zest",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The bright, citrusy flavor of lemon zest complements thyme's earthy taste in seafood dishes, vinaigrettes, and poultry rubs.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/basil",
+  "b": "herb/dill",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "A Mediterranean-friendly pairing for tomato dishes and summer salads.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "herb/basil",
+  "b": "herb/oregano",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano goes well with other members of the mint family, including thyme, basil, and marjoram.",
+    "url": "https://www.spiceography.com/cooking-with-oregano/"
+   }
+  ]
+ },
+ {
+  "a": "herb/basil",
+  "b": "vegetable/tomato",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The most likely motivation for making it is merely that fresh basil pairs very well with the tomatoes and mozzarella.",
+    "url": "https://www.spiceography.com/basil-uses/"
+   },
+   {
+    "quote": "Basil pairs well with tomatoes and is as enjoyable on a Margherita pizza as it is on a Caprese salad.",
+    "url": "https://www.spiceography.com/mediterranean-spices/"
+   },
+   {
+    "quote": "The licorice and citrus notes from fresh basil go well with tomato sauces and other spices that you might see in a parmigiana.",
+    "url": "https://www.spiceography.com/eggplant-spices/"
+   }
+  ]
+ },
+ {
+  "a": "herb/bay-leaves",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Adding a bay leaf to a dish with thyme enhances the overall flavor, making it a great choice for slow-cooked stews, soups, and sauces.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/bay-leaves",
+  "b": "spice/cloves",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Beans gain a great amount of enrichment from the addition of bay leaves and they also pair particularly well with lentils and cloves.",
+    "url": "https://www.spiceography.com/bay-leaves/"
+   }
+  ]
+ },
+ {
+  "a": "herb/cilantro",
+  "b": "herb/mint",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "It pairs well with other herbs like parsley and cilantro as well as with fresh fruit like watermelon and strawberries.",
+    "url": "https://www.spiceography.com/mint/"
+   }
+  ]
+ },
+ {
+  "a": "herb/dill",
+  "b": "herb/mint",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Refreshing combination in yogurt sauces and Mediterranean salads.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "herb/dill",
+  "b": "herb/parsley",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Listed among the pairings on SPICEography's dill page.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "herb/dill",
+  "b": "herb/tarragon",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Listed among the pairings on SPICEography's dill page.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "herb/dill",
+  "b": "peppercorn/black-pepper",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "A universal enhancer for dill-based dishes.",
+    "url": "https://www.spiceography.com/dill/"
+   }
+  ]
+ },
+ {
+  "a": "herb/dill",
+  "b": "root/horseradish",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Dill also works well with both mustard and horseradish, thus offering you numerous options for seasoning your fish.",
+    "url": "https://www.spiceography.com/best-spices-for-salmon/"
+   }
+  ]
+ },
+ {
+  "a": "herb/lemongrass",
+  "b": "root/ginger",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Lemongrass pairs well with coconut milk, ginger, and other common ingredients from this part of the world.",
+    "url": "https://www.spiceography.com/lemongrass-uses/"
+   }
+  ]
+ },
+ {
+  "a": "herb/marjoram",
+  "b": "herb/oregano",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano goes well with other members of the mint family, including thyme, basil, and marjoram.",
+    "url": "https://www.spiceography.com/cooking-with-oregano/"
+   }
+  ]
+ },
+ {
+  "a": "herb/marjoram",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Marjoram pairs well with most other standard dry rub ingredients like garlic powder and cumin.",
+    "url": "https://www.spiceography.com/marjoram-uses/"
+   }
+  ]
+ },
+ {
+  "a": "herb/marjoram",
+  "b": "vegetable/tomato",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Marjoram will complement both the garlic and the acidity of the tomatoes.",
+    "url": "https://www.spiceography.com/marjoram-uses/"
+   }
+  ]
+ },
+ {
+  "a": "herb/mint",
+  "b": "herb/oregano",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano goes well with other members of the mint family, including thyme, basil, and marjoram.",
+    "url": "https://www.spiceography.com/cooking-with-oregano/"
+   }
+  ]
+ },
+ {
+  "a": "herb/mint",
+  "b": "herb/parsley",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "It pairs well with other herbs like parsley and cilantro as well as with fresh fruit like watermelon and strawberries.",
+    "url": "https://www.spiceography.com/mint/"
+   }
+  ]
+ },
+ {
+  "a": "herb/mint",
+  "b": "herb/winter-savory",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Despite its strong flavor, winter savory pairs well with other members of the mint family including rosemary and sage.",
+    "url": "https://www.spiceography.com/winter-savory/"
+   }
+  ]
+ },
+ {
+  "a": "herb/mint",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Mint also pairs well with spices like cumin, coriander, and fennel, which add depth and complexity to its flavor.",
+    "url": "https://www.spiceography.com/cooking-with-mint/"
+   }
+  ]
+ },
+ {
+  "a": "herb/oregano",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "With its slightly bitter and peppery taste, oregano pairs well with thyme in Mediterranean-inspired dishes like tomato-based sauces, pizza, and pasta.",
+    "url": "https://www.spiceography.com/thyme/"
+   },
+   {
+    "quote": "Oregano goes well with other members of the mint family, including thyme, basil, and marjoram.",
+    "url": "https://www.spiceography.com/cooking-with-oregano/"
+   }
+  ]
+ },
+ {
+  "a": "herb/oregano",
+  "b": "oil/extra-virgin-olive-oil",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano blends well with other typical marinade ingredients like vinegar and olive oil.",
+    "url": "https://www.spiceography.com/oregano-uses/"
+   }
+  ]
+ },
+ {
+  "a": "herb/oregano",
+  "b": "sauce/ketchup",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano brings a woodsy savory quality to meatloaf that will complement both the beef and the tomato aspects of the ketchup.",
+    "url": "https://www.spiceography.com/good-spices-for-meatloaf/"
+   }
+  ]
+ },
+ {
+  "a": "herb/oregano",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano's robust, slightly bitter flavor pairs well with the earthy, warm flavor of cumin.",
+    "url": "https://www.spiceography.com/cumin/"
+   }
+  ]
+ },
+ {
+  "a": "herb/oregano",
+  "b": "vegetable/butternut-squash",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano works especially well with grilled butternut squash since grilling keeps the sugar content from being lost, unlike other cooking methods.",
+    "url": "https://www.spiceography.com/spices-for-butternut-squash/"
+   }
+  ]
+ },
+ {
+  "a": "herb/oregano",
+  "b": "vegetable/tomato",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Oregano brings a woodsy savory quality to meatloaf that will complement both the beef and the tomato aspects of the ketchup.",
+    "url": "https://www.spiceography.com/good-spices-for-meatloaf/"
+   }
+  ]
+ },
+ {
+  "a": "herb/parsley",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "This mild, fresh-tasting herb balances thyme's robustness in dishes like soups, salads, and vegetable side dishes.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/rosemary",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Thyme shares a similar earthy flavor with rosemary, and together, they create a depth of flavor in stews, soups, and roasted dishes. (See comparison.)",
+    "url": "https://www.spiceography.com/rosemary/"
+   },
+   {
+    "quote": "This aromatic herb complements thyme's earthy taste, creating a robust and flavorful combination.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/rosemary",
+  "b": "herb/winter-savory",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Despite its strong flavor, winter savory pairs well with other members of the mint family including rosemary and sage.",
+    "url": "https://www.spiceography.com/winter-savory/"
+   }
+  ]
+ },
+ {
+  "a": "herb/rosemary",
+  "b": "vegetable/carrot",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Rosemary's robust flavor profile pairs well with a variety of vegetables, from roasted potatoes and carrots to grilled zucchini and eggplant.",
+    "url": "https://www.spiceography.com/rosemary/"
+   }
+  ]
+ },
+ {
+  "a": "herb/sage",
+  "b": "herb/thyme",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The strong, slightly bitter flavor of sage works well with thyme in hearty dishes like stuffing, sausages, and stews.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/sage",
+  "b": "herb/winter-savory",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Despite its strong flavor, winter savory pairs well with other members of the mint family including rosemary and sage.",
+    "url": "https://www.spiceography.com/winter-savory/"
+   }
+  ]
+ },
+ {
+  "a": "herb/sage",
+  "b": "vegetable/butternut-squash",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "The concentrated earthiness of sage perfectly complements butternut squash.",
+    "url": "https://www.spiceography.com/spices-for-butternut-squash/"
+   }
+  ]
+ },
+ {
+  "a": "herb/summer-savory",
+  "b": "vegetable/black-beans",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Summer savory is sometimes suggested as an accompaniment for green beans, but it will complement any kind of bean from black beans to fava beans.",
+    "url": "https://www.spiceography.com/summer-savory-uses/"
+   }
+  ]
+ },
+ {
+  "a": "herb/thyme",
+  "b": "peppercorn/black-pepper",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Adding a dash of freshly ground black pepper to a dish with thyme can enhance the overall flavor, making it a versatile pairing for many savory dishes.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/thyme",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "This warm, earthy spice pairs well with thyme in Middle Eastern-inspired dishes like stews, tagines, and spice rubs for meats.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/thyme",
+  "b": "spice/cinnamon",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "A surprising but delightful pairing, cinnamon adds a sweet, spicy note to thyme-infused desserts like fruit pies, crumbles, and compotes.",
+    "url": "https://www.spiceography.com/thyme/"
+   }
+  ]
+ },
+ {
+  "a": "herb/thyme",
+  "b": "vegetable/tomato",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Like other herbs in the mint family, thyme does go well with tomatoes.",
+    "url": "https://www.spiceography.com/tomato-soup-spices/"
+   }
+  ]
+ },
+ {
+  "a": "nut/pumpkin-seeds",
+  "b": "oil/extra-virgin-olive-oil",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Olive oil’s herbaceous savory properties will greatly complement the nutty taste of roasted pumpkin seeds.",
+    "url": "https://www.spiceography.com/pumpkin-seed-spices/"
+   }
+  ]
+ },
+ {
+  "a": "oil/extra-virgin-olive-oil",
+  "b": "savory/capers",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Traditional uses for capers include pairing them with salmon, but they can also brighten up a green salad and work well with olive oil to make a dip for bread.",
+    "url": "https://www.spiceography.com/capers/"
+   }
+  ]
+ },
+ {
+  "a": "oil/extra-virgin-olive-oil",
+  "b": "vegetable/beet",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "You can use it to give a subtle heat to roasted beets along with a subtle savory bitterness that pairs especially well with olive oil.",
+    "url": "https://www.spiceography.com/roasted-beet-spices/"
+   }
+  ]
+ },
+ {
+  "a": "peppercorn/black-pepper",
+  "b": "vegetable/beet",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "A spice that is universally used mainly because of its versatility, black pepper pairs well with most ingredients, including relatively simple root vegetables like beets.",
+    "url": "https://www.spiceography.com/roasted-beet-spices/"
+   }
+  ]
+ },
+ {
+  "a": "root/ginger",
+  "b": "sauce/soy-sauce",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Ginger can work in dishes with most of the spices on this list but pairs especially well with soy sauce.",
+    "url": "https://www.spiceography.com/spices-for-tuna-steak/"
+   }
+  ]
+ },
+ {
+  "a": "root/ginger",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Ginger's spicy, zesty taste contrasts with cumin's warm, earthy flavor.",
+    "url": "https://www.spiceography.com/cumin/"
+   },
+   {
+    "quote": "The warm, sweet heat from the ginger rhizome will pair nicely with garlic and cumin to provide a spicy and complex flavor profile for the vegetable.",
+    "url": "https://www.spiceography.com/spices-for-cauliflower/"
+   }
+  ]
+ },
+ {
+  "a": "root/turmeric",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Turmeric's mild, slightly bitter flavor and vibrant color make it a great companion to cumin.",
+    "url": "https://www.spiceography.com/cumin/"
+   }
+  ]
+ },
+ {
+  "a": "sauce/worcestershire-sauce",
+  "b": "vegetable/tomato",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Worcestershire sauce pairs particularly well with tomato products, which is one of the reasons that it is so good in the most popular tomato cocktail, the Bloody Mary.",
+    "url": "https://www.spiceography.com/cooking-with-worcestershire-sauce/"
+   }
+  ]
+ },
+ {
+  "a": "seed/annatto-seeds",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Annatto seeds pair well with spices like cumin, garlic, and chili peppers.",
+    "url": "https://www.spiceography.com/cooking-with-annatto-seeds/"
+   }
+  ]
+ },
+ {
+  "a": "seed/coriander",
+  "b": "seed/cumin",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Coriander and cumin are often used together in many cuisines, especially in Indian and Middle Eastern dishes.",
+    "url": "https://www.spiceography.com/cumin/"
+   },
+   {
+    "quote": "It works very well with other spices, most of all with cumin.",
+    "url": "https://www.spiceography.com/coriander/"
+   }
+  ]
+ },
+ {
+  "a": "seed/cumin",
+  "b": "spice/cinnamon",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "While it might seem unusual, cinnamon's sweet-spicy flavor can complement cumin's earthy warmth.",
+    "url": "https://www.spiceography.com/cumin/"
+   }
+  ]
+ },
+ {
+  "a": "spice/allspice",
+  "b": "sweetener/molasses",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "It pairs well with allspice, cinnamon, and other components of pumpkin and apple pie spice mixes.",
+    "url": "https://www.spiceography.com/molasses/"
+   }
+  ]
+ },
+ {
+  "a": "spice/cinnamon",
+  "b": "spice/nutmeg",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Nutmeg also pairs well with cinnamon and other spices commonly used in cranberry sauce.",
+    "url": "https://www.spiceography.com/cranberry-sauce-spices/"
+   },
+   {
+    "quote": "Nutmeg pairs well with cinnamon and vanilla, which are common custard spices.",
+    "url": "https://www.spiceography.com/nutmeg-uses/"
+   },
+   {
+    "quote": "Nutmeg pairs wonderfully with other Christmas spices like cinnamon and cloves, enhancing their flavors.",
+    "url": "https://www.spiceography.com/christmas-spices/"
+   }
+  ]
+ },
+ {
+  "a": "spice/cinnamon",
+  "b": "sweetener/molasses",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "It pairs well with allspice, cinnamon, and other components of pumpkin and apple pie spice mixes.",
+    "url": "https://www.spiceography.com/molasses/"
+   }
+  ]
+ },
+ {
+  "a": "spice/cloves",
+  "b": "spice/nutmeg",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Nutmeg pairs wonderfully with other Christmas spices like cinnamon and cloves, enhancing their flavors.",
+    "url": "https://www.spiceography.com/christmas-spices/"
+   }
+  ]
+ },
+ {
+  "a": "spice/nutmeg",
+  "b": "spice/vanilla",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Nutmeg pairs well with cinnamon and vanilla, which are common custard spices.",
+    "url": "https://www.spiceography.com/nutmeg-uses/"
+   }
+  ]
+ },
+ {
+  "a": "spice/star-anise",
+  "b": "vegetable/tomato",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Tomato is one ingredient popular in the west that pairs well with star anise.",
+    "url": "https://www.spiceography.com/cooking-with-star-anise/"
+   }
+  ]
+ }
+]

@@ -430,7 +430,18 @@ function computePairing(c) {
       if (shared.length) add(items[i], items[j], { kind: "compound", type: "congruence", compounds: shared });
     }
   }
-  // 3. Used together in a classic blend.
+  // 3. SPICEography's own pairing lines ("Sage pairs well with thyme in stuffing").
+  for (let i = 0; i < items.length; i++) {
+    for (let j = i + 1; j < items.length; j++) {
+      const a = items[i], b = items[j];
+      if (!pairable(a) || !pairable(b) || samePepper(a, b)) continue;
+      for (const x of idsOf(a)) for (const y of idsOf(b)) {
+        const lines = (DATA.editorial || {})[[x, y].sort().join("|")];
+        if (lines) add(a, b, { kind: "editorial", type: "editorial", line: lines[0] });
+      }
+    }
+  }
+  // 4. Used together in a classic blend.
   for (let i = 0; i < items.length; i++) {
     for (let j = i + 1; j < items.length; j++) {
       const a = items[i], b = items[j];
@@ -442,7 +453,7 @@ function computePairing(c) {
       if (names.size) add(a, b, { kind: "blend", type: "blend", blends: [...names] });
     }
   }
-  // 4. Flavor notes in common, from each ingredient's sources ("both earthy").
+  // 5. Flavor notes in common, from each ingredient's sources ("both earthy").
   for (let i = 0; i < items.length; i++) {
     for (let j = i + 1; j < items.length; j++) {
       const a = items[i], b = items[j];
@@ -451,7 +462,7 @@ function computePairing(c) {
       if (ws.length) add(a, b, { kind: "words", type: "words", words: ws });
     }
   }
-  // 5. Acid and fat against the heat.
+  // 6. Acid and fat against the heat.
   const heatItems = items.filter((it) => { const g = itemInfo(it); return g && g.shu && g.shu[1] > 0; });
   if (heatItems.length) {
     for (const b of items) {
@@ -509,6 +520,7 @@ function sharedWords(a, b) {
 // One plain reason per link.
 function reasonOf(l) {
   if (l.kind === "pepperscale") return l.hook;
+  if (l.kind === "editorial") return l.line.q;
   if (l.kind === "blend") {
     const n = l.blends.length;
     return n <= 2 ? `Used together in ${joinWords(l.blends)}.`
@@ -532,7 +544,7 @@ function pairName(l) {
 }
 // One row per pair: a PepperScale pairing wins over a shared aroma.
 function pairRows(links) {
-  const order = { pepperscale: 0, blend: 1, compound: 2, words: 3, rule: 4 };
+  const order = { pepperscale: 0, editorial: 1, blend: 2, compound: 3, words: 4, rule: 5 };
   const best = new Map();
   for (const l of links) {
     const k = l.kind === "rule" ? `rule|${l.a.key}` : [l.a.key, l.b.key].sort().join("|");
@@ -545,10 +557,12 @@ function linkRow(l) {
   const tip = l.kind === "compound" ? `Shared key aroma compound: ${l.compounds.join(", ")}`
     : l.kind === "blend" && l.blends.length > 2 ? `Classic blends: ${l.blends.join(", ")}`
     : l.kind === "pepperscale" ? (l.near ? `From PepperScale's pepper pairings, listed for ${l.partner.toLowerCase()}.` : "From PepperScale's pepper pairings.")
-    : l.kind === "words" ? "Shared flavor notes from each ingredient's sources." : null;
+    : l.kind === "words" ? "Shared flavor notes from each ingredient's sources."
+    : l.kind === "editorial" ? "From SPICEography." : null;
   return el("li", tip ? { title: tip } : {},
     el("strong", { text: pairName(l) }),
-    el("span", { class: "pl-why", text: ` ${reasonOf(l)}` }));
+    el("span", { class: "pl-why", text: ` ${reasonOf(l)}` }),
+    l.kind === "editorial" ? el("a", { class: "pl-more", href: l.line.u, target: "_blank", rel: "noopener", text: " More" }) : null);
 }
 
 function renderPairing(c) {
@@ -587,7 +601,7 @@ function renderPairing(c) {
       el("ul", { class: "plinks" }, rows.slice(SHOW_ROWS).map(linkRow))) : null,
     unl,
     outsideNote,
-    el("p", { class: "fine" }, "Matches come from the classic blends on this bench, PepperScale's ",
+    el("p", { class: "fine" }, "Matches come from SPICEography's pairing notes, the classic blends on this bench, PepperScale's ",
       el("a", { href: PAIRING_URL, target: "_blank", rel: "noopener", text: "pepper pairings" }),
       ", and the flavor notes and key aromas in each ingredient's sources. It can't taste the mix or spot a clash."),
     el("p", { class: "fine godeeper" }, "Want the why behind pairings? ",
