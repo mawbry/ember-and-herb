@@ -69,6 +69,7 @@ a.btn { display: inline-block; text-decoration: none; }
 .later { margin: 0 0 18px; padding-left: 20px; color: var(--ink-2); }
 .later li { margin: 3px 0; }
 .plan-btn { margin-top: auto; align-self: flex-start; }
+.plan-btns { margin-top: auto; display: flex; flex-wrap: wrap; gap: 10px; }
 .plan .fine { margin-top: 10px; }
 @media (max-width: 800px) { .plans { grid-template-columns: 1fr; } }
 

@@ -291,5 +291,7 @@ a.brand:hover h1 { color: var(--ember-deep); }
 .account-email { max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
 .signin-dialog { width: min(420px, calc(100vw - 32px)); }
 .signin-dialog form { display: grid; gap: 8px; }
+.signin-dialog form[hidden] { display: none; }
 .signin-dialog input { font: 16px var(--sans); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }
 .signin-dialog .btn { justify-self: start; }
+.signin-note { margin: 0 0 4px; padding: 8px 10px; border-radius: 8px; background: var(--paper); border: 1px solid var(--line); font-weight: 600; }
