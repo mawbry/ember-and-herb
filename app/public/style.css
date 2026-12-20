@@ -1,4 +1,4 @@
-/* Flavor Architect: flavor bench prototype.
+/* Flavor Architect: flavor bench.
    "Drafting table" look: warm paper bench under a drafting-paper header with a faint
    grid, blueprint ink (#1F3A5F) for the logo, headings and chart grid lines.
    Chart colors were checked with the dataviz palette validator on the paper surface:
@@ -57,7 +57,6 @@ a { color: var(--ember-deep); }
 .brand-mark { width: 44px; height: 44px; flex: none; }
 .brand h1 { font: 600 28px/1.1 var(--serif); margin: 0; letter-spacing: .2px; color: var(--blueprint); }
 .tagline { margin: 2px 0 0; color: var(--ink-2); font-size: 14px; }
-.proto { font-size: 11px; text-transform: uppercase; letter-spacing: .08em; background: var(--blueprint-soft); color: var(--blueprint); border: 1px solid var(--grid); padding: 0 7px; border-radius: 99px; margin-left: 4px; }
 .formats { display: flex; gap: 4px; flex-wrap: wrap; }
 .formats button {
   font: 500 15px var(--sans); color: var(--ink-2); background: transparent; border: 0;
