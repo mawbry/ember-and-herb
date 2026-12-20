@@ -1025,6 +1025,7 @@ function renderAccount() {
     fill(box,
       el("span", { class: "account-email", text: PRO.email }),
       PRO.cloud ? el("span", { class: "pro-tag", text: "Pro" }) : null,
+      PRO.cloud ? el("a", { class: "link-btn", href: "/cancel/", text: "Manage Pro" }) : null,
       el("button", { type: "button", class: "link-btn", text: "Sign out", onclick: async () => {
         try { await signOut(); } catch {}
         PRO = await proStatus({ refresh: true }); CLOUD = null; renderAll(); toast("Signed out");
