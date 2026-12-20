@@ -48,8 +48,18 @@ To refresh the editorial pairings and recipes, run `app/scripts/build_bench_data
 
 Congruence/contrast/synergy labels and the flavor chord were removed from the bench on 2026-12-19 so the tool doesn't lean on the book. The data build still carries pairing types and aroma groups.
 
+## Pro tools
+
+Free/Pro is decided: facts and readings free, workshop tools Pro at $3 a month or $20 a year, no trial. Two Pro tools are built; accounts and cloud saves come next.
+
+- **The Pro gate** is `public/pro.js`. Every Pro check goes through `proStatus()`. With no billing yet, the live site answers "not Pro" and Cloudflare preview links and localhost answer "Pro preview", so the tools can be tried before launch. When the account Worker exists, setting `API_READY` makes it ask `/api/me`. The scaler and card run in the browser, so this gate can be got around; cloud saves will be checked on the server.
+- **Batch scaler** (card under Kindred recipes): type a batch size in grams, kilograms, ounces or pounds and get each ingredient's weight from its share of the parts. Metric batches read in grams, imperial in ounces. Builds loaded from a classic's spoon amounts get a warning that their parts are volume. Weights only: no yield, shelf-life, pH or safety output.
+- **Recipe card** ("Recipe card" button): a printable card of the build with parts, share, weights if a batch size is set, the rough heat estimate if there's a pepper, the maker's notes and every credit (the classic it started from, each ingredient's PepperScale or SPICEography page and cited sources). "Save as PDF" in the print window makes the PDF. No Amazon links, prices or popularity figures, and no yield, shelf-life, pH or safety fields.
+- **Free save cap:** Free keeps 10 builds in this browser. Saving over a build with the same name always works, and the cap never deletes anything already saved.
+- Notes and batch size are part of the build, so they travel in "Copy link" too.
+
 ## What it doesn't do
 
 - No food-safety, shelf-life, pH or canning guidance. The footer points users to a process authority.
-- Free/Pro is decided (facts and readings free; workshop tools Pro at $3 a month or $20 a year, no trial) and shown on the home page, but nothing is gated yet: there is no billing, and the Pro button is a disabled placeholder. The 10-build cap on free browser saves isn't built either.
-- No accounts or server-side saving.
+- No billing yet, so nobody can buy Pro. The home page's Pro button is a disabled placeholder.
+- No accounts or server-side saving yet.

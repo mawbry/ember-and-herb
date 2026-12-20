@@ -2,6 +2,8 @@
 // Reads /data/bench.json (built from the merged dataset by app/scripts/build_bench_data.py)
 // and computes everything in the browser. Nothing is sent anywhere.
 
+import { proStatus, FREE_SAVE_LIMIT, PRO_PRICE } from "/pro.js";
+
 const FORMATS = [
   { id: "sauce", label: "Sauce",
     placeholder: "Try tomato, garlic, cumin, lime juice…",
@@ -31,6 +33,7 @@ const BAND_TOP = 3_200_000; // upper end of the meter's last band (hottest spine
 
 let DATA, BY_ID, DIRS, BANDS;
 let AMAZON = {}; // ingredient id -> { url }, from /data/amazon-links.json
+let PRO = { pro: false, source: "none" }; // set in boot() from pro.js
 let state = blankState();
 let tableMode = false;
 
@@ -49,7 +52,7 @@ const el = (tag, attrs = {}, ...kids) => {
 };
 
 function blankState() {
-  return { format: "sauce", name: "Untitled build", items: [], startedFrom: null };
+  return { format: "sauce", name: "Untitled build", items: [], startedFrom: null, notes: "", batch: null };
 }
 // replaceChildren that skips null/false, like el() does.
 const fill = (node, ...kids) => node.replaceChildren(...kids.flat().filter((k) => k != null && k !== false));
@@ -762,6 +765,7 @@ function renderReadout() {
   renderTable(c);
   renderPairing(c);
   renderKin(c);
+  renderScaler(c);
 }
 function renderAll() {
   renderFormats();
@@ -919,7 +923,10 @@ function addOther() {
 const DRAFT_KEY = "eh-bench-draft";
 const SAVED_KEY = "eh-bench-saved";
 function serialize(s) {
-  return { f: s.format, n: s.name, i: s.items.map((it) => [it.id || `~${it.name}`, it.parts, it.note || 0]), s: s.startedFrom ? [s.startedFrom.blend, s.startedFrom.version] : 0 };
+  const o = { f: s.format, n: s.name, i: s.items.map((it) => [it.id || `~${it.name}`, it.parts, it.note || 0]), s: s.startedFrom ? [s.startedFrom.blend, s.startedFrom.version] : 0 };
+  if (s.notes) o.m = s.notes;
+  if (s.batch) o.q = [s.batch.amount, s.batch.unit];
+  return o;
 }
 function deserialize(o) {
   const items = (o.i || []).map(([ref, parts, note]) => {
@@ -929,20 +936,33 @@ function deserialize(o) {
     return { key: newKey(), id, name: isCustom ? ref.slice(1) : undefined, parts: typeof parts === "number" ? parts : null, note: note || undefined };
   }).filter(Boolean);
   return { format: FORMATS.some((f) => f.id === o.f) ? o.f : "sauce", name: String(o.n || "Untitled build").slice(0, 80), items,
-    startedFrom: Array.isArray(o.s) ? { blend: o.s[0], version: o.s[1] } : null };
+    startedFrom: Array.isArray(o.s) ? { blend: o.s[0], version: o.s[1] } : null,
+    notes: typeof o.m === "string" ? o.m.slice(0, NOTES_MAX) : "",
+    batch: Array.isArray(o.q) && o.q[0] > 0 && UNITS[o.q[1]] ? { amount: +o.q[0], unit: o.q[1] } : null };
 }
 function persistDraft() { try { localStorage.setItem(DRAFT_KEY, JSON.stringify(serialize(state))); } catch {} }
 function readSaved() { try { return JSON.parse(localStorage.getItem(SAVED_KEY)) || []; } catch { return []; } }
 function writeSaved(list) { try { localStorage.setItem(SAVED_KEY, JSON.stringify(list)); } catch {} }
 function saveBuild() {
-  const list = readSaved().filter((x) => x.n !== state.name);
+  const all = readSaved();
+  const list = all.filter((x) => x.n !== state.name);
+  // Free keeps FREE_SAVE_LIMIT builds in this browser. Saving over a build with the same
+  // name always works, and nothing already saved is ever deleted by the cap.
+  if (!PRO.pro && list.length === all.length && all.length >= FREE_SAVE_LIMIT) {
+    toast(`Free keeps ${FREE_SAVE_LIMIT} saved builds in this browser. Delete one to save this, or give it the name of one you want to replace.`);
+    $("#saved-wrap").open = true;
+    return;
+  }
   list.unshift({ ...serialize(state), at: new Date().toISOString() });
   writeSaved(list.slice(0, 50));
   renderSaved(); toast(`Saved "${state.name}"`);
 }
 function renderSaved() {
   const list = readSaved();
-  $("#saved-count").textContent = list.length ? `(${list.length})` : "";
+  $("#saved-count").textContent = list.length ? (PRO.pro ? `(${list.length})` : `(${list.length} of ${FREE_SAVE_LIMIT})`) : "";
+  $("#saved-hint").textContent = PRO.pro
+    ? "Saved in this browser only for now. Pro cloud saves are on the way."
+    : `Saved in this browser only. Free keeps ${FREE_SAVE_LIMIT}; Pro (coming soon) will keep every build on every device.`;
   fill($("#saved"), ...(list.length ? list.map((s) => el("li", {},
     el("button", { type: "button", class: "link-btn", text: s.n, onclick: () => { state = deserialize(s); persistDraft(); renderAll(); } }),
     el("button", { type: "button", class: "rm", "aria-label": `Delete ${s.n}`, text: "×", onclick: () => { writeSaved(readSaved().filter((x) => x.n !== s.n)); renderSaved(); } })))
@@ -973,6 +993,193 @@ function toast(msg) {
   clearTimeout(toastTimer); toastTimer = setTimeout(() => { t.hidden = true; }, 3200);
 }
 
+// ---------- Pro: batch scaler ----------
+// Turns parts into weights for a batch size. Weights only: the scaler never gives
+// yield, shelf life, pH or any safety reading.
+const UNITS = {
+  g: { label: "grams", short: "g", grams: 1 },
+  kg: { label: "kilograms", short: "kg", grams: 1000 },
+  oz: { label: "ounces", short: "oz", grams: 28.349523125 },
+  lb: { label: "pounds", short: "lb", grams: 453.59237 },
+};
+const NOTES_MAX = 2000;
+
+function fmtWeight(grams, unit) {
+  // Metric batches read in grams, imperial batches in ounces.
+  if (unit === "g" || unit === "kg") {
+    const v = grams < 10 ? Math.round(grams * 10) / 10 : Math.round(grams);
+    return `${v.toLocaleString("en-US")} g`;
+  }
+  const oz = grams / UNITS.oz.grams;
+  const v = oz < 1 ? Math.round(oz * 100) / 100 : Math.round(oz * 10) / 10;
+  return `${v.toLocaleString("en-US")} oz`;
+}
+
+// Parts loaded from a classic's spoon amounts are teaspoons (volume), not weight.
+function partsAreVolume() {
+  const sf = state.startedFrom;
+  if (!sf) return false;
+  const b = DATA.blends.find((x) => x.id === sf.blend);
+  const v = b && b.versions[sf.version];
+  return !!(v && v.hasAmounts);
+}
+
+// Returns { rows: [{ it, name, grams }], unset: [names], unit, amount } or null.
+function scaleBatch(c) {
+  const b = state.batch;
+  if (!b || !(b.amount > 0) || !c.total) return null;
+  const totalG = b.amount * UNITS[b.unit].grams;
+  const rows = c.live.map((it) => ({ it, name: itemName(it), grams: totalG * (it.parts / c.total) }));
+  const unset = state.items.filter((it) => it.parts == null).map(itemName);
+  return { rows, unset, unit: b.unit, amount: b.amount };
+}
+function itemName(it) {
+  const ing = itemInfo(it);
+  return ing ? ing.name : it.name;
+}
+
+function proLocked(what) {
+  return el("div", { class: "pro-locked" },
+    el("p", { text: what }),
+    el("p", { class: "hint" }, `Part of Flavor Architect Pro (${PRO_PRICE}), which isn't open yet. `,
+      el("a", { href: "/#pricing", text: "See Free and Pro" })));
+}
+
+function renderScaler(c) {
+  const box = $("#scaler");
+  $("#scaler-tag").textContent = PRO.source === "preview" ? "Pro preview" : "Pro";
+  if (!PRO.pro) {
+    fill(box, proLocked("Type a batch size and get the weight of every ingredient, in grams or ounces."));
+    return;
+  }
+  const b = state.batch || { amount: "", unit: "g" };
+  const amount = el("input", { type: "number", min: "0", step: "any", inputmode: "decimal", id: "batch-amount",
+    value: b.amount || "", placeholder: "e.g. 500", "aria-label": "Batch size" });
+  const unit = el("select", { id: "batch-unit", "aria-label": "Batch unit" },
+    Object.entries(UNITS).map(([k, u]) => el("option", { value: k, selected: k === b.unit, text: u.label })));
+  const update = () => {
+    const v = parseFloat(amount.value);
+    state.batch = Number.isFinite(v) && v > 0 ? { amount: v, unit: unit.value } : (unit.value !== "g" ? { amount: 0, unit: unit.value } : null);
+    persistDraft();
+    fill($("#scaler-out"), scalerOutput(compute()));
+  };
+  amount.addEventListener("input", update);
+  unit.addEventListener("change", update);
+  fill(box,
+    el("div", { class: "scaler-in" }, el("label", { for: "batch-amount", class: "label", text: "Batch size" }), amount, unit),
+    el("div", { id: "scaler-out" }, scalerOutput(c)));
+}
+function scalerOutput(c) {
+  if (!c.live.length) return el("p", { class: "hint", text: "Add ingredients with parts, then type a batch size." });
+  const s = scaleBatch(c);
+  if (!s) return el("p", { class: "hint", text: "Type how much you want to make in total. Each ingredient's weight follows its share of the parts." });
+  return el("div", {},
+    el("table", { class: "scale-table" },
+      el("thead", {}, el("tr", {}, el("th", { text: "Ingredient" }), el("th", { text: "Parts" }), el("th", { text: "Weight" }))),
+      el("tbody", {}, s.rows.map((r) => el("tr", {},
+        el("td", { text: r.name }), el("td", { text: String(r.it.parts) }), el("td", { text: fmtWeight(r.grams, s.unit) }))))),
+    partsAreVolume() ? el("p", { class: "warn-line", text: "This build's parts came from spoon amounts, which measure volume, so these weights treat a teaspoon of each spice as weighing the same. They won't. Weigh a batch and set the parts by weight for true numbers." }) : null,
+    s.unset.length ? el("p", { class: "warn-line", text: `Left out until you set parts: ${s.unset.join(", ")}.` }) : null,
+    el("p", { class: "fine", text: "Weights read the parts as weight. If you set any parts by volume (cups, spoons), weigh those ingredients instead." }));
+}
+
+// ---------- Pro: recipe card ----------
+// A printable card of the build. It carries the amounts, the maker's notes and every
+// credit. It carries no Amazon links, prices or popularity figures, and no yield,
+// shelf-life, pH or safety fields.
+function openRecipeCard() {
+  const dlg = $("#card-dialog");
+  const body = $("#card-dialog-body");
+  if (!PRO.pro) {
+    fill(body, proLocked("Print a clean card of any build, or save it as a PDF, with amounts, your notes and the sources."));
+    dlg.showModal();
+    return;
+  }
+  const notes = el("textarea", { id: "card-notes", rows: "5", maxlength: String(NOTES_MAX),
+    placeholder: "Method, what you'd change next time, how it tasted…" });
+  notes.value = state.notes || "";
+  const preview = el("div", { class: "card-preview" });
+  const redraw = () => fill(preview, recipeCard());
+  notes.addEventListener("input", () => { state.notes = notes.value; persistDraft(); redraw(); });
+  redraw();
+  fill(body,
+    el("label", { for: "card-notes", class: "label", text: "Your notes (printed on the card)" }), notes,
+    el("p", { class: "hint", text: state.batch && state.batch.amount > 0
+      ? "Weights come from the batch scaler." : "Set a batch size in the batch scaler to print weights too." }),
+    preview,
+    el("div", { class: "card-actions" },
+      el("button", { type: "button", class: "btn btn-ember", text: "Print or save as PDF", onclick: printCard }),
+      el("span", { class: "hint", text: "To get a PDF, choose \"Save as PDF\" in the print window." })));
+  dlg.showModal();
+}
+
+function recipeCard() {
+  const c = compute();
+  const s = scaleBatch(c);
+  const fmt = FORMATS.find((f) => f.id === state.format);
+  const grams = new Map(s ? s.rows.map((r) => [r.it.key, r.grams]) : []);
+  const rows = state.items.map((it) => el("tr", {},
+    el("td", { text: itemName(it) }),
+    el("td", { text: it.parts == null ? "not set" : String(it.parts) }),
+    el("td", { text: c.share.get(it.key) ? fmtPct(c.share.get(it.key)) : "–" }),
+    s ? el("td", { text: grams.has(it.key) ? fmtWeight(grams.get(it.key), s.unit) : "–" }) : null));
+  const h = c.heat;
+  const heatLine = h.peppers
+    ? `Heat, rough estimate: ${fmtShu(sig2(h.min), sig2(h.max))} SHU, from each pepper's PepperScale range diluted by its share of the parts.${h.left.length ? ` Not counted: ${h.left.map((x) => x.name).join(", ")}.` : ""}`
+    : null;
+  return el("article", { class: "recipe-card" },
+    el("header", {},
+      el("p", { class: "rc-kind", text: fmt ? fmt.label : "" }),
+      el("h2", { text: state.name || "Untitled build" }),
+      s ? el("p", { class: "rc-batch", text: `Batch: ${s.amount.toLocaleString("en-US")} ${UNITS[s.unit].short}` }) : null),
+    state.items.length
+      ? el("table", { class: "rc-table" },
+        el("thead", {}, el("tr", {}, el("th", { text: "Ingredient" }), el("th", { text: "Parts" }), el("th", { text: "Share" }), s ? el("th", { text: "Weight" }) : null)),
+        el("tbody", {}, rows))
+      : el("p", { text: "No ingredients yet." }),
+    s && partsAreVolume() ? el("p", { class: "rc-small", text: "Parts came from spoon amounts (volume); weights treat them as weight." }) : null,
+    heatLine ? el("p", { class: "rc-small", text: heatLine }) : null,
+    state.notes ? el("section", { class: "rc-notes" }, el("h3", { text: "Notes" }), el("p", { text: state.notes })) : null,
+    el("section", { class: "rc-credits" }, el("h3", { text: "Sources" }), cardCredits()),
+    el("footer", {},
+      el("p", { text: `Made on the Flavor Architect flavor bench · ${new Date().toLocaleDateString("en-US", { year: "numeric", month: "long", day: "numeric" })}` }),
+      el("p", { text: "Flavor and heat readings only. This card is not a guide to bottling, canning or storing; take that to a process authority." })));
+}
+
+// Credits travel with the card: the classic it started from, and each ingredient's sources.
+function cardCredits() {
+  const lines = [];
+  const sf = state.startedFrom;
+  const b = sf && DATA.blends.find((x) => x.id === sf.blend);
+  const v = b && b.versions[sf.version];
+  if (v) {
+    lines.push(el("li", { text: `Started from ${b.name}: ${v.label}.${b.url ? ` ${b.url}` : ""}` }));
+    for (const src of v.credit) lines.push(el("li", { text: [src.title, src.publisher, src.url].filter(Boolean).join(", ") }));
+  }
+  const seen = new Set();
+  for (const it of state.items) {
+    const ing = itemInfo(it);
+    if (!ing) continue;
+    const site = ing.site === "pepperscale" ? "PepperScale" : ing.site === "spiceography" ? "SPICEography" : null;
+    if (site && ing.url && !seen.has(ing.url)) { seen.add(ing.url); lines.push(el("li", { text: `${ing.name}: ${site}, ${ing.url}` })); }
+    for (const cr of ing.credit || []) {
+      const key = `${ing.id}|${cr.url}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      lines.push(el("li", { text: `${ing.name} notes: ${[cr.publisher, cr.url].filter(Boolean).join(", ")}` }));
+    }
+  }
+  lines.push(el("li", { text: "Pepper data from PepperScale (pepperscale.com); herb, spice and blend data from SPICEography (spiceography.com)." }));
+  return el("ul", {}, lines);
+}
+
+function printCard() {
+  fill($("#print-card"), recipeCard());
+  $("#card-dialog").close();
+  document.body.classList.add("printing-card");
+  window.print();
+}
+
 // ---------- boot ----------
 async function boot() {
   const res = await fetch("/data/bench.json");
@@ -981,6 +1188,7 @@ async function boot() {
   BY_ID = new Map(DATA.ingredients.map((i) => [i.id, i]));
   // Affiliate links are optional: the bench works the same if this file is missing.
   try { const a = await fetch("/data/amazon-links.json"); if (a.ok) AMAZON = (await a.json()).links || {}; } catch {}
+  PRO = await proStatus();
   buildIndex();
   if (!loadFromHash()) {
     try { const d = localStorage.getItem(DRAFT_KEY); if (d) state = deserialize(JSON.parse(d)); } catch {}
@@ -991,6 +1199,9 @@ async function boot() {
   $("#btn-other").addEventListener("click", addOther);
   $("#btn-save").addEventListener("click", saveBuild);
   $("#btn-share").addEventListener("click", shareLink);
+  $("#btn-card").addEventListener("click", openRecipeCard);
+  $("#card-close").addEventListener("click", () => $("#card-dialog").close());
+  window.addEventListener("afterprint", () => document.body.classList.remove("printing-card"));
   $("#btn-clear").addEventListener("click", () => {
     if (!state.items.length || confirmReplace()) { state = { ...blankState(), format: state.format }; persistDraft(); renderAll(); }
   });

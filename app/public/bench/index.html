@@ -36,6 +36,7 @@
         <div class="build-actions">
           <button type="button" id="btn-save" class="btn">Save</button>
           <button type="button" id="btn-share" class="btn">Copy link</button>
+          <button type="button" id="btn-card" class="btn">Recipe card <span class="pro-tag">Pro</span></button>
           <button type="button" id="btn-clear" class="btn btn-quiet">Clear</button>
         </div>
       </div>
@@ -71,7 +72,7 @@
       <details class="saved" id="saved-wrap">
         <summary>Saved builds <span id="saved-count"></span></summary>
         <ul id="saved" class="saved-list"></ul>
-        <p class="hint">Saved in this browser only.</p>
+        <p class="hint" id="saved-hint">Saved in this browser only.</p>
       </details>
     </section>
 
@@ -112,6 +113,11 @@
         <p class="fine">The two charts read different things and are never added together. Sourced notes count whether an ingredient's reviewed SPICEography page, or a base's cited source, names a flavor in that direction, not how strong it is. Pepper scores are PepperScale's 0–10 flavor scores for each pepper. Heat is its own scale and never counts toward Pungent.</p>
       </article>
 
+      <article class="card scaler" id="scaler-card" aria-labelledby="scaler-h">
+        <header class="card-head"><h3 id="scaler-h">Batch scaler</h3><span class="pro-tag" id="scaler-tag">Pro</span></header>
+        <div id="scaler"></div>
+      </article>
+
       <article class="card kin">
         <header class="card-head"><h3 id="kin-h">Kindred recipes</h3></header>
         <div id="kin"></div>
@@ -123,6 +129,15 @@
       </article>
     </section>
   </main>
+
+  <dialog id="card-dialog" class="card-dialog" aria-labelledby="card-dialog-h">
+    <div class="card-dialog-head">
+      <h2 id="card-dialog-h">Recipe card</h2>
+      <button type="button" class="rm" id="card-close" aria-label="Close recipe card">×</button>
+    </div>
+    <div id="card-dialog-body"></div>
+  </dialog>
+  <div id="print-card" class="print-card" aria-hidden="true"></div>
 
   <div id="tooltip" class="tooltip" role="tooltip" hidden></div>
   <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
