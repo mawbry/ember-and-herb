@@ -1,6 +1,6 @@
 // Flavor Architect account Worker.
 //
-// Serves /api/* (sign-in by emailed code, who am I, cloud saves). Everything else is
+// Serves /api/* (sign-in by emailed code, who am I, cloud saves, cancel Pro). Everything else is
 // the static site in ./public, served by Cloudflare's asset handling.
 //
 // Bindings (wrangler.jsonc):
@@ -11,7 +11,8 @@
 //   PRO_EMAILS              comma-separated emails that get Pro without billing (owner and testers)
 //   ZYLVIE_WEBHOOK_SECRETS  comma-separated signing secrets, one per Zylvie workflow
 //                           (new subscription, subscription cancellation)
-//   ZYLVIE_API_KEY          optional; lets the daily check ask Zylvie for each subscription's status
+//   ZYLVIE_API_KEY          optional; lets the daily check ask Zylvie for each subscription's status,
+//                           and lets customers cancel from their account (needs Zylvie "money writes")
 // Optional variable:
 //   ZYLVIE_PRODUCT_IDS      comma-separated Zylvie product ids that count as Pro. If unset, every
 //                           subscription product in the Flavor Architect store counts.
@@ -81,6 +82,14 @@ async function api(request, env, url) {
     return json({ signedIn: true, email: user.email, pro: await isPro(user, env) });
   }
   if (pathname === "/api/zylvie/webhook" && method === "POST") return zylvieWebhook(request, env);
+  if (pathname === "/api/subscription" && (method === "GET" || method === "POST")) {
+    const user = await currentUser(request, env);
+    if (!user) return json({ error: "Sign in first." }, 401);
+    if (method === "GET") return json(await subscriptionSummary(user, env));
+    const body = await readJson(request);
+    if (!body || body.action !== "cancel") return json({ error: "Unknown action." }, 400);
+    return cancelSubscriptions(user, env);
+  }
   if (pathname === "/api/auth/start" && method === "POST") return startSignIn(request, env);
   if (pathname === "/api/auth/verify" && method === "POST") return verifySignIn(request, env, url);
   if (pathname === "/api/auth/logout" && method === "POST") {
@@ -265,7 +274,7 @@ async function refreshSubscriptions(env) {
   const emails = [...new Set(results.filter(subscriptionCounts).map((r) => r.email))].slice(0, 500);
   const known = new Set(results.map((r) => r.id));
   for (const email of emails) {
-    const res = await fetch(`https://api.zylvie.com/subscriptions/verify?email=${encodeURIComponent(email)}`, {
+    const res = await fetch(`${zylvieBase(env)}/subscriptions/verify?email=${encodeURIComponent(email)}`, {
       headers: { authorization: `Bearer ${env.ZYLVIE_API_KEY}`, accept: "application/json" },
     });
     if (!res.ok) { console.error("zylvie verify", res.status, email); continue; }
@@ -280,6 +289,78 @@ async function refreshSubscriptions(env) {
     }
     await new Promise((r) => setTimeout(r, 600)); // stay well under Zylvie's 120 requests a minute
   }
+}
+
+// ---------- cancel from the account ----------
+// The /cancel page and the bench's account menu cancel here, so Stripe and PayPal subscribers
+// both cancel in one place, online, without writing in. Zylvie's cancel endpoint schedules a
+// Stripe subscription to end at the close of the paid period, but ends a PayPal one at once;
+// for PayPal we keep Pro (users.pro_until) until the end of the period already paid for.
+// Needs ZYLVIE_API_KEY with "money writes" switched on in Zylvie > Settings > API.
+const YEARLY_PRODUCT_IDS = ["P0Kdn1m2"]; // "Flavor Architect Pro (Yearly)" in Zylvie
+function zylvieBase(env) { return (env.ZYLVIE_API_BASE || "https://api.zylvie.com").replace(/\/$/, ""); }
+function gatewayOf(id) { return /^sub_/.test(id) ? "stripe" : /^I-/.test(id) ? "paypal" : "unknown"; }
+function isYearly(row, env) {
+  if (row.interval && /year|annual/i.test(String(row.interval))) return true;
+  return YEARLY_PRODUCT_IDS.includes(row.product_id);
+}
+// End of the period already paid for: step from the start date in whole months or years.
+function paidThrough(row, env, now = new Date()) {
+  const start = row.created_at && !isNaN(Date.parse(row.created_at)) ? new Date(row.created_at) : now;
+  const step = isYearly(row, env) ? 12 : 1;
+  for (let k = step; k <= 1200; k += step) {
+    const d = new Date(start); d.setUTCMonth(d.getUTCMonth() + k);
+    if (d > now) return d;
+  }
+  return now;
+}
+
+async function subscriptionSummary(user, env) {
+  const { results } = await env.DB.prepare("SELECT id, product_id, status, interval, cancel_at, created_at FROM subscriptions WHERE email = ? ORDER BY created_at DESC").bind(user.email).all();
+  const subs = results.map((r) => ({
+    plan: isYearly(r, env) ? "yearly" : "monthly",
+    gateway: gatewayOf(r.id),
+    active: subscriptionCounts(r),
+    cancelScheduled: !!r.cancel_at && Date.parse(r.cancel_at) > Date.now(),
+    endsAt: r.cancel_at || null,
+    status: r.status,
+  }));
+  const proUntil = user.pro_until && Date.parse(user.pro_until) > Date.now() ? user.pro_until : null;
+  return { email: user.email, pro: await isPro(user, env), proUntil, subscriptions: subs };
+}
+
+async function cancelSubscriptions(user, env) {
+  if (!env.ZYLVIE_API_KEY) return json({ error: "Online cancelling isn't switched on yet. Use the other ways on the cancellation page." }, 503);
+  const { results } = await env.DB.prepare("SELECT * FROM subscriptions WHERE email = ?").bind(user.email).all();
+  const open = results.filter((r) => subscriptionCounts(r) && !r.cancel_at);
+  if (!open.length) return json({ ok: true, cancelled: 0, ...(await subscriptionSummary(user, env)) });
+  const failed = [];
+  for (const row of open) {
+    const res = await fetch(`${zylvieBase(env)}/subscriptions/cancel`, {
+      method: "POST",
+      headers: { authorization: `Bearer ${env.ZYLVIE_API_KEY}`, "content-type": "application/json", accept: "application/json", "x-zylvie-confirm": "money" },
+      body: JSON.stringify({ subscription_id: row.id }),
+    });
+    const out = await res.json().catch(() => null);
+    if (!res.ok || !out || out.status !== "success") {
+      console.error("zylvie cancel failed", res.status, row.id, out && JSON.stringify(out).slice(0, 300));
+      failed.push(row.id); continue;
+    }
+    const end = paidThrough(row, env).toISOString();
+    const now = new Date().toISOString();
+    // Mark it ending at the close of the paid period. Zylvie's webhook or the daily check may
+    // later fill in its own date; for PayPal it will say "canceled", so Pro is kept by pro_until.
+    await env.DB.prepare("UPDATE subscriptions SET cancel_at = ?, canceled_at = ?, updated_at = ? WHERE id = ?").bind(end, now, now, row.id).run();
+    if (gatewayOf(row.id) !== "stripe") {
+      const keep = user.pro_until && Date.parse(user.pro_until) > Date.parse(end) ? user.pro_until : end;
+      await env.DB.prepare("UPDATE users SET pro_until = ?, pro_source = ? WHERE id = ?").bind(keep, "paid-through-after-cancel", user.id).run();
+      user.pro_until = keep;
+    }
+  }
+  if (failed.length === open.length) {
+    return json({ error: "We couldn't reach the billing system to cancel. Try again in a minute, or use the cancel email on this page and we'll do it by hand." }, 502);
+  }
+  return json({ ok: true, cancelled: open.length - failed.length, partial: failed.length > 0, ...(await subscriptionSummary(user, env)) });
 }
 
 // ---------- cloud saves ----------

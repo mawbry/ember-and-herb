@@ -87,3 +87,7 @@ export function newBuildId() {
   const b = crypto.getRandomValues(new Uint8Array(12));
   return btoa(String.fromCharCode(...b)).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
+
+// ---------- subscription (cancel page) ----------
+export const getSubscription = () => call("GET", "/api/subscription");
+export const cancelSubscription = () => call("POST", "/api/subscription", { action: "cancel" });
