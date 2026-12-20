@@ -9,6 +9,8 @@
 //   ASSETS the static site
 // Optional secret:
 //   PRO_EMAILS  comma-separated emails that get Pro without billing (owner and testers)
+// Preview builds use their own database and set PREVIEW_ALL_PRO, so every signed-in
+// account is Pro there for testing.
 //
 // Pro is decided here, on the server, from users.pro_until (billing will set it once
 // Zylvie is wired in) or PRO_EMAILS. Cloud saves refuse anyone who isn't Pro.
@@ -163,6 +165,7 @@ async function currentUser(request, env) {
 }
 
 function isPro(user, env) {
+  if (env.PREVIEW_ALL_PRO === "1") return true; // preview builds only (separate database)
   if (user.pro_until && Date.parse(user.pro_until) > Date.now()) return true;
   const grants = String(env.PRO_EMAILS || "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
   return grants.includes(user.email);

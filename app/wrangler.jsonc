@@ -25,7 +25,17 @@
   // Keep variables and secrets set in the dashboard (PRO_EMAILS) when deploying.
   "keep_vars": true,
   "observability": { "enabled": true },
-  // Lets Cloudflare build a preview for each branch and pull request
-  // (`npx wrangler preview`). Cloudflare requires this block; it can be empty.
-  "previews": {}
+  // Cloudflare builds a preview for each branch and pull request. Previews don't
+  // inherit the bindings above, so they're listed again here. Previews use their own
+  // database, so testing never touches real accounts, and every signed-in account
+  // counts as Pro there (PREVIEW_ALL_PRO) so cloud saves can be tried.
+  "previews": {
+    "d1_databases": [
+      { "binding": "DB", "database_name": "flavor-architect-preview", "database_id": "579c6c67-d4c9-4456-99b3-5366e2491fcf" }
+    ],
+    "send_email": [
+      { "name": "EMAIL" }
+    ],
+    "vars": { "PREVIEW_ALL_PRO": "1" }
+  }
 }
