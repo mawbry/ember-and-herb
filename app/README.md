@@ -2,6 +2,8 @@
 
 The first version of the Flavor Architect bench (the app was called Ember and Herb until December 2026). Pick what you're making (hot sauce, rub, paste, blend, finishing oil), add ingredients with parts, and read heat and flavor as you go.
 
+The site has two pages: a home page at `/` (`public/index.html` + `public/home.css`) that explains the app and lays out Free and Pro, and the bench itself at `/bench/` (`public/bench/index.html`). Old share links of the form `/#b=...` are forwarded from the home page to `/bench/#b=...`, so links made before the move still open their build.
+
 It runs on Cloudflare Workers as static assets. All the maths happens in the browser; nothing is sent anywhere. Builds save to the browser's local storage, and "Copy link" puts the whole build in the URL.
 
 ## Run it
@@ -49,5 +51,5 @@ Congruence/contrast/synergy labels and the flavor chord were removed from the be
 ## What it doesn't do
 
 - No food-safety, shelf-life, pH or canning guidance. The footer points users to a process authority.
-- No Free/Pro split yet. That is a product decision still to make.
+- Free/Pro is decided (facts and readings free; workshop tools Pro at $3 a month or $20 a year, no trial) and shown on the home page, but nothing is gated yet: there is no billing, and the Pro button is a disabled placeholder. The 10-build cap on free browser saves isn't built either.
 - No accounts or server-side saving.
