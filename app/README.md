@@ -4,7 +4,7 @@ The first version of the Flavor Architect bench (the app was called Ember and He
 
 The site has two pages: a home page at `/` (`public/index.html` + `public/home.css`) that explains the app and lays out Free and Pro, and the bench itself at `/bench/` (`public/bench/index.html`). Old share links of the form `/#b=...` are forwarded from the home page to `/bench/#b=...`, so links made before the move still open their build.
 
-It runs on Cloudflare Workers as static assets. All the maths happens in the browser; nothing is sent anywhere. Builds save to the browser's local storage, and "Copy link" puts the whole build in the URL.
+It runs on Cloudflare Workers as static assets, live at https://flavorarchitect.com (the Worker is still named `ember-and-herb-bench`; its workers.dev address keeps working). www.flavorarchitect.com, flavorarchitect.net and flavorarchitect.app redirect to it with Redirect Rules on their Cloudflare zones. All the maths happens in the browser; nothing is sent anywhere. Builds save to the browser's local storage, and "Copy link" puts the whole build in the URL.
 
 ## Run it
 

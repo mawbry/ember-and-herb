@@ -31,6 +31,14 @@
   // from creating a subscription.
   "vars": { "ZYLVIE_PRODUCT_IDS": "6maBDR8W,P0Kdn1m2" },
   "observability": { "enabled": true },
+  // The live site. Both were added in the dashboard on 2026-12-20; listing them here
+  // keeps deploys from dropping them. www is sent to the bare domain by a Redirect Rule
+  // on the flavorarchitect.com zone, so it never reaches the Worker in practice.
+  // flavorarchitect.net and .app redirect to flavorarchitect.com the same way.
+  "routes": [
+    { "pattern": "flavorarchitect.com", "custom_domain": true },
+    { "pattern": "www.flavorarchitect.com", "custom_domain": true }
+  ],
   // Cloudflare builds a preview for each branch and pull request. Previews don't
   // inherit the bindings above, so they're listed again here. Previews use their own
   // database, so testing never touches real accounts, and every signed-in account
