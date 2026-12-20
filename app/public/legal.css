@@ -12,8 +12,6 @@
 .legal table { border-collapse: collapse; width: 100%; font-size: 15px; margin: 8px 0 16px; }
 .legal th, .legal td { text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); padding: 8px 10px 8px 0; }
 .legal th { color: var(--blueprint); font-weight: 600; }
-.todo { background: #FFF1B8; outline: 1px dashed #B88A00; padding: 0 3px; border-radius: 3px; }
-.draft-banner { background: #FFF1B8; border-bottom: 1px solid #E2C55A; color: #5A4500; font-size: 14px; text-align: center; padding: 8px 16px; margin: 0; }
 
 /* Cancel page */
 .cancel-box { background: var(--card); border: 1px solid var(--grid); border-radius: var(--radius); padding: 20px 22px; margin: 8px 0 24px; box-shadow: 0 8px 22px rgba(31,58,95,.08); }
