@@ -967,7 +967,7 @@ function renderSaved() {
   $("#saved-count").textContent = list.length ? (PRO.pro ? `(${list.length})` : `(${list.length} of ${FREE_SAVE_LIMIT})`) : "";
   $("#saved-hint").textContent = PRO.pro
     ? "Saved in this browser only. Sign in with a Pro account to save builds to your account."
-    : `Saved in this browser only. Free keeps ${FREE_SAVE_LIMIT}; Pro (coming soon) will keep every build on every device.`;
+    : `Saved in this browser only. Free keeps ${FREE_SAVE_LIMIT}; Pro keeps every build on every device.`;
   fill($("#saved"), ...(list.length ? list.map((s) => el("li", {},
     el("button", { type: "button", class: "link-btn", text: s.n, onclick: () => { state = deserialize(s); persistDraft(); renderAll(); } }),
     el("button", { type: "button", class: "rm", "aria-label": `Delete ${s.n}`, text: "×", onclick: () => { writeSaved(readSaved().filter((x) => x.n !== s.n)); renderSaved(); } })))
@@ -1039,8 +1039,10 @@ function signinError(msg) {
   const p = $("#signin-error");
   p.textContent = msg || ""; p.hidden = !msg;
 }
-function openSignIn() {
+function openSignIn(note) {
   signinError("");
+  const n = $("#signin-note");
+  n.textContent = typeof note === "string" ? note : ""; n.hidden = typeof note !== "string";
   $("#signin-email-form").hidden = false;
   $("#signin-code-form").hidden = true;
   $("#signin-dialog").showModal();
@@ -1074,7 +1076,7 @@ function wireSignIn() {
       if (PRO.cloud) await refreshCloud();
       $("#signin-dialog").close();
       renderAll();
-      toast(PRO.cloud ? "Signed in. Your builds now save to your account." : "Signed in. Pro isn't open yet, so saves stay in this browser for now.");
+      toast(PRO.cloud ? "Signed in. Your builds now save to your account." : "Signed in. This email doesn't have Pro, so saves stay in this browser.");
     } catch (err) { signinError(err.message); }
     if (btn) btn.disabled = false;
   });
@@ -1153,8 +1155,8 @@ function itemName(it) {
 function proLocked(what) {
   return el("div", { class: "pro-locked" },
     el("p", { text: what }),
-    el("p", { class: "hint" }, `Part of Flavor Architect Pro (${PRO_PRICE}), which isn't open yet. `,
-      el("a", { href: "/#pricing", text: "See Free and Pro" })));
+    el("p", { class: "hint" }, `Part of Flavor Architect Pro (${PRO_PRICE}). `,
+      el("a", { href: "/#pricing", text: "Get Pro" })));
 }
 
 function renderScaler(c) {
@@ -1328,6 +1330,17 @@ async function boot() {
   });
   window.addEventListener("scroll", hideTip, { passive: true });
   renderAll();
+  welcomeBack();
+}
+// Zylvie sends buyers here after they pay (/bench/?welcome=pro).
+function welcomeBack() {
+  const params = new URLSearchParams(location.search);
+  if (params.get("welcome") !== "pro") return;
+  params.delete("welcome");
+  const q = params.toString();
+  history.replaceState(null, "", location.pathname + (q ? `?${q}` : "") + location.hash);
+  if (PRO.cloud) { toast("Thanks for getting Pro. It's on for this account."); return; }
+  openSignIn("Thanks for getting Pro. Sign in with the email address you paid with to turn it on.");
 }
 boot().catch((err) => {
   console.error(err);

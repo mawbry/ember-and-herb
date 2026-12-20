@@ -4,15 +4,21 @@
 // here later without touching the tools themselves.
 //
 // proStatus() asks /api/me (src/worker.js), which answers from the server's own record
-// of who has Pro: users.pro_until (billing, once Zylvie is wired in) or the PRO_EMAILS
-// secret. Until billing exists, Cloudflare preview links and localhost also unlock the
-// browser-only tools ("Pro preview") so they can be tried before launch.
+// of who has Pro: an active Zylvie subscription for the account's email, users.pro_until
+// or the PRO_EMAILS secret. Cloudflare preview links and localhost also unlock the
+// browser-only tools ("Pro preview") so they can be tried.
 //
 // The batch scaler and recipe card run in the browser, so this check can be got
 // around by someone determined. Cloud saves are checked again on the server.
 
 export const FREE_SAVE_LIMIT = 10;
 export const PRO_PRICE = "$3 a month or $20 a year";
+// Zylvie product pages in the Flavor Architect store. After paying, Zylvie sends buyers
+// to /bench/?welcome=pro.
+export const PRO_CHECKOUT = {
+  monthly: "https://zylvie.com/flavorarchitect/p/pro-monthly",
+  yearly: "https://zylvie.com/flavorarchitect/p/pro-yearly",
+};
 
 const API_READY = true;
 const PRODUCTION_HOSTS = new Set([
