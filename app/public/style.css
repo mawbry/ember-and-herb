@@ -241,3 +241,55 @@ select { width: 100%; font: 15px var(--sans); padding: 8px 10px; border: 1px sol
 /* The logo links home from the bench */
 a.brand { text-decoration: none; color: inherit; }
 a.brand:hover h1 { color: var(--ember-deep); }
+
+/* ---------- Pro tools: batch scaler, recipe card ---------- */
+.pro-tag { font: 600 10px/1.6 var(--sans); text-transform: uppercase; letter-spacing: .08em; background: var(--blueprint-soft); color: var(--blueprint); border: 1px solid var(--grid); padding: 0 7px; border-radius: 99px; vertical-align: 1px; }
+.btn .pro-tag { margin-left: 4px; }
+.pro-locked p { margin: 0 0 6px; }
+.scaler-in { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; margin-bottom: 10px; }
+.scaler-in .label { margin: 0; }
+.scaler-in input, .scaler-in select, .card-dialog textarea { font: 15px var(--sans); padding: 6px 8px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }
+.scaler-in input { width: 9em; }
+.scale-table, .rc-table { width: 100%; border-collapse: collapse; font-size: 14px; }
+.scale-table th, .scale-table td, .rc-table th, .rc-table td { text-align: left; padding: 5px 8px 5px 0; border-bottom: 1px solid var(--line); }
+.scale-table th, .rc-table th { font-weight: 600; color: var(--ink-2); }
+.scale-table td:nth-child(n+2), .scale-table th:nth-child(n+2), .rc-table td:nth-child(n+2), .rc-table th:nth-child(n+2) { text-align: right; font-variant-numeric: tabular-nums; }
+.warn-line { color: var(--ember-deep); font-size: 14px; margin: 8px 0 0; }
+
+.card-dialog { width: min(760px, calc(100vw - 32px)); max-height: calc(100vh - 48px); border: 1px solid var(--line); border-radius: var(--radius); background: var(--card); color: var(--ink); padding: 18px 22px; box-shadow: 0 24px 60px rgba(31,58,95,.25); }
+.card-dialog::backdrop { background: rgba(35,27,23,.45); }
+.card-dialog-head { display: flex; justify-content: space-between; align-items: center; }
+.card-dialog-head h2 { font: 600 22px/1.2 var(--serif); color: var(--blueprint); margin: 0; }
+.card-dialog textarea { width: 100%; resize: vertical; margin-top: 4px; }
+.card-preview { border: 1px solid var(--grid); border-radius: 10px; padding: 18px 22px; margin: 10px 0 14px; background: #fff; }
+.card-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.card-actions .hint { margin: 0; }
+
+.recipe-card { color: #222; font: 14px/1.45 var(--sans); }
+.recipe-card header { border-bottom: 2px solid var(--blueprint); padding-bottom: 8px; margin-bottom: 12px; }
+.recipe-card h2 { font: 600 26px/1.15 var(--serif); color: var(--blueprint); margin: 0; }
+.recipe-card h3 { font: 600 15px var(--serif); color: var(--blueprint); margin: 16px 0 4px; }
+.rc-kind { text-transform: uppercase; letter-spacing: .08em; font-size: 11px; color: var(--ink-3); margin: 0 0 2px; }
+.rc-batch { margin: 4px 0 0; color: var(--ink-2); }
+.rc-small { font-size: 12px; color: var(--ink-2); margin: 8px 0 0; }
+.rc-notes p { white-space: pre-wrap; margin: 0; }
+.rc-credits ul { margin: 0; padding-left: 18px; font-size: 11.5px; color: var(--ink-2); overflow-wrap: anywhere; }
+.recipe-card footer { margin-top: 16px; padding-top: 8px; border-top: 1px solid var(--line); font-size: 11px; color: var(--ink-3); }
+.recipe-card footer p { margin: 2px 0; }
+
+.print-card { display: none; }
+@media print {
+  body.printing-card { background: #fff; }
+  body.printing-card > *:not(.print-card) { display: none !important; }
+  body.printing-card .print-card { display: block; }
+  @page { margin: 16mm; }
+}
+.scaler-in select { width: auto; }
+
+/* ---------- Account ---------- */
+.account { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; margin-left: auto; font-size: 14px; color: var(--ink-2); }
+.account-email { max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.signin-dialog { width: min(420px, calc(100vw - 32px)); }
+.signin-dialog form { display: grid; gap: 8px; }
+.signin-dialog input { font: 16px var(--sans); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }
+.signin-dialog .btn { justify-self: start; }
