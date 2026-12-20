@@ -45,7 +45,10 @@ export default {
       return await api(request, env, url);
     } catch (err) {
       console.error(err);
-      return json({ error: "Something went wrong on our side. Try again in a minute." }, 500);
+      // Preview links and local dev show the error itself, to make problems easy to trace.
+      const preview = url.hostname === "localhost" || /^[a-z0-9-]+-ember-and-herb-bench\./.test(url.hostname);
+      return json({ error: "Something went wrong on our side. Try again in a minute.",
+        ...(preview ? { detail: String((err && err.message) || err) } : {}) }, 500);
     }
   },
 };
