@@ -198,12 +198,16 @@ function subscriptionCounts(row) {
 }
 
 async function zylvieWebhook(request, env) {
-  const secrets = list(env.ZYLVIE_WEBHOOK_SECRETS);
-  if (!secrets.length) return json({ error: "Webhook not configured" }, 503);
   const raw = await request.text();
   if (raw.length > 64 * 1024) return json({ error: "Too large" }, 413);
-  const body = safeParse(raw);
   const sig = (request.headers.get("zylvie-signature") || "").trim().toLowerCase();
+  // Zylvie pings the URL when a workflow is saved and won't save it unless it gets a 200.
+  // An unsigned request, or any request before the secrets are set, is answered 200 and
+  // changes nothing.
+  if (!sig) return json({ ok: true, ignored: "unsigned" });
+  const secrets = list(env.ZYLVIE_WEBHOOK_SECRETS);
+  if (!secrets.length) return json({ ok: true, ignored: "not configured" });
+  const body = safeParse(raw);
   if (!body || !sig || !(await signatureMatches(raw, body, sig, secrets))) return json({ error: "Bad signature" }, 401);
 
   const d = body.data || {};
