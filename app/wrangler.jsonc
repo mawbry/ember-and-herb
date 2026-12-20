@@ -26,6 +26,10 @@
   "triggers": { "crons": ["17 7 * * *"] },
   // Keep variables and secrets set in the dashboard (PRO_EMAILS, ZYLVIE_*) when deploying.
   "keep_vars": true,
+  // Only these Zylvie products count as Pro: "Flavor Architect Pro (Monthly)" and
+  // "(Yearly)". This also keeps Zylvie's sample test events (fake buyer, fake product)
+  // from creating a subscription.
+  "vars": { "ZYLVIE_PRODUCT_IDS": "6maBDR8W,P0Kdn1m2" },
   "observability": { "enabled": true },
   // Cloudflare builds a preview for each branch and pull request. Previews don't
   // inherit the bindings above, so they're listed again here. Previews use their own
