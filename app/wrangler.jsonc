@@ -1,14 +1,30 @@
-// Cloudflare Workers config for the flavor bench prototype.
-// Static assets only for now: the bench computes everything in the browser.
-// A Worker script can be added later (accounts, Pro features) without moving the assets.
+// Cloudflare Workers config for Flavor Architect.
+// The site in ./public is static. src/worker.js answers /api/* only: sign-in by
+// emailed code, "who am I", and Pro cloud saves in the D1 database.
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "ember-and-herb-bench",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-01",
   "assets": {
     "directory": "./public",
-    "not_found_handling": "single-page-application"
+    "binding": "ASSETS",
+    "not_found_handling": "single-page-application",
+    // Only /api/* reaches the Worker; every other path is served straight from ./public.
+    "run_worker_first": ["/api/*"]
   },
+  // Created 2026-12-20 in the Cindermint account. Tables are created by the Worker on
+  // first use (see migrations/0001_accounts.sql for the same schema).
+  "d1_databases": [
+    { "binding": "DB", "database_name": "flavor-architect", "database_id": "4c43b43e-6847-4f8a-8b8a-776257ca6bd5" }
+  ],
+  // Cloudflare Email Service; flavorarchitect.com was onboarded for sending on 2026-12-20.
+  "send_email": [
+    { "name": "EMAIL" }
+  ],
+  // Keep variables and secrets set in the dashboard (PRO_EMAILS) when deploying.
+  "keep_vars": true,
+  "observability": { "enabled": true },
   // Lets Cloudflare build a preview for each branch and pull request
   // (`npx wrangler preview`). Cloudflare requires this block; it can be empty.
   "previews": {}

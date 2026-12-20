@@ -2,7 +2,8 @@
 // Reads /data/bench.json (built from the merged dataset by app/scripts/build_bench_data.py)
 // and computes everything in the browser. Nothing is sent anywhere.
 
-import { proStatus, FREE_SAVE_LIMIT, PRO_PRICE } from "/pro.js";
+import { proStatus, FREE_SAVE_LIMIT, PRO_PRICE, startSignIn, verifySignIn, signOut,
+  listCloudBuilds, putCloudBuild, deleteCloudBuild, newBuildId } from "/pro.js";
 
 const FORMATS = [
   { id: "sauce", label: "Sauce",
@@ -33,7 +34,8 @@ const BAND_TOP = 3_200_000; // upper end of the meter's last band (hottest spine
 
 let DATA, BY_ID, DIRS, BANDS;
 let AMAZON = {}; // ingredient id -> { url }, from /data/amazon-links.json
-let PRO = { pro: false, source: "none" }; // set in boot() from pro.js
+let PRO = { pro: false, cloud: false, signedIn: false, email: null, source: "none" }; // set in boot() from pro.js
+let CLOUD = null; // the account's cloud builds when PRO.cloud, else null
 let state = blankState();
 let tableMode = false;
 
@@ -774,6 +776,7 @@ function renderAll() {
   renderReadout();
   renderCredits();
   renderSaved();
+  renderAccount();
 }
 
 // ---------- search ----------
@@ -943,7 +946,8 @@ function deserialize(o) {
 function persistDraft() { try { localStorage.setItem(DRAFT_KEY, JSON.stringify(serialize(state))); } catch {} }
 function readSaved() { try { return JSON.parse(localStorage.getItem(SAVED_KEY)) || []; } catch { return []; } }
 function writeSaved(list) { try { localStorage.setItem(SAVED_KEY, JSON.stringify(list)); } catch {} }
-function saveBuild() {
+async function saveBuild() {
+  if (PRO.cloud) return saveToCloud();
   const all = readSaved();
   const list = all.filter((x) => x.n !== state.name);
   // Free keeps FREE_SAVE_LIMIT builds in this browser. Saving over a build with the same
@@ -958,16 +962,124 @@ function saveBuild() {
   renderSaved(); toast(`Saved "${state.name}"`);
 }
 function renderSaved() {
+  if (PRO.cloud) return renderCloudSaved();
   const list = readSaved();
   $("#saved-count").textContent = list.length ? (PRO.pro ? `(${list.length})` : `(${list.length} of ${FREE_SAVE_LIMIT})`) : "";
   $("#saved-hint").textContent = PRO.pro
-    ? "Saved in this browser only for now. Pro cloud saves are on the way."
+    ? "Saved in this browser only. Sign in with a Pro account to save builds to your account."
     : `Saved in this browser only. Free keeps ${FREE_SAVE_LIMIT}; Pro (coming soon) will keep every build on every device.`;
   fill($("#saved"), ...(list.length ? list.map((s) => el("li", {},
     el("button", { type: "button", class: "link-btn", text: s.n, onclick: () => { state = deserialize(s); persistDraft(); renderAll(); } }),
     el("button", { type: "button", class: "rm", "aria-label": `Delete ${s.n}`, text: "×", onclick: () => { writeSaved(readSaved().filter((x) => x.n !== s.n)); renderSaved(); } })))
     : [el("li", { class: "hint", text: "Nothing saved yet." })]));
 }
+// ---------- Pro: account and cloud saves ----------
+async function refreshCloud() {
+  try { CLOUD = await listCloudBuilds(); } catch (err) { CLOUD = CLOUD || []; toast(err.message); }
+}
+async function saveToCloud() {
+  const name = state.name || "Untitled build";
+  const same = (CLOUD || []).find((b) => b.name === name);
+  try {
+    await putCloudBuild(same ? same.id : newBuildId(), name, serialize(state));
+    await refreshCloud();
+    renderSaved(); toast(`Saved "${name}" to your account`);
+  } catch (err) { toast(err.message); }
+}
+async function copyLocalToCloud() {
+  const local = readSaved();
+  const names = new Set((CLOUD || []).map((b) => b.name)); // skip names already in the account
+  let n = 0;
+  try {
+    for (const b of local) {
+      if (names.has(b.n)) continue;
+      await putCloudBuild(newBuildId(), b.n, b);
+      n++;
+    }
+  } catch (err) { toast(err.message); }
+  await refreshCloud();
+  renderSaved();
+  toast(n ? `Copied ${n} build${n === 1 ? "" : "s"} to your account. They're still in this browser too.` : "Those builds are already in your account.");
+}
+function renderCloudSaved() {
+  const list = CLOUD || [];
+  $("#saved-count").textContent = list.length ? `(${list.length})` : "";
+  const inCloud = new Set(list.map((b) => b.name));
+  const local = readSaved().filter((b) => !inCloud.has(b.n));
+  $("#saved-hint").textContent = "Saved to your account, so they show up on any device where you sign in.";
+  fill($("#saved"),
+    ...(list.length ? list.map((b) => el("li", {},
+      el("button", { type: "button", class: "link-btn", text: b.name, onclick: () => { state = deserialize(b.data || {}); persistDraft(); renderAll(); } }),
+      el("button", { type: "button", class: "rm", "aria-label": `Delete ${b.name}`, text: "×", onclick: async () => {
+        try { await deleteCloudBuild(b.id); CLOUD = CLOUD.filter((x) => x.id !== b.id); renderSaved(); } catch (err) { toast(err.message); }
+      } })))
+      : [el("li", { class: "hint", text: "Nothing saved to your account yet." })]),
+    local.length ? el("li", {}, el("button", { type: "button", class: "link-btn", onclick: copyLocalToCloud,
+      text: `Copy ${local.length} build${local.length === 1 ? "" : "s"} saved in this browser to your account` })) : null);
+}
+
+function renderAccount() {
+  const box = $("#account");
+  if (!box) return;
+  if (PRO.signedIn) {
+    fill(box,
+      el("span", { class: "account-email", text: PRO.email }),
+      PRO.cloud ? el("span", { class: "pro-tag", text: "Pro" }) : null,
+      el("button", { type: "button", class: "link-btn", text: "Sign out", onclick: async () => {
+        try { await signOut(); } catch {}
+        PRO = await proStatus({ refresh: true }); CLOUD = null; renderAll(); toast("Signed out");
+      } }));
+  } else {
+    fill(box, el("button", { type: "button", class: "btn", text: "Sign in", onclick: openSignIn }));
+  }
+}
+
+let signinEmail = "";
+function signinError(msg) {
+  const p = $("#signin-error");
+  p.textContent = msg || ""; p.hidden = !msg;
+}
+function openSignIn() {
+  signinError("");
+  $("#signin-email-form").hidden = false;
+  $("#signin-code-form").hidden = true;
+  $("#signin-dialog").showModal();
+  $("#signin-email").focus();
+}
+function wireSignIn() {
+  $("#signin-close").addEventListener("click", () => $("#signin-dialog").close());
+  $("#signin-back").addEventListener("click", openSignIn);
+  $("#signin-email-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = e.submitter; if (btn) btn.disabled = true;
+    signinError("");
+    signinEmail = $("#signin-email").value.trim();
+    try {
+      await startSignIn(signinEmail);
+      $("#signin-sent").textContent = `We sent a code to ${signinEmail}. It works for 15 minutes. Check spam if it isn't there in a minute.`;
+      $("#signin-email-form").hidden = true;
+      $("#signin-code-form").hidden = false;
+      $("#signin-code").value = "";
+      $("#signin-code").focus();
+    } catch (err) { signinError(err.message); }
+    if (btn) btn.disabled = false;
+  });
+  $("#signin-code-form").addEventListener("submit", async (e) => {
+    e.preventDefault();
+    const btn = e.submitter; if (btn) btn.disabled = true;
+    signinError("");
+    try {
+      await verifySignIn(signinEmail, $("#signin-code").value);
+      PRO = await proStatus({ refresh: true });
+      if (PRO.cloud) await refreshCloud();
+      $("#signin-dialog").close();
+      renderAll();
+      toast(PRO.cloud ? "Signed in. Your builds now save to your account." : "Signed in. Pro isn't open yet, so saves stay in this browser for now.");
+    } catch (err) { signinError(err.message); }
+    if (btn) btn.disabled = false;
+  });
+}
+
 function b64urlEncode(str) {
   return btoa(String.fromCharCode(...new TextEncoder().encode(str))).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, "");
 }
@@ -1189,6 +1301,7 @@ async function boot() {
   // Affiliate links are optional: the bench works the same if this file is missing.
   try { const a = await fetch("/data/amazon-links.json"); if (a.ok) AMAZON = (await a.json()).links || {}; } catch {}
   PRO = await proStatus();
+  if (PRO.cloud) await refreshCloud();
   buildIndex();
   if (!loadFromHash()) {
     try { const d = localStorage.getItem(DRAFT_KEY); if (d) state = deserialize(JSON.parse(d)); } catch {}
@@ -1200,6 +1313,7 @@ async function boot() {
   $("#btn-save").addEventListener("click", saveBuild);
   $("#btn-share").addEventListener("click", shareLink);
   $("#btn-card").addEventListener("click", openRecipeCard);
+  wireSignIn();
   $("#card-close").addEventListener("click", () => $("#card-dialog").close());
   window.addEventListener("afterprint", () => document.body.classList.remove("printing-card"));
   $("#btn-clear").addEventListener("click", () => {

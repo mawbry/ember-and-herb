@@ -11,8 +11,9 @@ It runs on Cloudflare Workers as static assets. All the maths happens in the bro
 ```sh
 cd app
 npm install
+echo 'PRO_EMAILS="you@example.com"' > .dev.vars   # optional: be Pro locally
 npm run data      # rebuild public/data/bench.json from ../data (after build/build.py)
-npm run dev       # http://localhost:8787
+npm run dev       # http://localhost:8787 (local D1; sign-in emails are written to .wrangler/tmp/email instead of sent)
 npm run deploy    # needs `npx wrangler login` to a Cloudflare account first
 ```
 
@@ -50,9 +51,13 @@ Congruence/contrast/synergy labels and the flavor chord were removed from the be
 
 ## Pro tools
 
-Free/Pro is decided: facts and readings free, workshop tools Pro at $3 a month or $20 a year, no trial. Two Pro tools are built; accounts and cloud saves come next.
+Free/Pro is decided: facts and readings free, workshop tools Pro at $3 a month or $20 a year, no trial. The first three Pro tools are built: account with cloud saves, batch scaler, recipe card. Billing (Zylvie) isn't wired in yet.
 
-- **The Pro gate** is `public/pro.js`. Every Pro check goes through `proStatus()`. With no billing yet, the live site answers "not Pro" and Cloudflare preview links and localhost answer "Pro preview", so the tools can be tried before launch. When the account Worker exists, setting `API_READY` makes it ask `/api/me`. The scaler and card run in the browser, so this gate can be got around; cloud saves will be checked on the server.
+- **Account Worker** (`src/worker.js`): answers `/api/*` only; every other path is the static site. Sign-in is by a 6-digit code emailed from signin@flavorarchitect.com (Cloudflare Email Service, on the account's Workers Paid plan). Codes last 15 minutes, allow 5 wrong tries, and one can be sent per minute, 5 an hour per address. Sessions are a 30-day HttpOnly cookie; the database stores only hashes of codes and session tokens. Anyone can sign in; only Pro accounts can use cloud saves.
+- **Database**: D1 `flavor-architect` (binding `DB`). The Worker creates its tables on first use; `migrations/0001_accounts.sql` has the same schema. Tables: users (with `pro_until`, which billing will set), login_codes, sessions, builds.
+- **Who is Pro**: decided on the server from `users.pro_until` or the `PRO_EMAILS` secret (comma-separated emails, set in the Worker's dashboard settings, for the owner and testers). Preview builds share the live database.
+- **The Pro gate** in the browser is `public/pro.js`. `proStatus()` asks `/api/me`. Cloudflare preview links and localhost also unlock the scaler and card ("Pro preview") so they can be tried. The scaler and card run in the browser, so their gate can be got around; cloud saves are checked again on the server.
+- **Cloud saves**: when a Pro account is signed in, Save writes to the account (a build with the same name is updated), and the Saved builds list shows the account's builds. Builds saved in the browser before signing in can be copied up with one click; they stay in the browser too.
 - **Batch scaler** (card under Kindred recipes): type a batch size in grams, kilograms, ounces or pounds and get each ingredient's weight from its share of the parts. Metric batches read in grams, imperial in ounces. Builds loaded from a classic's spoon amounts get a warning that their parts are volume. Weights only: no yield, shelf-life, pH or safety output.
 - **Recipe card** ("Recipe card" button): a printable card of the build with parts, share, weights if a batch size is set, the rough heat estimate if there's a pepper, the maker's notes and every credit (the classic it started from, each ingredient's PepperScale or SPICEography page and cited sources). "Save as PDF" in the print window makes the PDF. No Amazon links, prices or popularity figures, and no yield, shelf-life, pH or safety fields.
 - **Free save cap:** Free keeps 10 builds in this browser. Saving over a build with the same name always works, and the cap never deletes anything already saved.
@@ -61,5 +66,4 @@ Free/Pro is decided: facts and readings free, workshop tools Pro at $3 a month o
 ## What it doesn't do
 
 - No food-safety, shelf-life, pH or canning guidance. The footer points users to a process authority.
-- No billing yet, so nobody can buy Pro. The home page's Pro button is a disabled placeholder.
-- No accounts or server-side saving yet.
+- No billing yet, so nobody can buy Pro. The home page's Pro button is a disabled placeholder. Zylvie will set `users.pro_until` once it's wired in.

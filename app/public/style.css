@@ -285,3 +285,11 @@ a.brand:hover h1 { color: var(--ember-deep); }
   @page { margin: 16mm; }
 }
 .scaler-in select { width: auto; }
+
+/* ---------- Account ---------- */
+.account { display: flex; align-items: center; gap: 10px; padding-bottom: 14px; margin-left: auto; font-size: 14px; color: var(--ink-2); }
+.account-email { max-width: 22ch; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.signin-dialog { width: min(420px, calc(100vw - 32px)); }
+.signin-dialog form { display: grid; gap: 8px; }
+.signin-dialog input { font: 16px var(--sans); padding: 8px 10px; border: 1px solid var(--line); border-radius: 8px; background: var(--paper); color: var(--ink); }
+.signin-dialog .btn { justify-self: start; }

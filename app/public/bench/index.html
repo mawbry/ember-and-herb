@@ -24,6 +24,7 @@
           <p class="tagline">The flavor bench <span class="proto">prototype</span></p>
         </div>
       </a>
+      <div class="account" id="account"></div>
       <nav class="formats" role="tablist" aria-label="What are you making?" id="formats"></nav>
     </div>
   </header>
@@ -136,6 +137,26 @@
       <button type="button" class="rm" id="card-close" aria-label="Close recipe card">×</button>
     </div>
     <div id="card-dialog-body"></div>
+  </dialog>
+  <dialog id="signin-dialog" class="card-dialog signin-dialog" aria-labelledby="signin-h">
+    <div class="card-dialog-head">
+      <h2 id="signin-h">Sign in</h2>
+      <button type="button" class="rm" id="signin-close" aria-label="Close sign-in">×</button>
+    </div>
+    <form id="signin-email-form">
+      <p class="hint">We'll email you a 6-digit code. No password needed.</p>
+      <label for="signin-email" class="label">Email</label>
+      <input id="signin-email" type="email" autocomplete="email" required maxlength="254">
+      <button type="submit" class="btn btn-ember">Email me a code</button>
+    </form>
+    <form id="signin-code-form" hidden>
+      <p class="hint" id="signin-sent"></p>
+      <label for="signin-code" class="label">Code</label>
+      <input id="signin-code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,7}" maxlength="7" required>
+      <button type="submit" class="btn btn-ember">Sign in</button>
+      <button type="button" class="link-btn" id="signin-back">Use a different email</button>
+    </form>
+    <p class="warn-line" id="signin-error" role="alert" hidden></p>
   </dialog>
   <div id="print-card" class="print-card" aria-hidden="true"></div>
 
