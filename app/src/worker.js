@@ -7,13 +7,20 @@
 //   DB     D1 database "flavor-architect"
 //   EMAIL  Cloudflare Email Service, sending from flavorarchitect.com
 //   ASSETS the static site
-// Optional secret:
-//   PRO_EMAILS  comma-separated emails that get Pro without billing (owner and testers)
+// Secrets (set in the Cloudflare dashboard, never in this repo):
+//   PRO_EMAILS              comma-separated emails that get Pro without billing (owner and testers)
+//   ZYLVIE_WEBHOOK_SECRETS  comma-separated signing secrets, one per Zylvie workflow
+//                           (new subscription, subscription cancellation)
+//   ZYLVIE_API_KEY          optional; lets the daily check ask Zylvie for each subscription's status
+// Optional variable:
+//   ZYLVIE_PRODUCT_IDS      comma-separated Zylvie product ids that count as Pro. If unset, every
+//                           subscription product in the Flavor Architect store counts.
 // Preview builds use their own database and set PREVIEW_ALL_PRO, so every signed-in
 // account is Pro there for testing.
 //
-// Pro is decided here, on the server, from users.pro_until (billing will set it once
-// Zylvie is wired in) or PRO_EMAILS. Cloud saves refuse anyone who isn't Pro.
+// Pro is decided here, on the server: an active Zylvie subscription for the account's
+// email (kept up to date by Zylvie's webhooks and a daily status check), users.pro_until,
+// or PRO_EMAILS. Cloud saves refuse anyone who isn't Pro.
 
 const SESSION_COOKIE = "fa_session";
 const SESSION_DAYS = 30;
@@ -32,6 +39,8 @@ const SCHEMA = [
   `CREATE INDEX IF NOT EXISTS sessions_user ON sessions(user_id)`,
   `CREATE TABLE IF NOT EXISTS builds (id TEXT PRIMARY KEY, user_id TEXT NOT NULL, name TEXT NOT NULL, data TEXT NOT NULL, created_at TEXT NOT NULL, updated_at TEXT NOT NULL)`,
   `CREATE INDEX IF NOT EXISTS builds_user ON builds(user_id, updated_at)`,
+  `CREATE TABLE IF NOT EXISTS subscriptions (id TEXT PRIMARY KEY, email TEXT NOT NULL, product_id TEXT, status TEXT NOT NULL, interval TEXT, cancel_at TEXT, canceled_at TEXT, created_at TEXT, updated_at TEXT NOT NULL)`,
+  `CREATE INDEX IF NOT EXISTS subscriptions_email ON subscriptions(email)`,
 ];
 let schemaReady = null;
 function ensureSchema(env) {
@@ -40,6 +49,11 @@ function ensureSchema(env) {
 }
 
 export default {
+  // Daily: ask Zylvie for the status of every subscription that still counts as Pro,
+  // so failed payments and anything a webhook missed are caught.
+  async scheduled(event, env, ctx) {
+    ctx.waitUntil(ensureSchema(env).then(() => refreshSubscriptions(env)).catch((e) => console.error("refresh failed", e)));
+  },
   async fetch(request, env) {
     const url = new URL(request.url);
     if (!url.pathname.startsWith("/api/")) return env.ASSETS.fetch(request);
@@ -64,8 +78,9 @@ async function api(request, env, url) {
   if (pathname === "/api/me" && method === "GET") {
     const user = await currentUser(request, env);
     if (!user) return json({ signedIn: false, pro: false });
-    return json({ signedIn: true, email: user.email, pro: isPro(user, env) });
+    return json({ signedIn: true, email: user.email, pro: await isPro(user, env) });
   }
+  if (pathname === "/api/zylvie/webhook" && method === "POST") return zylvieWebhook(request, env);
   if (pathname === "/api/auth/start" && method === "POST") return startSignIn(request, env);
   if (pathname === "/api/auth/verify" && method === "POST") return verifySignIn(request, env, url);
   if (pathname === "/api/auth/logout" && method === "POST") {
@@ -77,7 +92,7 @@ async function api(request, env, url) {
   if (pathname === "/api/builds" || pathname.startsWith("/api/builds/")) {
     const user = await currentUser(request, env);
     if (!user) return json({ error: "Sign in first." }, 401);
-    if (!isPro(user, env)) return json({ error: "Cloud saves are part of Pro." }, 403);
+    if (!(await isPro(user, env))) return json({ error: "Cloud saves are part of Pro." }, 403);
     const id = pathname.slice("/api/builds/".length);
     if (pathname === "/api/builds" && method === "GET") return listBuilds(user, env);
     if (id && method === "PUT") return putBuild(request, user, env, id);
@@ -154,7 +169,7 @@ async function verifySignIn(request, env, url) {
     env.DB.prepare("INSERT INTO sessions (token_hash, user_id, expires_at, created_at) VALUES (?, ?, ?, ?)")
       .bind(await sha256(token), user.id, now + maxAge * 1000, now),
   ]);
-  return json({ signedIn: true, email: user.email, pro: isPro(user, env) }, 200, { "set-cookie": sessionCookie(token, maxAge, url) });
+  return json({ signedIn: true, email: user.email, pro: await isPro(user, env) }, 200, { "set-cookie": sessionCookie(token, maxAge, url) });
 }
 
 async function currentUser(request, env) {
@@ -164,11 +179,107 @@ async function currentUser(request, env) {
     .bind(await sha256(token), Date.now()).first();
 }
 
-function isPro(user, env) {
+async function isPro(user, env) {
   if (env.PREVIEW_ALL_PRO === "1") return true; // preview builds only (separate database)
   if (user.pro_until && Date.parse(user.pro_until) > Date.now()) return true;
-  const grants = String(env.PRO_EMAILS || "").split(",").map((s) => s.trim().toLowerCase()).filter(Boolean);
-  return grants.includes(user.email);
+  if (list(env.PRO_EMAILS).map((s) => s.toLowerCase()).includes(user.email)) return true;
+  const { results } = await env.DB.prepare("SELECT status, cancel_at FROM subscriptions WHERE email = ?").bind(user.email).all();
+  return results.some(subscriptionCounts);
+}
+
+// ---------- Zylvie billing ----------
+// Stripe statuses that still count as paid: active, trialing (we offer no trial, but harmless),
+// and past_due (Stripe is still retrying the card). A cancelled subscription keeps Pro until
+// cancel_at, the end of the period already paid for.
+const LIVE_STATUSES = new Set(["active", "trialing", "past_due"]);
+function subscriptionCounts(row) {
+  if (!LIVE_STATUSES.has(row.status)) return false;
+  return !row.cancel_at || Date.parse(row.cancel_at) > Date.now();
+}
+
+async function zylvieWebhook(request, env) {
+  const raw = await request.text();
+  if (raw.length > 64 * 1024) return json({ error: "Too large" }, 413);
+  const sig = (request.headers.get("zylvie-signature") || "").trim().toLowerCase();
+  // Zylvie pings the URL when a workflow is saved and won't save it unless it gets a 200.
+  // An unsigned request, or any request before the secrets are set, is answered 200 and
+  // changes nothing.
+  if (!sig) return json({ ok: true, ignored: "unsigned" });
+  const secrets = list(env.ZYLVIE_WEBHOOK_SECRETS);
+  if (!secrets.length) return json({ ok: true, ignored: "not configured" });
+  const body = safeParse(raw);
+  if (!body || !sig || !(await signatureMatches(raw, body, sig, secrets))) return json({ error: "Bad signature" }, 401);
+
+  const d = body.data || {};
+  if ((body.event !== "subscription" && body.event !== "cancel") || !d.subscription_id) return json({ ok: true, ignored: true });
+  const productIds = list(env.ZYLVIE_PRODUCT_IDS);
+  if (productIds.length && !(d.product && productIds.includes(d.product.id))) return json({ ok: true, ignored: true });
+  const email = normEmail(d.buyer && d.buyer.email);
+  if (!email) return json({ error: "No buyer email" }, 400);
+  // A cancel event can say status "active" while carrying cancel_at; subscriptionCounts() handles that.
+  await upsertSubscription(env, {
+    id: String(d.subscription_id), email, product_id: d.product && d.product.id ? String(d.product.id) : null,
+    status: String(d.status || (body.event === "cancel" ? "canceled" : "active")), interval: d.interval || null,
+    cancel_at: d.cancel_at || null, canceled_at: d.canceled_at || null, created_at: d.created_at || null,
+  });
+  return json({ ok: true });
+}
+
+// Zylvie signs with HMAC-SHA1 (hex) over the JSON body. Its examples hash either the raw body
+// or the body re-serialized, so both are accepted.
+async function signatureMatches(raw, body, sig, secrets) {
+  const candidates = [raw, JSON.stringify(body), pythonJson(body)];
+  for (const secret of secrets) {
+    const key = await crypto.subtle.importKey("raw", new TextEncoder().encode(secret), { name: "HMAC", hash: "SHA-1" }, false, ["sign"]);
+    for (const text of candidates) {
+      const mac = await crypto.subtle.sign("HMAC", key, new TextEncoder().encode(text));
+      const hex = [...new Uint8Array(mac)].map((x) => x.toString(16).padStart(2, "0")).join("");
+      if (timingSafeEqual(hex, sig)) return true;
+    }
+  }
+  return false;
+}
+// json.dumps() with Python's default separators and ASCII escaping, in case Zylvie signs that form.
+function pythonJson(v) {
+  if (v === null) return "null";
+  if (Array.isArray(v)) return `[${v.map(pythonJson).join(", ")}]`;
+  if (typeof v === "object") return `{${Object.entries(v).map(([k, x]) => `${pyStr(k)}: ${pythonJson(x)}`).join(", ")}}`;
+  if (typeof v === "string") return pyStr(v);
+  return JSON.stringify(v);
+}
+function pyStr(s) {
+  return JSON.stringify(s).replace(/[\u007f-\uffff]/g, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`);
+}
+
+async function upsertSubscription(env, s) {
+  await env.DB.prepare(`INSERT INTO subscriptions (id, email, product_id, status, interval, cancel_at, canceled_at, created_at, updated_at)
+      VALUES (?1, ?2, ?3, ?4, ?5, ?6, ?7, ?8, ?9)
+      ON CONFLICT(id) DO UPDATE SET email = ?2, product_id = COALESCE(?3, product_id), status = ?4, interval = COALESCE(?5, interval),
+        cancel_at = ?6, canceled_at = ?7, created_at = COALESCE(?8, created_at), updated_at = ?9`)
+    .bind(s.id, s.email, s.product_id, s.status, s.interval, s.cancel_at, s.canceled_at, s.created_at, new Date().toISOString()).run();
+}
+
+async function refreshSubscriptions(env) {
+  if (!env.ZYLVIE_API_KEY) return;
+  const { results } = await env.DB.prepare("SELECT id, email, status, cancel_at FROM subscriptions").all();
+  const emails = [...new Set(results.filter(subscriptionCounts).map((r) => r.email))].slice(0, 500);
+  const known = new Set(results.map((r) => r.id));
+  for (const email of emails) {
+    const res = await fetch(`https://api.zylvie.com/subscriptions/verify?email=${encodeURIComponent(email)}`, {
+      headers: { authorization: `Bearer ${env.ZYLVIE_API_KEY}`, accept: "application/json" },
+    });
+    if (!res.ok) { console.error("zylvie verify", res.status, email); continue; }
+    const subs = await res.json().catch(() => null);
+    if (!Array.isArray(subs)) continue;
+    for (const z of subs) {
+      if (!z || !z.subscription_id || !known.has(String(z.subscription_id))) continue; // only update subscriptions we already track
+      await upsertSubscription(env, {
+        id: String(z.subscription_id), email, product_id: null, status: String(z.status || "active"), interval: z.interval || null,
+        cancel_at: z.cancel_at || null, canceled_at: z.canceled_at || null, created_at: z.created_at || null,
+      });
+    }
+    await new Promise((r) => setTimeout(r, 600)); // stay well under Zylvie's 120 requests a minute
+  }
 }
 
 // ---------- cloud saves ----------
@@ -206,6 +317,7 @@ async function readJson(request) {
   const text = await request.text();
   return text.length > 4096 ? null : safeParse(text);
 }
+function list(v) { return String(v || "").split(",").map((s) => s.trim()).filter(Boolean); }
 function safeParse(s) { try { return JSON.parse(s); } catch { return null; } }
 function sameOrigin(request, url) {
   const origin = request.headers.get("origin");

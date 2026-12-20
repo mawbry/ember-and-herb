@@ -22,7 +22,9 @@
   "send_email": [
     { "name": "EMAIL" }
   ],
-  // Keep variables and secrets set in the dashboard (PRO_EMAILS) when deploying.
+  // Daily Zylvie subscription check (07:17 UTC). Needs the ZYLVIE_API_KEY secret; does nothing without it.
+  "triggers": { "crons": ["17 7 * * *"] },
+  // Keep variables and secrets set in the dashboard (PRO_EMAILS, ZYLVIE_*) when deploying.
   "keep_vars": true,
   "observability": { "enabled": true },
   // Cloudflare builds a preview for each branch and pull request. Previews don't

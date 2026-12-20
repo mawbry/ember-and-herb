@@ -33,3 +33,15 @@ CREATE TABLE IF NOT EXISTS builds (
   updated_at TEXT NOT NULL
 );
 CREATE INDEX IF NOT EXISTS builds_user ON builds(user_id, updated_at);
+CREATE TABLE IF NOT EXISTS subscriptions (
+  id TEXT PRIMARY KEY,       -- Zylvie/Stripe subscription id
+  email TEXT NOT NULL,       -- buyer email; matched to users.email
+  product_id TEXT,
+  status TEXT NOT NULL,      -- Stripe status: active, trialing, past_due, canceled, unpaid, ...
+  interval TEXT,
+  cancel_at TEXT,            -- when a cancelled subscription ends
+  canceled_at TEXT,
+  created_at TEXT,
+  updated_at TEXT NOT NULL
+);
+CREATE INDEX IF NOT EXISTS subscriptions_email ON subscriptions(email);
