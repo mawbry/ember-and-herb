@@ -50,7 +50,9 @@ for c in claims:
     check(not EXCLUDE_MEASURE.search(c["label"]), f"excluded measure imported: {c['label']}")
     check(c["kind"] not in ("limit", "nutrient"), f"limit/nutrient imported: {c['label']}")
     if c["is_headline"]:
-        check(c["subject"].startswith("capsicum/") and "#" not in c["subject"], f"headline on non-pepper {c['subject']}")
+        # Bottled hot sauces (BASE_SHU in build.py) may carry a PepperScale SHU headline.
+        base_heat = c["measure"] == "shu" and c["scope"] == "bottled sauce, PepperScale range"
+        check((c["subject"].startswith("capsicum/") and "#" not in c["subject"]) or base_heat, f"headline on non-pepper {c['subject']}")
 
 # Flavor layers
 for w in load("flavor_words"):
@@ -85,7 +87,8 @@ for w in load("flavor_words"):
 for s in load("flavor_scores"):
     check(s["subject"] not in base_ids, f"base has a 0-10 score: {s['subject']}")
 for c in claims:
-    check(c["subject"] not in base_ids, f"base has a claim: {c['subject']}")
+    check(c["subject"] not in base_ids or (c["measure"] == "shu" and c["scope"] == "bottled sauce, PepperScale range"),
+          f"base has a claim: {c['subject']}")
 bases_dir = os.path.join(HERE, "sources", "bases")
 if os.path.isdir(bases_dir):
     for fn in os.listdir(bases_dir):

@@ -11,7 +11,8 @@ Rules (Matt, 17 Dec 2026):
 
 - Sourced words only. Every word has a short verbatim quote and a source in
   `_sources.yaml`, and maps to the 15 directions through the same dictionary
-  as every other ingredient. No 0-10 scores, no SHU.
+  as every other ingredient. No 0-10 scores, and no SHU except a PepperScale range for a
+  bottled hot sauce (BASE_SHU in build.py; sriracha since 1 Jan 2027).
 - Sources must allow paid use: owned, CC BY, US public domain, or facts only
   (one short attributed quote). FooDB, FlavorDB2 and Open Food Facts are out.
 - No pH, acidity, shelf-life, preserving, canning or other safety notes.

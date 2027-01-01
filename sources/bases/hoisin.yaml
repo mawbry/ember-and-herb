@@ -1,0 +1,28 @@
+id: sauce/hoisin
+name: Hoisin sauce
+aliases:
+- hoisin
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: hoisin-sauce
+neutral: false
+words:
+- word: sweet
+  quote: Hoisin sauce is sweet with strong salty and umami notes
+  source: sp-hoisin-sauce
+- word: salty
+  quote: Hoisin sauce is sweet with strong salty and umami notes
+  source: sp-hoisin-sauce
+- word: umami
+  quote: Hoisin sauce is sweet with strong salty and umami notes
+  source: sp-hoisin-sauce
+- word: cinnamon
+  quote: a more complex and spicy flavor profile that includes notes from spices like cinnamon and star anise
+  source: sp-teriyaki-vs-hoisin
+- word: star anise
+  quote: a more complex and spicy flavor profile that includes notes from spices like cinnamon and star anise
+  source: sp-teriyaki-vs-hoisin
+held:
+- note: >-
+    The showdown page says hoisin may have a mild heat from chili peppers, but
+    there's no sourced SHU figure, so the bench counts it as adding no heat.

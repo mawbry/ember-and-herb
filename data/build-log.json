@@ -211,6 +211,10 @@
    "note": "The page calls gochujang spicy and lists sweet rice as an ingredient, but doesn't describe its taste as sweet, so Sweet isn't recorded. \"Spicy\" is chile heat, which the bench reads from SHU only."
   },
   {
+   "subject": "sauce/hoisin",
+   "note": "The showdown page says hoisin may have a mild heat from chili peppers, but there's no sourced SHU figure, so the bench counts it as adding no heat."
+  },
+  {
    "subject": "acid/lemon-juice",
    "direction": "Bright",
    "reason": "No source I opened calls lemon juice citrusy or bright in so many words (same gap as lime juice)."
@@ -219,6 +223,10 @@
    "subject": "acid/lime-juice",
    "direction": "Bright",
    "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
+  },
+  {
+   "subject": "sauce/oyster-sauce",
+   "note": "\"Rich\" in \"a rich savory flavor\" describes the savory taste, not creaminess, so Rich isn't recorded. \"Sweeter\" is only relative to soy sauce, so Sweet comes from \"caramelized\" alone."
   },
   {
    "subject": "liquid/pickle-brine",
@@ -239,6 +247,10 @@
    "note": "Source is the California raisin trade board, so it speaks for California raisins."
   },
   {
+   "subject": "spirit/red-wine",
+   "note": "General notes only: wine changes with the grape (Matt, 1 Jan 2027). Wine Folly's list also has floral, herbaceous, pepper/spice, baking spice and leathery traits. Those show up in some reds and not others, so only the fruit, earthiness and astringency are recorded."
+  },
+  {
    "subject": "allium/shallot",
    "direction": "Bitter",
    "source": "illinois-onions",
@@ -246,8 +258,16 @@
    "reason": "Bitter only describes overcooked shallots, a cooking fault, so it isn't counted (the same call as carrot's stress bitterness)."
   },
   {
+   "subject": "sauce/teriyaki",
+   "note": "The showdown page calls teriyaki \"usually somewhat acidic\". Left out for now because it's the only sour note and reads as a claim about acid content, which the bench keeps away from."
+  },
+  {
+   "subject": "sauce/teriyaki",
+   "note": "Garlic's \"pungent earthiness\" applies only to versions made with garlic, so it isn't recorded."
+  },
+  {
    "subject": "spirit/white-wine",
-   "note": "Wine Folly's 'mineral' is left out because the word list would read it as Salty. No Sour word yet."
+   "note": "General notes only: wine changes with the grape (Matt, 1 Jan 2027). Wine Folly's list also has tropical fruit, honey, creaminess, minerality, bitterness, herbaceous and floral groups, which vary by wine, so only citrus and stone fruit are recorded. 'Mineral' is also left out because the word list would read it as Salty."
   }
  ]
 }

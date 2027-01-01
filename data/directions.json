@@ -97,7 +97,7 @@
    ]
   },
   {
-   "pattern": "(bitter|astringent|medicinal|medical|harsh|tannic)",
+   "pattern": "(bitter|astring|medicinal|medical|harsh|tannic|tannin)",
    "directions": [
     "Bitter"
    ]

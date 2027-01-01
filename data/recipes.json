@@ -89,6 +89,18 @@
   ]
  },
  {
+  "name": "Aji Amarillo Sauce",
+  "url": "https://pepperscale.com/aji-amarillo-sauce/",
+  "ids": [
+   "capsicum/aji-amarillo",
+   "fat/mayonnaise",
+   "fat/sour-cream",
+   "sauce/ketchup",
+   "allium/scallion",
+   "acid/lime-juice"
+  ]
+ },
+ {
   "name": "Ajvar Sauce",
   "url": "https://pepperscale.com/ajvar-sauce/",
   "ids": [
@@ -108,9 +120,9 @@
    "seed/cumin",
    "peppercorn/black-pepper",
    "allium/garlic",
-   "savory/olive",
-   "fat/butter",
    "oil/extra-virgin-olive-oil",
+   "acid/lemon-juice",
+   "fat/butter",
    "capsicum/bell-pepper"
   ]
  },
@@ -124,7 +136,7 @@
    "allium/garlic",
    "root/ginger",
    "seed/cumin",
-   "herb/cilantro",
+   "seed/coriander",
    "root/turmeric",
    "seed/fenugreek",
    "peppercorn/black-pepper",
@@ -155,12 +167,25 @@
   ]
  },
  {
+  "name": "Ancho Aioli",
+  "url": "https://pepperscale.com/ancho-aioli/",
+  "ids": [
+   "fat/mayonnaise",
+   "acid/lime-juice",
+   "capsicum/ancho-pepper",
+   "herb/cilantro",
+   "allium/garlic",
+   "seed/cumin"
+  ]
+ },
+ {
   "name": "Ancho BBQ Sauce",
   "url": "https://pepperscale.com/ancho-bbq-sauce/",
   "ids": [
    "capsicum/ancho-pepper",
    "allium/onion",
    "allium/garlic",
+   "spirit/red-wine",
    "sauce/ketchup",
    "paste/tomato-paste",
    "acid/cider-vinegar",
@@ -236,6 +261,7 @@
    "herb/cilantro",
    "spice/cinnamon",
    "seed/cumin",
+   "seed/coriander",
    "root/turmeric",
    "seed/poppy-seeds",
    "fat/coconut-milk",
@@ -255,12 +281,25 @@
   ]
  },
  {
+  "name": "Asian Beef Stew",
+  "url": "https://pepperscale.com/asian-beef-stew/",
+  "ids": [
+   "allium/onion",
+   "vegetable/celery",
+   "vegetable/carrot",
+   "fruit/orange",
+   "sauce/soy-sauce",
+   "sauce/hoisin"
+  ]
+ },
+ {
   "name": "Aztec Hot Chocolate (With Smoky Chipotle)",
   "url": "https://pepperscale.com/aztec-hot-chocolate/",
   "ids": [
    "other/coffee",
    "spice/cinnamon",
-   "capsicum/chipotle-powder"
+   "capsicum/chipotle-powder",
+   "chocolate/dark-chocolate"
   ]
  },
  {
@@ -300,6 +339,20 @@
   ]
  },
  {
+  "name": "Baharat Spice Blend",
+  "url": "https://pepperscale.com/baharat-spice-blend/",
+  "ids": [
+   "capsicum/paprika",
+   "peppercorn/black-pepper",
+   "seed/cumin",
+   "spice/nutmeg",
+   "seed/coriander",
+   "spice/cinnamon",
+   "spice/cloves",
+   "spice/cardamom"
+  ]
+ },
+ {
   "name": "Baked Eggs In Avocado",
   "url": "https://pepperscale.com/baked-eggs-in-avocado/",
   "ids": [
@@ -330,6 +383,20 @@
    "allium/garlic",
    "allium/onion",
    "acid/distilled-vinegar"
+  ]
+ },
+ {
+  "name": "Basic Jalapeño Relish",
+  "url": "https://pepperscale.com/jalapeno-relish/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "vegetable/tomato",
+   "allium/garlic",
+   "allium/onion",
+   "herb/cilantro",
+   "acid/cider-vinegar",
+   "sweetener/cane-sugar",
+   "seed/cumin"
   ]
  },
  {
@@ -366,6 +433,7 @@
    "vegetable/tomato",
    "sweetener/brown-sugar",
    "capsicum/paprika",
+   "seed/cumin",
    "sauce/soy-sauce",
    "other/coffee",
    "peppercorn/black-pepper",
@@ -433,6 +501,23 @@
    "allium/red-onion",
    "acid/lime-juice",
    "herb/cilantro"
+  ]
+ },
+ {
+  "name": "Berbere Spice Mix",
+  "url": "https://pepperscale.com/berbere-spice-mix/",
+  "ids": [
+   "capsicum/paprika",
+   "root/ginger",
+   "spice/cardamom",
+   "root/turmeric",
+   "seed/coriander",
+   "seed/fenugreek",
+   "spice/cinnamon",
+   "spice/nutmeg",
+   "spice/allspice",
+   "spice/cloves",
+   "peppercorn/black-pepper"
   ]
  },
  {
@@ -506,7 +591,7 @@
    "nut/almond",
    "spice/allspice",
    "seed/cumin",
-   "herb/cilantro",
+   "seed/coriander",
    "root/turmeric",
    "spice/cloves",
    "paste/tamarind-paste",
@@ -525,7 +610,7 @@
    "allium/onion",
    "allium/garlic",
    "root/ginger",
-   "herb/cilantro",
+   "seed/coriander",
    "peppercorn/black-pepper",
    "seed/cumin",
    "spice/cinnamon",
@@ -535,7 +620,9 @@
    "herb/bay-leaves",
    "herb/parsley",
    "allium/chives",
-   "oil/extra-virgin-olive-oil"
+   "oil/extra-virgin-olive-oil",
+   "vegetable/tomato",
+   "vegetable/cucumber"
   ]
  },
  {
@@ -545,7 +632,8 @@
    "oil/extra-virgin-olive-oil",
    "seed/black-mustard-seeds",
    "root/turmeric",
-   "capsicum/cayenne-pepper"
+   "capsicum/cayenne-pepper",
+   "herb/cilantro"
   ]
  },
  {
@@ -617,6 +705,19 @@
   ]
  },
  {
+  "name": "Cajun Bloody Mary",
+  "url": "https://pepperscale.com/cajun-bloody-mary/",
+  "ids": [
+   "vegetable/tomato",
+   "root/horseradish",
+   "peppercorn/black-pepper",
+   "capsicum/cayenne-pepper",
+   "capsicum/tabasco-pepper",
+   "sauce/worcestershire-sauce",
+   "acid/lime-juice"
+  ]
+ },
+ {
   "name": "Cajun Crab Mushrooms",
   "url": "https://pepperscale.com/cajun-crab-mushrooms/",
   "ids": [
@@ -643,6 +744,15 @@
    "allium/onion-powder",
    "capsicum/red-pepper-flakes",
    "sweetener/cane-sugar"
+  ]
+ },
+ {
+  "name": "Cajun Meatballs",
+  "url": "https://pepperscale.com/cajun-meatballs/",
+  "ids": [
+   "allium/onion",
+   "sauce/worcestershire-sauce",
+   "capsicum/cayenne-pepper"
   ]
  },
  {
@@ -673,6 +783,19 @@
    "capsicum/cayenne-pepper",
    "allium/garlic-powder",
    "capsicum/red-pepper-flakes"
+  ]
+ },
+ {
+  "name": "Cajun Seasoning Recipe",
+  "url": "https://pepperscale.com/cajun-seasoning-recipe/",
+  "ids": [
+   "capsicum/paprika",
+   "allium/garlic-powder",
+   "capsicum/cayenne-pepper",
+   "herb/oregano",
+   "herb/thyme",
+   "peppercorn/black-pepper",
+   "allium/onion-powder"
   ]
  },
  {
@@ -740,6 +863,45 @@
   ]
  },
  {
+  "name": "Cascabel Sauce",
+  "url": "https://pepperscale.com/cascabel-sauce/",
+  "ids": [
+   "capsicum/cascabel-pepper",
+   "vegetable/tomato",
+   "allium/garlic",
+   "herb/cilantro"
+  ]
+ },
+ {
+  "name": "Cayenne Lemonade",
+  "url": "https://pepperscale.com/cayenne-lemonade/",
+  "ids": [
+   "acid/lemon-juice",
+   "sweetener/maple-syrup",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Cayenne Pepper Smoothie",
+  "url": "https://pepperscale.com/cayenne-pepper-smoothie/",
+  "ids": [
+   "fruit/orange",
+   "fruit/pear",
+   "sweetener/honey",
+   "acid/lemon-juice",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Cayenne Pepper Tea With Ginger",
+  "url": "https://pepperscale.com/cayenne-pepper-tea/",
+  "ids": [
+   "root/ginger",
+   "acid/lemon-juice",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
   "name": "Cayenne Spiced Pumpkin Pie",
   "url": "https://pepperscale.com/cayenne-spiced-pumpkin-pie/",
   "ids": [
@@ -801,7 +963,7 @@
   ]
  },
  {
-  "name": "Cheese Stuffed Cherry Peppers",
+  "name": "Cheese-Stuffed Cherry Peppers",
   "url": "https://pepperscale.com/cheese-stuffed-cherry-peppers/",
   "ids": [
    "capsicum/goat-pepper",
@@ -836,6 +998,14 @@
    "oil/extra-virgin-olive-oil",
    "allium/onion-powder",
    "capsicum/chipotle-powder"
+  ]
+ },
+ {
+  "name": "Cherry Hoisin Sauce",
+  "url": "https://pepperscale.com/cherry-hoisin-sauce/",
+  "ids": [
+   "fruit/black-cherry",
+   "sauce/hoisin"
   ]
  },
  {
@@ -899,12 +1069,12 @@
    "allium/onion",
    "spice/cardamom",
    "spice/cinnamon",
-   "herb/cilantro",
    "spice/cloves",
    "vegetable/tomato",
    "paste/crushed-tomato",
    "sweetener/brown-sugar",
-   "fat/butter"
+   "fat/butter",
+   "herb/cilantro"
   ]
  },
  {
@@ -924,6 +1094,15 @@
    "fat/sour-cream",
    "fat/avocado",
    "herb/cilantro"
+  ]
+ },
+ {
+  "name": "Chile De Àrbol Salsa",
+  "url": "https://pepperscale.com/chile-de-arbol-salsa/",
+  "ids": [
+   "vegetable/tomato",
+   "allium/garlic",
+   "herb/oregano"
   ]
  },
  {
@@ -997,15 +1176,6 @@
   ]
  },
  {
-  "name": "Chili Chestnut Soup",
-  "url": "https://pepperscale.com/spicy-chestnut-soup/",
-  "ids": [
-   "oil/extra-virgin-olive-oil",
-   "allium/onion",
-   "peppercorn/black-pepper"
-  ]
- },
- {
   "name": "Chili Chestnut Stuffing With Sausage",
   "url": "https://pepperscale.com/chili-chestnut-stuffing/",
   "ids": [
@@ -1045,7 +1215,9 @@
   "name": "Chili Couscous Stuffed Peppers",
   "url": "https://pepperscale.com/chili-couscous-stuffed-peppers/",
   "ids": [
+   "capsicum/jalapeno-peppers",
    "capsicum/paprika",
+   "peppercorn/black-pepper",
    "capsicum/bell-pepper"
   ]
  },
@@ -1111,7 +1283,8 @@
    "sweetener/cane-sugar",
    "allium/scallion",
    "sauce/soy-sauce",
-   "oil/toasted-sesame-oil"
+   "oil/toasted-sesame-oil",
+   "peppercorn/white-peppercorns"
   ]
  },
  {
@@ -1159,7 +1332,8 @@
    "allium/garlic",
    "capsicum/chipotle-powder",
    "peppercorn/black-pepper",
-   "capsicum/cayenne-pepper"
+   "capsicum/cayenne-pepper",
+   "spirit/red-wine"
   ]
  },
  {
@@ -1339,6 +1513,17 @@
   ]
  },
  {
+  "name": "Chipotle Lime Vinaigrette",
+  "url": "https://pepperscale.com/chipotle-lime-vinaigrette/",
+  "ids": [
+   "oil/extra-virgin-olive-oil",
+   "herb/cilantro",
+   "sweetener/honey",
+   "seed/cumin",
+   "allium/garlic"
+  ]
+ },
+ {
   "name": "Chipotle Maple Syrup",
   "url": "https://pepperscale.com/chipotle-maple-syrup/",
   "ids": [
@@ -1512,6 +1697,19 @@
   ]
  },
  {
+  "name": "Cilantro Jalapeño Hummus",
+  "url": "https://pepperscale.com/cilantro-jalapeno-hummus/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "allium/garlic",
+   "fat/yogurt",
+   "paste/tahini",
+   "acid/lime-juice",
+   "oil/extra-virgin-olive-oil",
+   "herb/cilantro"
+  ]
+ },
+ {
   "name": "Cilantro Jalapeño Pesto",
   "url": "https://pepperscale.com/cilantro-jalapeno-pesto/",
   "ids": [
@@ -1644,6 +1842,14 @@
   ]
  },
  {
+  "name": "Cucumber Jalapeño Martini",
+  "url": "https://pepperscale.com/cucumber-jalapeno-martini/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "vegetable/cucumber"
+  ]
+ },
+ {
   "name": "Curried Carrot Soup",
   "url": "https://pepperscale.com/curried-carrot-soup/",
   "ids": [
@@ -1689,6 +1895,7 @@
    "allium/onion",
    "herb/cilantro",
    "seed/cumin",
+   "seed/coriander",
    "root/turmeric"
   ]
  },
@@ -1777,6 +1984,20 @@
   ]
  },
  {
+  "name": "Extra Spicy Gingerbread Cookies",
+  "url": "https://pepperscale.com/spicy-gingerbread-cookies/",
+  "ids": [
+   "sweetener/molasses",
+   "sweetener/brown-sugar",
+   "fat/butter",
+   "spice/allspice",
+   "root/ginger",
+   "spice/cinnamon",
+   "capsicum/cayenne-pepper",
+   "spice/cloves"
+  ]
+ },
+ {
   "name": "Extra Spicy Roasted Chickpeas",
   "url": "https://pepperscale.com/extra-spicy-roasted-chickpeas/",
   "ids": [
@@ -1800,6 +2021,7 @@
   "name": "Extra-Hot Hellfire Noodles",
   "url": "https://pepperscale.com/extra-hot-hellfire-noodles/",
   "ids": [
+   "oil/toasted-sesame-oil",
    "allium/garlic",
    "root/ginger",
    "capsicum/jalapeno-peppers",
@@ -1808,7 +2030,9 @@
    "vegetable/carrot",
    "vegetable/mushroom",
    "capsicum/cayenne-pepper",
-   "acid/lime-juice"
+   "sauce/fish-sauce",
+   "acid/lime-juice",
+   "sauce/sriracha"
   ]
  },
  {
@@ -1881,10 +2105,10 @@
    "herb/oregano",
    "sweetener/brown-sugar",
    "peppercorn/black-pepper",
+   "oil/extra-virgin-olive-oil",
+   "fat/butter",
    "savory/capers",
    "savory/olive",
-   "fat/butter",
-   "oil/extra-virgin-olive-oil",
    "fat/yogurt",
    "capsicum/cayenne-pepper",
    "acid/lime-juice",
@@ -1965,13 +2189,33 @@
   ]
  },
  {
+  "name": "Fiery Sriracha Butter",
+  "url": "https://pepperscale.com/sriracha-butter/",
+  "ids": [
+   "sauce/sriracha",
+   "fat/butter",
+   "acid/lime-juice",
+   "sweetener/cane-sugar",
+   "capsicum/cayenne-pepper#powder"
+  ]
+ },
+ {
   "name": "Fiery Sriracha Deviled Eggs",
   "url": "https://pepperscale.com/sriracha-deviled-eggs/",
   "ids": [
+   "sauce/sriracha",
    "acid/lime-juice",
    "fat/mayonnaise",
    "allium/scallion",
    "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Fiery Sriracha Fries",
+  "url": "https://pepperscale.com/sriracha-fries/",
+  "ids": [
+   "sauce/sriracha",
+   "oil/extra-virgin-olive-oil"
   ]
  },
  {
@@ -2037,6 +2281,14 @@
    "allium/onion-powder",
    "seed/cumin",
    "herb/parsley"
+  ]
+ },
+ {
+  "name": "Ghost Pepper Oil",
+  "url": "https://pepperscale.com/ghost-pepper-oil/",
+  "ids": [
+   "capsicum/ghost-pepper",
+   "oil/extra-virgin-olive-oil"
   ]
  },
  {
@@ -2137,6 +2389,34 @@
   ]
  },
  {
+  "name": "Grilled Old Bay Salmon",
+  "url": "https://pepperscale.com/grilled-old-bay-salmon/",
+  "ids": [
+   "allium/garlic-powder",
+   "peppercorn/black-pepper"
+  ]
+ },
+ {
+  "name": "Guajillo Salsa",
+  "url": "https://pepperscale.com/guajillo-salsa/",
+  "ids": [
+   "capsicum/guajillo-pepper",
+   "vegetable/tomatillo",
+   "allium/garlic",
+   "allium/onion"
+  ]
+ },
+ {
+  "name": "Habanero Aioli",
+  "url": "https://pepperscale.com/habanero-aioli/",
+  "ids": [
+   "capsicum/habanero-pepper",
+   "allium/garlic",
+   "oil/extra-virgin-olive-oil",
+   "acid/lemon-juice"
+  ]
+ },
+ {
   "name": "Habanero BBQ Sauce",
   "url": "https://pepperscale.com/habanero-bbq-sauce/",
   "ids": [
@@ -2172,6 +2452,20 @@
    "allium/garlic",
    "fat/butter",
    "sweetener/cane-sugar"
+  ]
+ },
+ {
+  "name": "Habanero Guacamole",
+  "url": "https://pepperscale.com/habanero-guacamole/",
+  "ids": [
+   "fat/avocado",
+   "capsicum/habanero-pepper",
+   "allium/red-onion",
+   "vegetable/tomato",
+   "allium/garlic",
+   "acid/lime-juice",
+   "herb/cilantro",
+   "capsicum/cayenne-pepper"
   ]
  },
  {
@@ -2252,6 +2546,15 @@
   ]
  },
  {
+  "name": "Habanero Ranch Sauce",
+  "url": "https://pepperscale.com/habanero-ranch-sauce/",
+  "ids": [
+   "capsicum/habanero-pepper",
+   "allium/garlic-powder",
+   "allium/onion-powder"
+  ]
+ },
+ {
   "name": "Habanero Relish",
   "url": "https://pepperscale.com/habanero-relish/",
   "ids": [
@@ -2261,6 +2564,18 @@
    "allium/garlic",
    "sweetener/cane-sugar",
    "acid/cider-vinegar"
+  ]
+ },
+ {
+  "name": "Habanero Salsa Verde",
+  "url": "https://pepperscale.com/habanero-salsa-verde/",
+  "ids": [
+   "vegetable/tomatillo",
+   "capsicum/habanero-pepper",
+   "allium/onion",
+   "herb/cilantro",
+   "acid/lime-juice",
+   "sweetener/cane-sugar"
   ]
  },
  {
@@ -2313,6 +2628,7 @@
    "fruit/apricot",
    "nut/almond",
    "spice/cinnamon",
+   "acid/lemon-juice",
    "capsicum/jalapeno-peppers",
    "allium/red-onion"
   ]
@@ -2339,6 +2655,15 @@
    "seed/cumin",
    "seed/coriander",
    "acid/lemon-juice"
+  ]
+ },
+ {
+  "name": "Harissa Yogurt",
+  "url": "https://pepperscale.com/harissa-yogurt/",
+  "ids": [
+   "fat/yogurt",
+   "acid/lemon-juice",
+   "peppercorn/black-pepper"
   ]
  },
  {
@@ -2398,9 +2723,11 @@
   "name": "Hoisin BBQ Sauce",
   "url": "https://pepperscale.com/hoisin-bbq-sauce/",
   "ids": [
+   "sauce/hoisin",
    "sauce/ketchup",
    "acid/rice-vinegar",
-   "sauce/soy-sauce"
+   "sauce/soy-sauce",
+   "sauce/sriracha"
   ]
  },
  {
@@ -2408,10 +2735,25 @@
   "url": "https://pepperscale.com/hoisin-peanut-sauce/",
   "ids": [
    "paste/peanut-butter",
+   "sauce/hoisin",
    "fat/coconut-milk",
    "allium/garlic",
    "acid/rice-vinegar",
+   "sauce/sriracha",
    "oil/toasted-sesame-oil"
+  ]
+ },
+ {
+  "name": "Homemade Adobo Seasoning",
+  "url": "https://pepperscale.com/homemade-adobo-seasoning/",
+  "ids": [
+   "capsicum/paprika",
+   "peppercorn/black-pepper",
+   "allium/onion-powder",
+   "herb/oregano",
+   "seed/cumin",
+   "capsicum/chipotle-powder",
+   "allium/garlic-powder"
   ]
  },
  {
@@ -2458,6 +2800,33 @@
   ]
  },
  {
+  "name": "Homemade Chili Oil",
+  "url": "https://pepperscale.com/homemade-chili-oil/",
+  "ids": [
+   "capsicum/gochugaru",
+   "seed/sesame-seeds",
+   "spice/star-anise",
+   "spice/cinnamon",
+   "herb/bay-leaves"
+  ]
+ },
+ {
+  "name": "Homemade Creole Seasoning",
+  "url": "https://pepperscale.com/homemade-creole-seasoning/",
+  "ids": [
+   "capsicum/paprika",
+   "capsicum/cayenne-pepper",
+   "herb/basil",
+   "allium/garlic-powder",
+   "allium/onion-powder",
+   "herb/oregano",
+   "herb/thyme",
+   "peppercorn/black-pepper",
+   "peppercorn/white-peppercorns",
+   "seed/celery-seeds"
+  ]
+ },
+ {
   "name": "Homemade Fajita Seasoning",
   "url": "https://pepperscale.com/homemade-fajita-seasoning/",
   "ids": [
@@ -2476,6 +2845,17 @@
    "paste/miso",
    "sweetener/brown-sugar",
    "acid/rice-vinegar"
+  ]
+ },
+ {
+  "name": "Homemade Habanero Mustard",
+  "url": "https://pepperscale.com/homemade-habanero-mustard/",
+  "ids": [
+   "capsicum/habanero-pepper",
+   "seed/yellow-mustard-seeds",
+   "seed/brown-mustard-seeds",
+   "spirit/white-wine",
+   "acid/white-wine-vinegar"
   ]
  },
  {
@@ -2498,7 +2878,46 @@
    "sweetener/molasses",
    "allium/garlic",
    "paste/peanut-butter",
+   "sauce/sriracha",
    "acid/rice-vinegar"
+  ]
+ },
+ {
+  "name": "Homemade Hot Honey",
+  "url": "https://pepperscale.com/hot-honey/",
+  "ids": [
+   "sweetener/honey",
+   "acid/cider-vinegar"
+  ]
+ },
+ {
+  "name": "Homemade Jamaican Jerk Sauce",
+  "url": "https://pepperscale.com/homemade-jamaican-jerk-sauce/",
+  "ids": [
+   "capsicum/scotch-bonnet-pepper",
+   "allium/garlic",
+   "allium/scallion",
+   "spice/allspice",
+   "sweetener/brown-sugar",
+   "herb/thyme",
+   "sauce/soy-sauce",
+   "spice/cinnamon",
+   "spice/nutmeg"
+  ]
+ },
+ {
+  "name": "Homemade Jerk Seasoning",
+  "url": "https://pepperscale.com/homemade-jerk-seasoning/",
+  "ids": [
+   "sweetener/brown-sugar",
+   "spice/allspice",
+   "capsicum/cayenne-pepper",
+   "peppercorn/black-pepper",
+   "herb/thyme",
+   "spice/cinnamon",
+   "seed/cumin",
+   "root/ginger",
+   "spice/cloves"
   ]
  },
  {
@@ -2560,6 +2979,21 @@
   ]
  },
  {
+  "name": "Homemade Peri-Peri Sauce",
+  "url": "https://pepperscale.com/peri-peri-sauce/",
+  "ids": [
+   "capsicum/bell-pepper",
+   "allium/red-onion",
+   "allium/garlic",
+   "oil/extra-virgin-olive-oil",
+   "acid/lemon-juice",
+   "acid/red-wine-vinegar",
+   "capsicum/paprika",
+   "herb/oregano",
+   "herb/bay-leaves"
+  ]
+ },
+ {
   "name": "Homemade Ras El Hanout",
   "url": "https://pepperscale.com/ras-el-hanout-spice/",
   "ids": [
@@ -2595,12 +3029,46 @@
   ]
  },
  {
+  "name": "Homemade Salsa Macha",
+  "url": "https://pepperscale.com/homemade-salsa-macha/",
+  "ids": [
+   "capsicum/guajillo-pepper",
+   "allium/garlic",
+   "seed/sesame-seeds",
+   "acid/cider-vinegar",
+   "sweetener/brown-sugar"
+  ]
+ },
+ {
   "name": "Homemade Sriracha",
   "url": "https://pepperscale.com/homemade-sriracha/",
   "ids": [
    "allium/garlic",
    "sweetener/brown-sugar",
    "acid/distilled-vinegar"
+  ]
+ },
+ {
+  "name": "Homemade Taco Seasoning Mix",
+  "url": "https://pepperscale.com/homemade-taco-seasoning/",
+  "ids": [
+   "seed/cumin",
+   "peppercorn/black-pepper",
+   "capsicum/paprika",
+   "allium/onion-powder",
+   "allium/garlic-powder",
+   "capsicum/red-pepper-flakes",
+   "herb/oregano"
+  ]
+ },
+ {
+  "name": "Homemade Thai Chili Sauce",
+  "url": "https://pepperscale.com/homemade-thai-chili-sauce/",
+  "ids": [
+   "capsicum/thai-peppers",
+   "allium/garlic",
+   "acid/rice-vinegar",
+   "sweetener/cane-sugar"
   ]
  },
  {
@@ -2681,6 +3149,7 @@
   "url": "https://pepperscale.com/honey-sriracha-glaze/",
   "ids": [
    "sweetener/honey",
+   "sauce/sriracha",
    "sweetener/brown-sugar",
    "allium/garlic",
    "capsicum/cayenne-pepper"
@@ -2695,6 +3164,7 @@
    "herb/oregano",
    "oil/extra-virgin-olive-oil",
    "sweetener/honey",
+   "sauce/sriracha",
    "acid/lime-juice"
   ]
  },
@@ -2704,6 +3174,7 @@
   "ids": [
    "seed/coriander",
    "allium/garlic-powder",
+   "sauce/sriracha",
    "fat/butter",
    "sweetener/honey",
    "acid/lime-juice",
@@ -2738,6 +3209,15 @@
    "vegetable/tomato",
    "acid/lemon-juice",
    "fat/yogurt"
+  ]
+ },
+ {
+  "name": "Hot Pepper Vinegar",
+  "url": "https://pepperscale.com/hot-pepper-vinegar/",
+  "ids": [
+   "capsicum/serrano-peppers",
+   "acid/cider-vinegar",
+   "acid/distilled-vinegar"
   ]
  },
  {
@@ -2843,18 +3323,9 @@
    "sweetener/palm-sugar",
    "sauce/fish-sauce",
    "sauce/soy-sauce",
+   "spice/cardamom",
    "spice/star-anise",
    "spice/cinnamon"
-  ]
- },
- {
-  "name": "Jalapeno and Cheese Chip Dip",
-  "url": "https://pepperscale.com/jalapeno-and-cheese-chip-dip/",
-  "ids": [
-   "fat/sour-cream",
-   "fat/mayonnaise",
-   "capsicum/jalapeno-peppers",
-   "acid/lemon-juice"
   ]
  },
  {
@@ -2865,16 +3336,6 @@
    "allium/garlic",
    "fat/mayonnaise",
    "capsicum/paprika"
-  ]
- },
- {
-  "name": "Jalapeno Corn Casserole",
-  "url": "https://pepperscale.com/jalapeno-corn-casserole/",
-  "ids": [
-   "vegetable/corn",
-   "capsicum/jalapeno-peppers",
-   "fat/sour-cream",
-   "fat/butter"
   ]
  },
  {
@@ -2889,19 +3350,31 @@
   ]
  },
  {
-  "name": "Jalapeño and BlackBerry Slush Drink",
+  "name": "Jalapeño and Blackberry Slush Drink",
   "url": "https://pepperscale.com/jalapeno-and-blackberry-slush-drink/",
   "ids": [
    "sweetener/cane-sugar",
+   "capsicum/jalapeno-peppers",
    "acid/lemon-juice"
   ]
  },
  {
-  "name": "Jalapeño And Lemon Popcicles",
+  "name": "Jalapeño and Cheese Chip Dip",
+  "url": "https://pepperscale.com/jalapeno-and-cheese-chip-dip/",
+  "ids": [
+   "fat/sour-cream",
+   "fat/mayonnaise",
+   "capsicum/jalapeno-peppers",
+   "acid/lemon-juice"
+  ]
+ },
+ {
+  "name": "Jalapeño And Lemon Popsicles",
   "url": "https://pepperscale.com/jalapeno-and-lemon-popsicles/",
   "ids": [
    "acid/lemon-juice",
-   "sweetener/cane-sugar"
+   "sweetener/cane-sugar",
+   "capsicum/jalapeno-peppers"
   ]
  },
  {
@@ -2923,6 +3396,7 @@
   "ids": [
    "fat/butter",
    "peppercorn/black-pepper",
+   "sauce/sriracha",
    "capsicum/jalapeno-peppers"
   ]
  },
@@ -2996,6 +3470,16 @@
   ]
  },
  {
+  "name": "Jalapeño Corn Casserole",
+  "url": "https://pepperscale.com/jalapeno-corn-casserole/",
+  "ids": [
+   "vegetable/corn",
+   "capsicum/jalapeno-peppers",
+   "fat/sour-cream",
+   "fat/butter"
+  ]
+ },
+ {
   "name": "Jalapeño Corn Fritters",
   "url": "https://pepperscale.com/jalapeno-corn-fritters/",
   "ids": [
@@ -3029,6 +3513,16 @@
   ]
  },
  {
+  "name": "Jalapeño Cranberry Sauce",
+  "url": "https://pepperscale.com/jalapeno-cranberry-sauce/",
+  "ids": [
+   "fruit/cranberry",
+   "capsicum/jalapeno-peppers",
+   "sweetener/cane-sugar",
+   "spice/allspice"
+  ]
+ },
+ {
   "name": "Jalapeño Creamed Corn",
   "url": "https://pepperscale.com/jalapeno-creamed-corn/",
   "ids": [
@@ -3044,7 +3538,8 @@
    "capsicum/jalapeno-peppers",
    "allium/garlic",
    "sweetener/honey",
-   "capsicum/cayenne-pepper"
+   "capsicum/cayenne-pepper",
+   "peppercorn/black-pepper"
   ]
  },
  {
@@ -3056,6 +3551,25 @@
    "fruit/apple",
    "capsicum/jalapeno-peppers",
    "vegetable/cucumber"
+  ]
+ },
+ {
+  "name": "Jalapeño Honey Sauce",
+  "url": "https://pepperscale.com/jalapeno-honey-sauce/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "sweetener/honey",
+   "allium/garlic"
+  ]
+ },
+ {
+  "name": "Jalapeño Hushpuppies",
+  "url": "https://pepperscale.com/jalapeno-hushpuppies/",
+  "ids": [
+   "sweetener/cane-sugar",
+   "vegetable/corn",
+   "allium/onion",
+   "capsicum/jalapeno-peppers"
   ]
  },
  {
@@ -3086,6 +3600,16 @@
    "sweetener/cane-sugar",
    "capsicum/jalapeno-peppers",
    "acid/lemon-juice"
+  ]
+ },
+ {
+  "name": "Jalapeño Lemonade",
+  "url": "https://pepperscale.com/jalapeno-lemonade/",
+  "ids": [
+   "acid/lemon-juice",
+   "capsicum/jalapeno-peppers",
+   "sweetener/cane-sugar",
+   "spice/cinnamon"
   ]
  },
  {
@@ -3120,6 +3644,28 @@
    "allium/red-onion",
    "acid/lime-juice",
    "herb/cilantro"
+  ]
+ },
+ {
+  "name": "Jalapeño Mashed Potatoes",
+  "url": "https://pepperscale.com/jalapeno-mashed-potatoes/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "fat/butter",
+   "sweetener/cane-sugar",
+   "fat/sour-cream",
+   "peppercorn/black-pepper",
+   "allium/chives"
+  ]
+ },
+ {
+  "name": "Jalapeño Pesto",
+  "url": "https://pepperscale.com/jalapeno-pesto/",
+  "ids": [
+   "allium/garlic",
+   "nut/walnut",
+   "herb/basil",
+   "oil/extra-virgin-olive-oil"
   ]
  },
  {
@@ -3215,7 +3761,8 @@
    "allium/onion",
    "vegetable/celery",
    "allium/scallion",
-   "fat/butter"
+   "fat/butter",
+   "capsicum/paprika"
   ]
  },
  {
@@ -3236,6 +3783,18 @@
   ]
  },
  {
+  "name": "Jamaican Jerk Wings",
+  "url": "https://pepperscale.com/jamaican-jerk-wings/",
+  "ids": [
+   "acid/cider-vinegar",
+   "fruit/orange",
+   "acid/lime-juice",
+   "oil/extra-virgin-olive-oil",
+   "sauce/soy-sauce",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
   "name": "Japanese Quinoa Soup Bowl",
   "url": "https://pepperscale.com/japanese-quinoa-soup-bowls/",
   "ids": [
@@ -3246,6 +3805,7 @@
    "sauce/fish-sauce",
    "sauce/soy-sauce",
    "acid/lemon-juice",
+   "sauce/sriracha",
    "root/ginger",
    "herb/cilantro"
   ]
@@ -3354,6 +3914,7 @@
    "vegetable/tomato",
    "herb/bay-leaves",
    "spice/cardamom",
+   "seed/coriander",
    "root/turmeric",
    "spice/cinnamon",
    "peppercorn/black-pepper",
@@ -3554,6 +4115,20 @@
   ]
  },
  {
+  "name": "Mango Habanero Wings",
+  "url": "https://pepperscale.com/mango-habanero-wings/",
+  "ids": [
+   "acid/lemon-juice",
+   "capsicum/habanero-pepper",
+   "fruit/mango",
+   "allium/garlic",
+   "fruit/apple",
+   "allium/onion",
+   "sweetener/brown-sugar",
+   "root/ginger"
+  ]
+ },
+ {
   "name": "Mango Pico de Gallo",
   "url": "https://pepperscale.com/mango-pico-de-gallo/",
   "ids": [
@@ -3579,6 +4154,14 @@
   ]
  },
  {
+  "name": "Maple Sriracha Sauce",
+  "url": "https://pepperscale.com/maple-sriracha-sauce/",
+  "ids": [
+   "sauce/sriracha",
+   "sweetener/maple-syrup"
+  ]
+ },
+ {
   "name": "Messy Mexican Burger",
   "url": "https://pepperscale.com/messy-mexican-burger/",
   "ids": [
@@ -3599,6 +4182,18 @@
    "spice/vanilla",
    "spice/cinnamon",
    "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Mexican Chicken Salad",
+  "url": "https://pepperscale.com/mexican-chicken-salad/",
+  "ids": [
+   "vegetable/carrot",
+   "capsicum/jalapeno-peppers",
+   "vegetable/celery",
+   "vegetable/corn",
+   "fruit/apple",
+   "fat/mayonnaise"
   ]
  },
  {
@@ -3830,6 +4425,14 @@
   ]
  },
  {
+  "name": "Old Bay Peanuts",
+  "url": "https://pepperscale.com/old-bay-peanuts/",
+  "ids": [
+   "fat/butter",
+   "sauce/worcestershire-sauce"
+  ]
+ },
+ {
   "name": "Old Bay Pickles",
   "url": "https://pepperscale.com/old-bay-pickles/",
   "ids": [
@@ -3860,6 +4463,15 @@
   ]
  },
  {
+  "name": "Old Bay Tartar Sauce",
+  "url": "https://pepperscale.com/old-bay-tartar-sauce/",
+  "ids": [
+   "fat/mayonnaise",
+   "savory/capers",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
   "name": "Orange And Avocado Salsa",
   "url": "https://pepperscale.com/orange-and-avocado-salsa/",
   "ids": [
@@ -3881,6 +4493,15 @@
    "sweetener/brown-sugar",
    "capsicum/chipotle-powder",
    "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Orange Habanero Sauce",
+  "url": "https://pepperscale.com/orange-habanero-sauce/",
+  "ids": [
+   "fruit/orange",
+   "capsicum/habanero-pepper",
+   "sweetener/honey"
   ]
  },
  {
@@ -3934,18 +4555,19 @@
   "name": "Parihuela With Tiger’s Milk",
   "url": "https://pepperscale.com/parihuela-with-tigers-milk/",
   "ids": [
+   "capsicum/fish-pepper",
    "capsicum/cayenne-pepper",
    "acid/lime-juice",
    "root/ginger",
    "allium/garlic",
    "herb/cilantro",
-   "capsicum/fish-pepper",
    "capsicum/bell-pepper",
    "allium/red-onion",
    "vegetable/tomato",
    "herb/parsley",
    "oil/extra-virgin-olive-oil",
-   "peppercorn/black-pepper"
+   "peppercorn/black-pepper",
+   "seed/cumin"
   ]
  },
  {
@@ -3962,6 +4584,7 @@
    "capsicum/paprika",
    "peppercorn/black-pepper",
    "seed/cumin",
+   "seed/coriander",
    "root/ginger",
    "spice/allspice"
   ]
@@ -4071,6 +4694,16 @@
   ]
  },
  {
+  "name": "Pickled Cherry Peppers",
+  "url": "https://pepperscale.com/pickled-cherry-peppers/",
+  "ids": [
+   "acid/distilled-vinegar",
+   "sweetener/cane-sugar",
+   "allium/garlic",
+   "herb/bay-leaves"
+  ]
+ },
+ {
   "name": "Pickled Habaneros",
   "url": "https://pepperscale.com/pickled-habaneros/",
   "ids": [
@@ -4144,11 +4777,29 @@
   ]
  },
  {
+  "name": "Piquillo Pepper Sauce",
+  "url": "https://pepperscale.com/piquillo-pepper-sauce/",
+  "ids": [
+   "capsicum/piquillo-peppers",
+   "allium/garlic",
+   "oil/extra-virgin-olive-oil",
+   "capsicum/smoked-paprika"
+  ]
+ },
+ {
   "name": "Piri Piri Candied Bacon with Cheese",
   "url": "https://pepperscale.com/piri-piri-candied-bacon-with-cheese/",
   "ids": [
    "sweetener/brown-sugar",
    "peppercorn/black-pepper"
+  ]
+ },
+ {
+  "name": "Piri Piri Potato Wedge Platter",
+  "url": "https://pepperscale.com/piri-piri-potato-wedge-platter/",
+  "ids": [
+   "oil/extra-virgin-olive-oil",
+   "capsicum/jalapeno-peppers"
   ]
  },
  {
@@ -4161,6 +4812,18 @@
    "root/ginger",
    "allium/onion-powder",
    "allium/garlic-powder"
+  ]
+ },
+ {
+  "name": "Poblano Corn Chowder",
+  "url": "https://pepperscale.com/poblano-corn-chowder/",
+  "ids": [
+   "capsicum/poblano-peppers",
+   "vegetable/corn",
+   "allium/onion",
+   "oil/extra-virgin-olive-oil",
+   "fat/butter",
+   "peppercorn/black-pepper"
   ]
  },
  {
@@ -4196,6 +4859,14 @@
    "paste/tamarind-paste",
    "sweetener/palm-sugar",
    "fat/butter"
+  ]
+ },
+ {
+  "name": "Prairie Fire Shot: The Tequila Tabasco Mix",
+  "url": "https://pepperscale.com/prairie-fire-shot-tequila-tabasco/",
+  "ids": [
+   "spirit/tequila",
+   "capsicum/tabasco-pepper"
   ]
  },
  {
@@ -4302,6 +4973,20 @@
   ]
  },
  {
+  "name": "Raspberry Chipotle BBQ Sauce",
+  "url": "https://pepperscale.com/raspberry-chipotle-bbq-sauce/",
+  "ids": [
+   "fruit/raspberry",
+   "allium/red-onion",
+   "allium/garlic",
+   "vegetable/tomato",
+   "sweetener/brown-sugar",
+   "acid/cider-vinegar",
+   "oil/extra-virgin-olive-oil",
+   "capsicum/smoked-paprika"
+  ]
+ },
+ {
   "name": "Raspberry Scotch Bonnet Hot Sauce",
   "url": "https://pepperscale.com/raspberry-scotch-bonnet-hot-sauce/",
   "ids": [
@@ -4310,6 +4995,30 @@
    "acid/cider-vinegar",
    "acid/balsamic-vinegar",
    "sweetener/cane-sugar"
+  ]
+ },
+ {
+  "name": "Red Pepper Aioli",
+  "url": "https://pepperscale.com/red-pepper-aioli/",
+  "ids": [
+   "vegetable/roasted-red-pepper",
+   "fat/mayonnaise",
+   "allium/garlic",
+   "capsicum/red-pepper-flakes"
+  ]
+ },
+ {
+  "name": "Red Pepper Hummus",
+  "url": "https://pepperscale.com/red-pepper-hummus/",
+  "ids": [
+   "capsicum/bell-pepper",
+   "allium/garlic",
+   "paste/tahini",
+   "oil/extra-virgin-olive-oil",
+   "acid/lemon-juice",
+   "capsicum/smoked-paprika",
+   "seed/cumin",
+   "peppercorn/black-pepper"
   ]
  },
  {
@@ -4416,7 +5125,8 @@
    "fruit/plum",
    "allium/scallion",
    "acid/lime-juice",
-   "allium/garlic"
+   "allium/garlic",
+   "seed/coriander"
   ]
  },
  {
@@ -4551,11 +5261,38 @@
   ]
  },
  {
+  "name": "Simple Spicy Salsa Meatloaf",
+  "url": "https://pepperscale.com/salsa-meatloaf/",
+  "ids": [
+   "allium/onion",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Singapore Noodles",
+  "url": "https://pepperscale.com/singapore-noodles/",
+  "ids": [
+   "vegetable/mushroom",
+   "allium/scallion",
+   "capsicum/bell-pepper",
+   "allium/garlic",
+   "root/ginger",
+   "oil/toasted-sesame-oil",
+   "peppercorn/white-peppercorns",
+   "herb/cilantro",
+   "sauce/soy-sauce",
+   "peppercorn/black-pepper",
+   "fat/coconut-milk",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
   "name": "Sizzling Sriracha Meatballs",
   "url": "https://pepperscale.com/sriracha-meatballs/",
   "ids": [
    "allium/onion",
    "allium/garlic",
+   "sauce/sriracha",
    "root/ginger",
    "sauce/soy-sauce",
    "sweetener/honey",
@@ -4585,6 +5322,18 @@
   ]
  },
  {
+  "name": "Smoked Chili Powder",
+  "url": "https://pepperscale.com/smoked-chili-powder/",
+  "ids": [
+   "capsicum/ancho-pepper",
+   "seed/cumin",
+   "capsicum/smoked-paprika",
+   "allium/garlic-powder",
+   "herb/oregano",
+   "allium/onion-powder"
+  ]
+ },
+ {
   "name": "Smoked Haddock And Jalapeño Chowder",
   "url": "https://pepperscale.com/smoked-haddock-and-jalapeno-chowder/",
   "ids": [
@@ -4595,12 +5344,46 @@
   ]
  },
  {
+  "name": "Smoked Paprika Aioli",
+  "url": "https://pepperscale.com/smoked-paprika-aioli/",
+  "ids": [
+   "fat/mayonnaise",
+   "acid/lemon-juice",
+   "capsicum/smoked-paprika",
+   "allium/garlic"
+  ]
+ },
+ {
   "name": "Smoked Paprika Potato Chips",
   "url": "https://pepperscale.com/smoked-paprika-potato-chips/",
   "ids": [
    "oil/extra-virgin-olive-oil",
    "capsicum/smoked-paprika",
    "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Smokin' Hot Habanero Hamburger",
+  "url": "https://pepperscale.com/habanero-burger/",
+  "ids": [
+   "capsicum/habanero-pepper",
+   "allium/onion",
+   "allium/garlic",
+   "sauce/worcestershire-sauce",
+   "herb/oregano",
+   "capsicum/smoked-paprika",
+   "capsicum/jalapeno-peppers"
+  ]
+ },
+ {
+  "name": "Smoky And Spicy Baked Beans",
+  "url": "https://pepperscale.com/spicy-baked-beans/",
+  "ids": [
+   "allium/onion",
+   "sweetener/molasses",
+   "sweetener/brown-sugar",
+   "sauce/worcestershire-sauce",
+   "sauce/soy-sauce"
   ]
  },
  {
@@ -4626,6 +5409,18 @@
   ]
  },
  {
+  "name": "Smoky Sweet Chipotle Dry Rub",
+  "url": "https://pepperscale.com/chipotle-dry-rub/",
+  "ids": [
+   "capsicum/paprika",
+   "capsicum/chipotle-powder",
+   "sweetener/brown-sugar",
+   "peppercorn/black-pepper",
+   "allium/garlic-powder",
+   "allium/onion-powder"
+  ]
+ },
+ {
   "name": "Sopa Azteca (Mexican Tortilla Soup)",
   "url": "https://pepperscale.com/sopa-azteca-mexican-tortilla-soup/",
   "ids": [
@@ -4634,6 +5429,7 @@
    "allium/garlic",
    "allium/red-onion",
    "peppercorn/black-pepper",
+   "herb/oregano",
    "fat/avocado",
    "acid/lime-juice",
    "fat/sour-cream",
@@ -4651,6 +5447,15 @@
    "fat/avocado",
    "acid/lime-juice",
    "herb/cilantro"
+  ]
+ },
+ {
+  "name": "Spaghetti Chipotle",
+  "url": "https://pepperscale.com/spaghetti-chipotle/",
+  "ids": [
+   "allium/garlic",
+   "allium/onion",
+   "oil/extra-virgin-olive-oil"
   ]
  },
  {
@@ -4790,6 +5595,7 @@
   "ids": [
    "fruit/pear",
    "fruit/orange",
+   "spirit/red-wine",
    "sweetener/cane-sugar",
    "spice/cinnamon",
    "spice/allspice",
@@ -5077,6 +5883,48 @@
   ]
  },
  {
+  "name": "Spicy Beef Stew",
+  "url": "https://pepperscale.com/spicy-beef-stew/",
+  "ids": [
+   "vegetable/carrot",
+   "allium/garlic",
+   "allium/onion",
+   "herb/bay-leaves",
+   "capsicum/cayenne-pepper",
+   "capsicum/paprika",
+   "acid/lemon-juice",
+   "sauce/worcestershire-sauce",
+   "peppercorn/black-pepper",
+   "spice/cloves",
+   "sweetener/cane-sugar"
+  ]
+ },
+ {
+  "name": "Spicy Beef Taco Salad",
+  "url": "https://pepperscale.com/spicy-beef-taco-salad/",
+  "ids": [
+   "allium/onion",
+   "allium/garlic",
+   "capsicum/jalapeno-peppers",
+   "vegetable/cucumber",
+   "capsicum/bell-pepper",
+   "vegetable/tomato",
+   "fat/yogurt"
+  ]
+ },
+ {
+  "name": "Spicy Beef Tacos",
+  "url": "https://pepperscale.com/spicy-beef-tacos/",
+  "ids": [
+   "allium/garlic",
+   "seed/cumin",
+   "capsicum/cayenne-pepper",
+   "allium/onion",
+   "vegetable/tomato",
+   "fat/sour-cream"
+  ]
+ },
+ {
   "name": "Spicy Beer Cheese Dip",
   "url": "https://pepperscale.com/spicy-beer-cheese-dip/",
   "ids": [
@@ -5094,6 +5942,23 @@
    "allium/onion",
    "capsicum/serrano-peppers",
    "vegetable/black-beans"
+  ]
+ },
+ {
+  "name": "Spicy Black Bean Mushroom Chili",
+  "url": "https://pepperscale.com/black-bean-mushroom-chili/",
+  "ids": [
+   "vegetable/black-beans",
+   "vegetable/mushroom",
+   "vegetable/tomatillo",
+   "allium/onion",
+   "fat/sour-cream",
+   "herb/cilantro",
+   "paste/tomato-paste",
+   "oil/extra-virgin-olive-oil",
+   "seed/cumin",
+   "spice/cardamom",
+   "acid/lime-juice"
   ]
  },
  {
@@ -5157,6 +6022,7 @@
    "sauce/ketchup",
    "sweetener/molasses",
    "spirit/bourbon",
+   "sauce/sriracha",
    "sauce/worcestershire-sauce",
    "allium/garlic-powder",
    "allium/onion-powder"
@@ -5199,6 +6065,23 @@
   ]
  },
  {
+  "name": "Spicy Butternut Squash Soup",
+  "url": "https://pepperscale.com/spicy-butternut-squash-soup/",
+  "ids": [
+   "allium/onion",
+   "vegetable/carrot",
+   "vegetable/celery",
+   "allium/garlic",
+   "vegetable/butternut-squash",
+   "capsicum/jalapeno-peppers",
+   "oil/extra-virgin-olive-oil",
+   "seed/cumin",
+   "seed/coriander",
+   "acid/lemon-juice",
+   "peppercorn/black-pepper"
+  ]
+ },
+ {
   "name": "Spicy Cabbage Soup",
   "url": "https://pepperscale.com/spicy-cabbage-soup/",
   "ids": [
@@ -5208,6 +6091,27 @@
    "allium/garlic",
    "acid/lemon-juice",
    "seed/cumin",
+   "oil/extra-virgin-olive-oil"
+  ]
+ },
+ {
+  "name": "Spicy Caesar Cocktail",
+  "url": "https://pepperscale.com/spicy-caesar-cocktail/",
+  "ids": [
+   "capsicum/tabasco-pepper",
+   "sauce/worcestershire-sauce",
+   "peppercorn/black-pepper",
+   "vegetable/celery"
+  ]
+ },
+ {
+  "name": "Spicy Cajun Cream Sauce",
+  "url": "https://pepperscale.com/cajun-cream-sauce/",
+  "ids": [
+   "vegetable/tomato",
+   "allium/onion",
+   "allium/garlic",
+   "capsicum/cayenne-pepper",
    "oil/extra-virgin-olive-oil"
   ]
  },
@@ -5255,7 +6159,7 @@
    "capsicum/cayenne-pepper",
    "peppercorn/black-pepper",
    "capsicum/paprika",
-   "herb/cilantro",
+   "seed/coriander",
    "seed/cumin",
    "vegetable/black-beans",
    "acid/lime-juice"
@@ -5290,6 +6194,15 @@
   ]
  },
  {
+  "name": "Spicy Chestnut Soup",
+  "url": "https://pepperscale.com/spicy-chestnut-soup/",
+  "ids": [
+   "oil/extra-virgin-olive-oil",
+   "allium/onion",
+   "peppercorn/black-pepper"
+  ]
+ },
+ {
   "name": "Spicy Chicken Burrito Bowl",
   "url": "https://pepperscale.com/spicy-chicken-burrito-bowl/",
   "ids": [
@@ -5304,6 +6217,34 @@
    "oil/extra-virgin-olive-oil",
    "capsicum/paprika",
    "seed/cumin"
+  ]
+ },
+ {
+  "name": "Spicy Chicken Curry",
+  "url": "https://pepperscale.com/spicy-chicken-curry/",
+  "ids": [
+   "paste/crushed-tomato",
+   "allium/onion",
+   "fat/yogurt",
+   "allium/garlic",
+   "herb/cilantro",
+   "acid/lemon-juice",
+   "root/ginger",
+   "capsicum/cayenne-pepper",
+   "seed/cumin",
+   "root/turmeric",
+   "seed/coriander",
+   "peppercorn/black-pepper"
+  ]
+ },
+ {
+  "name": "Spicy Chicken Nachos",
+  "url": "https://pepperscale.com/spicy-chicken-nachos/",
+  "ids": [
+   "vegetable/black-beans",
+   "capsicum/bell-pepper",
+   "allium/scallion",
+   "fat/sour-cream"
   ]
  },
  {
@@ -5423,6 +6364,18 @@
   ]
  },
  {
+  "name": "Spicy Cocktail Sauce",
+  "url": "https://pepperscale.com/spicy-cocktail-sauce/",
+  "ids": [
+   "sauce/ketchup",
+   "root/horseradish",
+   "allium/garlic",
+   "acid/lemon-juice",
+   "capsicum/tabasco-pepper",
+   "sauce/worcestershire-sauce"
+  ]
+ },
+ {
   "name": "Spicy Collard Greens",
   "url": "https://pepperscale.com/spicy-collard-greens/",
   "ids": [
@@ -5453,6 +6406,8 @@
    "vegetable/carrot",
    "allium/onion",
    "vegetable/celery",
+   "spirit/red-wine",
+   "sauce/sriracha",
    "fat/butter"
   ]
  },
@@ -5526,6 +6481,19 @@
   ]
  },
  {
+  "name": "Spicy Cucumber Salad",
+  "url": "https://pepperscale.com/spicy-cucumber-salad/",
+  "ids": [
+   "vegetable/cucumber",
+   "allium/garlic",
+   "acid/rice-vinegar",
+   "sauce/soy-sauce",
+   "capsicum/red-pepper-flakes",
+   "sweetener/cane-sugar",
+   "oil/toasted-sesame-oil"
+  ]
+ },
+ {
   "name": "Spicy Curry Powder",
   "url": "https://pepperscale.com/spicy-curry-powder/",
   "ids": [
@@ -5585,11 +6553,23 @@
   ]
  },
  {
+  "name": "Spicy Fish Taco Sauce",
+  "url": "https://pepperscale.com/spicy-fish-taco-sauce/",
+  "ids": [
+   "fat/sour-cream",
+   "fat/mayonnaise",
+   "acid/lime-juice",
+   "sauce/sriracha",
+   "allium/garlic-powder"
+  ]
+ },
+ {
   "name": "Spicy French Onion Soup",
   "url": "https://pepperscale.com/spicy-french-onion-soup/",
   "ids": [
    "allium/onion",
    "fat/butter",
+   "spirit/red-wine",
    "capsicum/cayenne-pepper",
    "acid/lemon-juice",
    "herb/thyme",
@@ -5768,6 +6748,7 @@
   "url": "https://pepperscale.com/spicy-hawaiian-bbq-sauce/",
   "ids": [
    "fruit/pineapple",
+   "sauce/teriyaki",
    "sauce/ketchup",
    "allium/garlic",
    "sweetener/brown-sugar",
@@ -5798,11 +6779,29 @@
   ]
  },
  {
-  "name": "Spicy Honey (Homemade Hot Honey)",
-  "url": "https://pepperscale.com/spicy-honey/",
+  "name": "Spicy Homemade Chili Powder",
+  "url": "https://pepperscale.com/homemade-chili-powder/",
+  "ids": [
+   "capsicum/paprika",
+   "herb/oregano",
+   "seed/cumin",
+   "allium/garlic-powder",
+   "capsicum/cayenne-pepper",
+   "allium/onion-powder"
+  ]
+ },
+ {
+  "name": "Spicy Honey BBQ Sauce",
+  "url": "https://pepperscale.com/spicy-honey-bbq-sauce/",
   "ids": [
    "sweetener/honey",
-   "acid/cider-vinegar"
+   "sauce/ketchup",
+   "fat/butter",
+   "allium/garlic",
+   "sweetener/brown-sugar",
+   "allium/onion",
+   "sauce/soy-sauce",
+   "capsicum/cayenne-pepper"
   ]
  },
  {
@@ -5813,6 +6812,16 @@
    "sweetener/honey",
    "capsicum/cayenne-pepper",
    "capsicum/paprika"
+  ]
+ },
+ {
+  "name": "Spicy Hot Chocolate",
+  "url": "https://pepperscale.com/spicy-hot-chocolate/",
+  "ids": [
+   "spice/vanilla",
+   "capsicum/cayenne-pepper",
+   "spice/cinnamon",
+   "sweetener/cane-sugar"
   ]
  },
  {
@@ -5855,6 +6864,21 @@
   ]
  },
  {
+  "name": "Spicy Italian Seasoning",
+  "url": "https://pepperscale.com/italian-seasoning/",
+  "ids": [
+   "herb/marjoram",
+   "herb/basil",
+   "herb/oregano",
+   "allium/onion",
+   "herb/thyme",
+   "allium/garlic",
+   "capsicum/red-pepper-flakes",
+   "peppercorn/black-pepper",
+   "capsicum/paprika"
+  ]
+ },
+ {
   "name": "Spicy Italian Tapenade",
   "url": "https://pepperscale.com/spicy-italian-tapenade/",
   "ids": [
@@ -5868,12 +6892,38 @@
   ]
  },
  {
+  "name": "Spicy Jalapeño Mojito",
+  "url": "https://pepperscale.com/jalapeno-mojito/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "acid/lime-juice",
+   "herb/mint",
+   "sweetener/cane-sugar",
+   "spirit/rum"
+  ]
+ },
+ {
+  "name": "Spicy Jamaican Curry Chicken",
+  "url": "https://pepperscale.com/jamaican-curry-chicken-recipe/",
+  "ids": [
+   "herb/thyme",
+   "allium/onion",
+   "allium/scallion",
+   "allium/garlic",
+   "root/ginger",
+   "capsicum/scotch-bonnet-pepper",
+   "seed/cumin"
+  ]
+ },
+ {
   "name": "Spicy Kale Slaw",
   "url": "https://pepperscale.com/spicy-kale-slaw/",
   "ids": [
    "allium/onion",
    "vegetable/carrot",
+   "peppercorn/black-pepper",
    "fat/mayonnaise",
+   "sauce/sriracha",
    "acid/lemon-juice",
    "nut/walnut"
   ]
@@ -5941,9 +6991,18 @@
   "url": "https://pepperscale.com/spicy-maple-chicken-wings/",
   "ids": [
    "sweetener/maple-syrup",
+   "sauce/sriracha",
    "allium/chives",
    "sauce/soy-sauce",
    "capsicum/chipotle-powder"
+  ]
+ },
+ {
+  "name": "Spicy Maple Syrup",
+  "url": "https://pepperscale.com/spicy-maple-syrup/",
+  "ids": [
+   "sweetener/maple-syrup",
+   "capsicum/cayenne-pepper"
   ]
  },
  {
@@ -6145,6 +7204,23 @@
   ]
  },
  {
+  "name": "Spicy Oatmeal Cookies",
+  "url": "https://pepperscale.com/spicy-oatmeal-cookies/",
+  "ids": [
+   "fruit/raisin",
+   "sweetener/brown-sugar",
+   "sweetener/cane-sugar",
+   "fat/butter",
+   "capsicum/cayenne-pepper",
+   "spice/vanilla",
+   "spice/cinnamon",
+   "spice/nutmeg",
+   "root/ginger",
+   "seed/cumin",
+   "spice/cloves"
+  ]
+ },
+ {
   "name": "Spicy Oxtail Stew",
   "url": "https://pepperscale.com/spicy-oxtail-stew/",
   "ids": [
@@ -6162,6 +7238,7 @@
    "spice/cinnamon",
    "capsicum/paprika",
    "herb/bay-leaves",
+   "spirit/red-wine",
    "sauce/worcestershire-sauce",
    "sauce/soy-sauce",
    "peppercorn/black-pepper"
@@ -6302,7 +7379,8 @@
    "capsicum/cayenne-pepper",
    "vegetable/tomato",
    "capsicum/bell-pepper",
-   "paste/crushed-tomato"
+   "paste/crushed-tomato",
+   "spirit/red-wine"
   ]
  },
  {
@@ -6354,6 +7432,21 @@
   ]
  },
  {
+  "name": "Spicy Pumpkin Soup",
+  "url": "https://pepperscale.com/spicy-pumpkin-soup/",
+  "ids": [
+   "allium/onion",
+   "allium/garlic",
+   "vegetable/carrot",
+   "herb/bay-leaves",
+   "capsicum/cayenne-pepper#powder",
+   "capsicum/paprika",
+   "seed/cumin",
+   "herb/cilantro",
+   "oil/extra-virgin-olive-oil"
+  ]
+ },
+ {
   "name": "Spicy Ramen Noodles",
   "url": "https://pepperscale.com/spicy-ramen-noodles/",
   "ids": [
@@ -6361,6 +7454,7 @@
    "allium/garlic",
    "vegetable/tomato",
    "allium/onion",
+   "sauce/sriracha",
    "oil/toasted-sesame-oil",
    "root/ginger",
    "sauce/soy-sauce",
@@ -6462,6 +7556,14 @@
   ]
  },
  {
+  "name": "Spicy Salsa And Cream Cheese Dip",
+  "url": "https://pepperscale.com/salsa-and-cream-cheese-dip/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "herb/cilantro"
+  ]
+ },
+ {
   "name": "Spicy Sausage Casserole",
   "url": "https://pepperscale.com/spicy-sausage-casserole/",
   "ids": [
@@ -6558,6 +7660,7 @@
    "oil/extra-virgin-olive-oil",
    "allium/garlic",
    "peppercorn/pink-pepper",
+   "sauce/sriracha",
    "acid/lemon-juice"
   ]
  },
@@ -6596,15 +7699,15 @@
   ]
  },
  {
-  "name": "Spicy Taco Beef Salad",
-  "url": "https://pepperscale.com/spicy-beef-taco-salad/",
+  "name": "Spicy Sweet Potato Soup",
+  "url": "https://pepperscale.com/spicy-sweet-potato-soup/",
   "ids": [
+   "vegetable/sweet-potato",
    "allium/onion",
    "allium/garlic",
-   "vegetable/cucumber",
-   "capsicum/bell-pepper",
-   "vegetable/tomato",
-   "fat/yogurt"
+   "oil/extra-virgin-olive-oil",
+   "seed/cumin",
+   "herb/cilantro"
   ]
  },
  {
@@ -6617,6 +7720,24 @@
    "allium/garlic",
    "peppercorn/black-pepper",
    "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Spicy Thai Coconut Soup",
+  "url": "https://pepperscale.com/spicy-thai-coconut-soup/",
+  "ids": [
+   "fat/coconut-milk",
+   "root/galangal",
+   "herb/lemongrass",
+   "capsicum/jalapeno-peppers",
+   "vegetable/mushroom",
+   "vegetable/tomato",
+   "allium/red-onion",
+   "sauce/fish-sauce",
+   "acid/lime-juice",
+   "sweetener/cane-sugar",
+   "herb/cilantro",
+   "allium/scallion"
   ]
  },
  {
@@ -6690,8 +7811,23 @@
    "seed/cumin",
    "sweetener/cane-sugar",
    "acid/distilled-vinegar",
+   "spirit/red-wine",
    "vegetable/tomato",
    "herb/cilantro"
+  ]
+ },
+ {
+  "name": "Spicy Tomato Chutney",
+  "url": "https://pepperscale.com/spicy-tomato-chutney/",
+  "ids": [
+   "vegetable/tomato",
+   "allium/shallot",
+   "acid/cider-vinegar",
+   "sweetener/honey",
+   "allium/garlic",
+   "root/ginger",
+   "capsicum/paprika",
+   "seed/brown-mustard-seeds"
   ]
  },
  {
@@ -6701,6 +7837,24 @@
    "vegetable/tomato",
    "capsicum/cayenne-pepper",
    "sweetener/cane-sugar"
+  ]
+ },
+ {
+  "name": "Spicy Tomato Soup",
+  "url": "https://pepperscale.com/spicy-tomato-soup/",
+  "ids": [
+   "oil/extra-virgin-olive-oil",
+   "allium/onion",
+   "vegetable/celery",
+   "allium/garlic",
+   "capsicum/red-pepper-flakes",
+   "herb/thyme",
+   "seed/cumin",
+   "herb/oregano",
+   "spirit/red-wine",
+   "vegetable/tomato",
+   "herb/basil",
+   "peppercorn/black-pepper"
   ]
  },
  {
@@ -6804,6 +7958,7 @@
   "url": "https://pepperscale.com/sriracha-and-cauliflower-cheese-soup/",
   "ids": [
    "allium/onion",
+   "sauce/sriracha",
    "fat/butter"
   ]
  },
@@ -6815,6 +7970,7 @@
    "sauce/soy-sauce",
    "acid/rice-vinegar",
    "sweetener/brown-sugar",
+   "sauce/sriracha",
    "sauce/worcestershire-sauce",
    "acid/lime-juice",
    "allium/garlic",
@@ -6830,6 +7986,7 @@
    "vegetable/tomato",
    "acid/lemon-juice",
    "root/horseradish",
+   "sauce/sriracha",
    "sauce/worcestershire-sauce",
    "peppercorn/black-pepper",
    "vegetable/celery"
@@ -6839,6 +7996,7 @@
   "name": "Sriracha Cheese Sauce",
   "url": "https://pepperscale.com/sriracha-cheese-sauce/",
   "ids": [
+   "sauce/sriracha",
    "fat/butter",
    "allium/garlic-powder",
    "capsicum/cayenne-pepper"
@@ -6852,6 +8010,7 @@
    "allium/garlic",
    "root/horseradish",
    "acid/lemon-juice",
+   "sauce/sriracha",
    "sauce/worcestershire-sauce"
   ]
  },
@@ -6862,6 +8021,7 @@
    "vegetable/corn",
    "allium/scallion",
    "allium/garlic",
+   "sauce/sriracha",
    "sauce/soy-sauce",
    "oil/toasted-sesame-oil",
    "root/ginger",
@@ -6872,9 +8032,28 @@
   "name": "Sriracha Lime Sauce",
   "url": "https://pepperscale.com/sriracha-lime-sauce/",
   "ids": [
+   "sauce/sriracha",
    "acid/lime-juice",
    "oil/extra-virgin-olive-oil",
    "acid/distilled-vinegar"
+  ]
+ },
+ {
+  "name": "Sriracha Mac And Cheese",
+  "url": "https://pepperscale.com/sriracha-mac-and-cheese/",
+  "ids": [
+   "fat/butter",
+   "sauce/sriracha"
+  ]
+ },
+ {
+  "name": "Sriracha Margarita",
+  "url": "https://pepperscale.com/sriracha-margarita/",
+  "ids": [
+   "spirit/tequila",
+   "acid/lime-juice",
+   "sauce/sriracha",
+   "capsicum/jalapeno-peppers"
   ]
  },
  {
@@ -6883,6 +8062,7 @@
   "ids": [
    "acid/lime-juice",
    "oil/extra-virgin-olive-oil",
+   "sauce/sriracha",
    "sauce/soy-sauce",
    "herb/cilantro",
    "sweetener/honey",
@@ -6891,12 +8071,40 @@
   ]
  },
  {
+  "name": "Sriracha Peanut Sauce",
+  "url": "https://pepperscale.com/sriracha-peanut-sauce/",
+  "ids": [
+   "paste/peanut-butter",
+   "sauce/sriracha",
+   "sauce/soy-sauce",
+   "oil/toasted-sesame-oil",
+   "acid/lime-juice"
+  ]
+ },
+ {
   "name": "Sriracha Ranch Dressing",
   "url": "https://pepperscale.com/sriracha-ranch-dressing/",
   "ids": [
    "fat/sour-cream",
+   "sauce/sriracha",
    "allium/garlic-powder",
    "allium/onion-powder",
+   "capsicum/cayenne-pepper"
+  ]
+ },
+ {
+  "name": "Sriracha Slaw",
+  "url": "https://pepperscale.com/sriracha-slaw/",
+  "ids": [
+   "vegetable/carrot",
+   "allium/scallion",
+   "fat/mayonnaise",
+   "acid/cider-vinegar",
+   "fat/sour-cream",
+   "sweetener/cane-sugar",
+   "sauce/sriracha",
+   "acid/lemon-juice",
+   "peppercorn/black-pepper",
    "capsicum/cayenne-pepper"
   ]
  },
@@ -6905,6 +8113,7 @@
   "url": "https://pepperscale.com/sriracha-soy-sauce/",
   "ids": [
    "sauce/soy-sauce",
+   "sauce/sriracha",
    "sweetener/brown-sugar"
   ]
  },
@@ -6913,6 +8122,7 @@
   "url": "https://pepperscale.com/sriracha-spaghetti-sauce/",
   "ids": [
    "paste/crushed-tomato",
+   "sauce/sriracha",
    "oil/extra-virgin-olive-oil",
    "allium/onion",
    "allium/garlic"
@@ -6923,6 +8133,7 @@
   "url": "https://pepperscale.com/sriracha-yogurt-dip/",
   "ids": [
    "fat/yogurt",
+   "sauce/sriracha",
    "fat/mayonnaise",
    "acid/lemon-juice"
   ]
@@ -6962,6 +8173,7 @@
    "capsicum/bell-pepper",
    "vegetable/mushroom",
    "sauce/soy-sauce",
+   "sauce/oyster-sauce",
    "sweetener/brown-sugar",
    "oil/toasted-sesame-oil",
    "allium/garlic",
@@ -6970,7 +8182,7 @@
   ]
  },
  {
-  "name": "Strawberry Jalapeno Jam",
+  "name": "Strawberry Jalapeño Jam",
   "url": "https://pepperscale.com/strawberry-jalapeno-jam/",
   "ids": [
    "fruit/strawberry",
@@ -7034,6 +8246,41 @@
   ]
  },
  {
+  "name": "Sweet Maple Chipotle Barbecue Sauce",
+  "url": "https://pepperscale.com/maple-chipotle-barbecue-sauce/",
+  "ids": [
+   "allium/garlic",
+   "allium/onion",
+   "sauce/ketchup",
+   "sweetener/maple-syrup",
+   "acid/cider-vinegar",
+   "sauce/worcestershire-sauce"
+  ]
+ },
+ {
+  "name": "Sweet Thai Chili Sauce",
+  "url": "https://pepperscale.com/sweet-thai-chili-sauce/",
+  "ids": [
+   "sweetener/cane-sugar",
+   "acid/rice-vinegar",
+   "allium/garlic",
+   "vegetable/carrot",
+   "root/ginger"
+  ]
+ },
+ {
+  "name": "Taco Salsa",
+  "url": "https://pepperscale.com/taco-salsa/",
+  "ids": [
+   "capsicum/jalapeno-peppers",
+   "vegetable/tomato",
+   "allium/garlic",
+   "allium/onion",
+   "herb/cilantro",
+   "acid/lime-juice"
+  ]
+ },
+ {
   "name": "Taco Sour Cream Sauce",
   "url": "https://pepperscale.com/taco-sour-cream-sauce/",
   "ids": [
@@ -7079,6 +8326,7 @@
   "url": "https://pepperscale.com/tarongia/",
   "ids": [
    "oil/extra-virgin-olive-oil",
+   "spirit/red-wine",
    "sweetener/honey",
    "fruit/lemon-zest",
    "capsicum/serrano-peppers",
@@ -7087,7 +8335,8 @@
    "savory/capers",
    "peppercorn/black-pepper",
    "savory/anchovy",
-   "savory/olive"
+   "savory/olive",
+   "herb/basil"
   ]
  },
  {
@@ -7150,6 +8399,7 @@
   "name": "Thai BBQ Sauce",
   "url": "https://pepperscale.com/thai-bbq-sauce/",
   "ids": [
+   "sauce/oyster-sauce",
    "paste/tomato-paste",
    "allium/garlic",
    "sweetener/molasses",
@@ -7281,7 +8531,7 @@
    "fruit/apple",
    "root/ginger",
    "seed/cumin",
-   "herb/cilantro",
+   "seed/coriander",
    "root/turmeric",
    "spice/cinnamon",
    "spice/star-anise",

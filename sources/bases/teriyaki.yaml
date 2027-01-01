@@ -1,0 +1,26 @@
+id: sauce/teriyaki
+name: Teriyaki sauce
+aliases:
+- teriyaki
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: teriyaki-sauce
+neutral: false
+words:
+- word: umami
+  quote: The combination of the ingredients produces an umami-rich sauce with a deep caramel note.
+  source: sp-teriyaki-sauce
+- word: caramel
+  quote: The combination of the ingredients produces an umami-rich sauce with a deep caramel note.
+  source: sp-teriyaki-sauce
+- word: sweetness
+  quote: Its sweetness can range from mild to rich.
+  source: sp-teriyaki-sauce
+held:
+- note: >-
+    The showdown page calls teriyaki "usually somewhat acidic". Left out for
+    now because it's the only sour note and reads as a claim about acid
+    content, which the bench keeps away from.
+- note: >-
+    Garlic's "pungent earthiness" applies only to versions made with garlic,
+    so it isn't recorded.

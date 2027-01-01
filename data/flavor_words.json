@@ -12309,6 +12309,66 @@
   ]
  },
  {
+  "subject": "sauce/hoisin",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Hoisin sauce is sweet with strong salty and umami notes",
+  "source_ids": [
+   "src-6cba549d05"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sauce/hoisin",
+  "word": "salty",
+  "layer": "sourced",
+  "quote": "Hoisin sauce is sweet with strong salty and umami notes",
+  "source_ids": [
+   "src-6cba549d05"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "sauce/hoisin",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "Hoisin sauce is sweet with strong salty and umami notes",
+  "source_ids": [
+   "src-6cba549d05"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "sauce/hoisin",
+  "word": "cinnamon",
+  "layer": "sourced",
+  "quote": "a more complex and spicy flavor profile that includes notes from spices like cinnamon and star anise",
+  "source_ids": [
+   "src-6838b53ff0"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "sauce/hoisin",
+  "word": "star anise",
+  "layer": "sourced",
+  "quote": "a more complex and spicy flavor profile that includes notes from spices like cinnamon and star anise",
+  "source_ids": [
+   "src-6838b53ff0"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "sweetener/honey",
   "word": "sweet",
   "layer": "sourced",
@@ -12798,6 +12858,54 @@
   ]
  },
  {
+  "subject": "sauce/oyster-sauce",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "The reduced oysters in oyster sauce enable it to give a rich savory flavor to any dish",
+  "source_ids": [
+   "src-e30681b1e9"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "sauce/oyster-sauce",
+  "word": "briny",
+  "layer": "sourced",
+  "quote": "While it does not taste fishy, it does have a briny aroma.",
+  "source_ids": [
+   "src-e30681b1e9"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "sauce/oyster-sauce",
+  "word": "salty",
+  "layer": "sourced",
+  "quote": "Oyster sauce is salty but less salty than soy sauce and sweeter than it too.",
+  "source_ids": [
+   "src-e30681b1e9"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "sauce/oyster-sauce",
+  "word": "caramelized",
+  "layer": "sourced",
+  "quote": "A pure oyster sauce should also have a strong caramelized flavor as a result of the reduction process.",
+  "source_ids": [
+   "src-e30681b1e9"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "sweetener/palm-sugar",
   "word": "caramel",
   "layer": "sourced",
@@ -13233,6 +13341,78 @@
   ]
  },
  {
+  "subject": "spirit/red-wine",
+  "word": "red fruit",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Red Fruit",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "black fruit",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Black Fruit",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "earthiness",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Earthiness",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "astringency",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Astringency",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "tannins",
+  "layer": "sourced",
+  "quote": "The acid and tannins in cooking wine can help to soften the muscle fibers of the pot roast",
+  "source_ids": [
+   "src-959cd109e7"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "acid",
+  "layer": "sourced",
+  "quote": "The acid and tannins in cooking wine can help to soften the muscle fibers of the pot roast",
+  "source_ids": [
+   "src-959cd109e7"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
   "subject": "acid/rice-vinegar",
   "word": "sweetness",
   "layer": "sourced",
@@ -13450,6 +13630,42 @@
   ]
  },
  {
+  "subject": "sauce/sriracha",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "not so hot as to detract from the overall sweet and garlicky undertones of the hot sauce",
+  "source_ids": [
+   "src-e71b19efea"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sauce/sriracha",
+  "word": "garlicky",
+  "layer": "sourced",
+  "quote": "not so hot as to detract from the overall sweet and garlicky undertones of the hot sauce",
+  "source_ids": [
+   "src-e71b19efea"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "sauce/sriracha",
+  "word": "tang",
+  "layer": "sourced",
+  "quote": "So you get sweetness and garlic up front, a light tang, and heat behind them.",
+  "source_ids": [
+   "src-39ae9c4b09"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
   "subject": "fruit/strawberry",
   "word": "sweetness",
   "layer": "sourced",
@@ -13543,6 +13759,42 @@
   ],
   "directions": [
    "Earthy"
+  ]
+ },
+ {
+  "subject": "sauce/teriyaki",
+  "word": "umami",
+  "layer": "sourced",
+  "quote": "The combination of the ingredients produces an umami-rich sauce with a deep caramel note.",
+  "source_ids": [
+   "src-a67317631e"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "sauce/teriyaki",
+  "word": "caramel",
+  "layer": "sourced",
+  "quote": "The combination of the ingredients produces an umami-rich sauce with a deep caramel note.",
+  "source_ids": [
+   "src-a67317631e"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sauce/teriyaki",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Its sweetness can range from mild to rich.",
+  "source_ids": [
+   "src-a67317631e"
+  ],
+  "directions": [
+   "Sweet"
   ]
  },
  {
@@ -13818,6 +14070,43 @@
   ],
   "directions": [
    "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "citrus fruit",
+  "layer": "sourced",
+  "quote": "most white wine aromas can be categorized in the following 10 groups: … Citrus Fruit",
+  "source_ids": [
+   "src-59b96a7ecf"
+  ],
+  "directions": [
+   "Bright",
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "stone fruit",
+  "layer": "sourced",
+  "quote": "most white wine aromas can be categorized in the following 10 groups: … Stone Fruit",
+  "source_ids": [
+   "src-59b96a7ecf"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "the dry white wine used in this hearty stew leaves behind a mildly acidic flavor",
+  "source_ids": [
+   "src-a7ad8a2b97"
+  ],
+  "directions": [
+   "Sour"
   ]
  },
  {
