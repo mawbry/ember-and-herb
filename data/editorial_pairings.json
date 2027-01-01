@@ -780,6 +780,17 @@
  },
  {
   "a": "herb/thyme",
+  "b": "spirit/red-wine",
+  "source": "spiceography",
+  "lines": [
+   {
+    "quote": "Thyme pairs well with onions, red wine and other pot roast seasonings.",
+    "url": "https://www.spiceography.com/pot-roast-spices/"
+   }
+  ]
+ },
+ {
+  "a": "herb/thyme",
   "b": "vegetable/tomato",
   "source": "spiceography",
   "lines": [

@@ -78,7 +78,7 @@ TERM_DIRECTIONS = [
     (r"(smok|charred|campfire|tarry)", ["Smoky"]),
     (r"(salt|briny|mineral)", ["Salty"]),
     (r"(sour|tart|tang|acid|vinegar)", ["Sour"]),
-    (r"(bitter|astringent|medicinal|medical|harsh|tannic)", ["Bitter"]),
+    (r"(bitter|astringent|medicinal|medical|harsh|tannic|tannin)", ["Bitter"]),
     (r"(pungen|pepper|sharp|numb|tingl|biting|horseradish|radish|mustard|sulfur|sulphur|eggy|garlic|onion|allium|bite|ginger)", ["Pungent"]),
 ]
 HEAT_WORDS = r"(\bhot\b|heat|fiery|burn(?!t))"  # capsaicin-type heat: Pungent only for non-capsicum
@@ -160,11 +160,15 @@ PEPPERSCALE_SOURCES = {
                      "url": "https://pepperscale.com/"},
     "ps-flakes": {"title": "What's A Good Chili Flakes Substitute? (Matt Bray, updated 24 Aug 2026)",
                   "publisher": "PepperScale", "url": "https://pepperscale.com/chili-flakes-substitute/"},
+    "ps-how-hot-sriracha": {"title": "How Hot Is Sriracha?", "publisher": "PepperScale",
+                            "url": "https://pepperscale.com/how-hot-is-sriracha/"},
     "ps-product-ranges": {"title": "PepperScale heat ranges for chile products (supplied by Matt Bray, 1 Jan 2027)",
                           "publisher": "PepperScale"},  # no URL: keeps it a separate source record
 }
 # Chile products with no spine row that still get a PepperScale headline range.
 # Supplied by Matt (PepperScale), 1 Jan 2027. PepperScale is authoritative on heat.
+# Bottled sauces (base rows) with a PepperScale heat range.
+BASE_SHU = {"sauce/sriracha": (1000, 2500, "ps-how-hot-sriracha")}
 # Chile products a source calls flavor-neutral: they add heat, not a flavor
 # direction, and the bench says so instead of "no notes" (Matt, 1 Jan 2027).
 HEAT_ONLY = {"red-pepper-flakes": {
@@ -561,6 +565,17 @@ def main():
             "min": mn, "max": mx, "value_text": f"{mn:,}–{mx:,}", "unit": "SHU",
             "kind": "attributed_range", "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
             "source_ids": [use(ps_src["ps-product-ranges"])], "is_headline": True, "pro_eligible": True,
+        })
+
+    for iid, (mn, mx, sid) in BASE_SHU.items():
+        if not any(i["id"] == iid for i in out["ingredients"]):
+            warn.append(f"{iid}: BASE_SHU has a range but no such ingredient")
+            continue
+        out["claims"].append({
+            "subject": iid, "measure": "shu", "label": "Pungency (Scoville)",
+            "min": mn, "max": mx, "value_text": f"{mn:,}–{mx:,}", "unit": "SHU",
+            "kind": "attributed_range", "scope": "bottled sauce, PepperScale range",
+            "source_ids": [use(ps_src[sid])], "is_headline": True, "pro_eligible": True,
         })
 
     # Headline check: capsicum products with SHU claims but no PepperScale row

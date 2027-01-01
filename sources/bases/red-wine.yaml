@@ -1,0 +1,20 @@
+id: spirit/red-wine
+name: Dry red wine
+aliases:
+- red wine
+kind: spirit
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: tannins
+  quote: The acid and tannins in cooking wine can help to soften the muscle fibers of the pot roast
+  source: sp-pot-roast-spices
+- word: acid
+  quote: The acid and tannins in cooking wine can help to soften the muscle fibers of the pot roast
+  source: sp-pot-roast-spices
+held:
+- note: >-
+    No general source found yet for red wine's fruit notes. Wine guides
+    describe single grapes (Chianti fruity and earthy, Zinfandel jammy), not
+    red wine as a whole, so Fruity isn't recorded.

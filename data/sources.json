@@ -1680,6 +1680,18 @@
   "found_in": "spiceography:greek-seasoning"
  },
  {
+  "id": "src-39ae9c4b09",
+  "title": "Eight Delicious Sriracha Uses",
+  "publisher": "PepperScale",
+  "url": "https://pepperscale.com/sriracha-uses/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:sriracha.yaml"
+ },
+ {
   "id": "src-39d0db2b2b",
   "title": "Schwartz Chinese 5 Spice Seasoning 58g (product page)",
   "publisher": "Schwartz",
@@ -3024,6 +3036,18 @@
   "found_in": "spiceography:gochugaru"
  },
  {
+  "id": "src-6838b53ff0",
+  "title": "Teriyaki Sauce Vs. Hoisin Sauce: SPICEography Showdown",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/teriyaki-sauce-vs-hoisin-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:hoisin.yaml"
+ },
+ {
   "id": "src-683fa5febb",
   "title": "Pliny the Elder, Natural History, Book 20, chapter 87 (English translation by Bostock and Riley)",
   "publisher": "Perseus Digital Library, Tufts University",
@@ -3142,6 +3166,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:watermint"
+ },
+ {
+  "id": "src-6cba549d05",
+  "title": "Hoisin Sauce: Cantonese Umami In A Bottle",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/hoisin-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:hoisin.yaml"
  },
  {
   "id": "src-6d19b9b3e7",
@@ -4248,6 +4284,18 @@
   "found_in": "spiceography:black-pepper"
  },
  {
+  "id": "src-959cd109e7",
+  "title": "What Are Some Of The Best Pot Roast Spices?",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/pot-roast-spices/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:red-wine.yaml"
+ },
+ {
   "id": "src-95b422da82",
   "title": "All about fruit: apricots (Jenna Smith, 10 Feb 2017)",
   "publisher": "University of Illinois Extension",
@@ -4810,6 +4858,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:soy-sauce-powder"
+ },
+ {
+  "id": "src-a67317631e",
+  "title": "Teriyaki Sauce: A Japanese-American Seasoning",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/teriyaki-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:teriyaki.yaml"
  },
  {
   "id": "src-a6eb11deed",
@@ -6708,6 +6768,18 @@
   "found_in": "spiceography:mojo-seasoning"
  },
  {
+  "id": "src-e30681b1e9",
+  "title": "Oyster Sauce: An Accidental Seasoning",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/oyster-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:oyster-sauce.yaml"
+ },
+ {
   "id": "src-e36335e770",
   "title": "Fresh Herbs & Aromatics Used in Chinese Cooking (last modified 1 Apr 2025)",
   "publisher": "The Woks of Life",
@@ -6790,6 +6862,18 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "spiceography:thai-cardamom"
+ },
+ {
+  "id": "src-e71b19efea",
+  "title": "How Hot Is Sriracha?",
+  "publisher": "PepperScale",
+  "url": "https://pepperscale.com/how-hot-is-sriracha/",
+  "kind": null,
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "pepperscale"
  },
  {
   "id": "src-e79a321634",

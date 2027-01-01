@@ -634,3 +634,52 @@ atk-pickle-brine:
   kind: publication
   license: facts_only
   license_note: "Publisher page; facts and a short quote only"
+ps-how-hot-sriracha:
+  title: "How Hot Is Sriracha?"
+  publisher: "PepperScale"
+  url: "https://pepperscale.com/how-hot-is-sriracha/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+ps-sriracha-uses:
+  title: "Eight Delicious Sriracha Uses (Matt Bray)"
+  publisher: "PepperScale"
+  url: "https://pepperscale.com/sriracha-uses/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+sp-hoisin-sauce:
+  title: "Hoisin Sauce: Cantonese Umami In A Bottle"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/hoisin-sauce/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+sp-teriyaki-sauce:
+  title: "Teriyaki Sauce: A Japanese-American Seasoning"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/teriyaki-sauce/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+sp-teriyaki-vs-hoisin:
+  title: "Teriyaki Sauce Vs. Hoisin Sauce: SPICEography Showdown"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/teriyaki-sauce-vs-hoisin-sauce/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+sp-oyster-sauce:
+  title: "Oyster Sauce: An Accidental Seasoning"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/oyster-sauce/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+sp-pot-roast-spices:
+  title: "What Are Some Of The Best Pot Roast Spices?"
+  publisher: "SPICEography"
+  url: "https://www.spiceography.com/pot-roast-spices/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"

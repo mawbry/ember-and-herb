@@ -1,0 +1,23 @@
+id: sauce/sriracha
+name: Sriracha
+aliases:
+- sriracha sauce
+- rooster sauce
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: not so hot as to detract from the overall sweet and garlicky undertones of the hot sauce
+  source: ps-how-hot-sriracha
+- word: garlicky
+  quote: not so hot as to detract from the overall sweet and garlicky undertones of the hot sauce
+  source: ps-how-hot-sriracha
+- word: tang
+  quote: So you get sweetness and garlic up front, a light tang, and heat behind them.
+  source: ps-sriracha-uses
+held: []
+note: >-
+  Heat comes from PepperScale's sriracha range, 1,000 to 2,500 SHU (How Hot
+  Is Sriracha?). Brands differ; PepperScale's figure is for the Huy Fong style.

@@ -6630,6 +6630,27 @@
   "hot_sauce_lab_id": null
  },
  {
+  "id": "sauce/hoisin",
+  "name": "Hoisin sauce",
+  "aliases": [
+   "hoisin"
+  ],
+  "kind": "sauce",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "hoisin",
+  "profile_url": "https://www.spiceography.com/hoisin-sauce/",
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
   "id": "sweetener/honey",
   "name": "Honey",
   "aliases": [],
@@ -7049,6 +7070,25 @@
   "hot_sauce_lab_id": "orange"
  },
  {
+  "id": "sauce/oyster-sauce",
+  "name": "Oyster sauce",
+  "aliases": [],
+  "kind": "sauce",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "oyster-sauce",
+  "profile_url": "https://www.spiceography.com/oyster-sauce/",
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
   "id": "sweetener/palm-sugar",
   "name": "Palm sugar",
   "aliases": [
@@ -7452,6 +7492,27 @@
   "hot_sauce_lab_id": null
  },
  {
+  "id": "spirit/red-wine",
+  "name": "Dry red wine",
+  "aliases": [
+   "red wine"
+  ],
+  "kind": "spirit",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "red-wine",
+  "profile_url": null,
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
   "id": "acid/rice-vinegar",
   "name": "Rice vinegar",
   "aliases": [
@@ -7666,6 +7727,28 @@
   "hot_sauce_lab_id": null
  },
  {
+  "id": "sauce/sriracha",
+  "name": "Sriracha",
+  "aliases": [
+   "sriracha sauce",
+   "rooster sauce"
+  ],
+  "kind": "sauce",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "sriracha",
+  "profile_url": null,
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
   "id": "fruit/strawberry",
   "name": "Strawberry",
   "aliases": [
@@ -7768,6 +7851,27 @@
   "home_site": "ember-and-herb",
   "home_slug": "tequila",
   "profile_url": null,
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
+  "id": "sauce/teriyaki",
+  "name": "Teriyaki sauce",
+  "aliases": [
+   "teriyaki"
+  ],
+  "kind": "sauce",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "teriyaki",
+  "profile_url": "https://www.spiceography.com/teriyaki-sauce/",
   "pod_form": null,
   "is_base": true,
   "neutral": false,

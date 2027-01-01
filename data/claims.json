@@ -12775,5 +12775,21 @@
   ],
   "is_headline": true,
   "pro_eligible": true
+ },
+ {
+  "subject": "sauce/sriracha",
+  "measure": "shu",
+  "label": "Pungency (Scoville)",
+  "min": 1000,
+  "max": 2500,
+  "value_text": "1,000–2,500",
+  "unit": "SHU",
+  "kind": "attributed_range",
+  "scope": "bottled sauce, PepperScale range",
+  "source_ids": [
+   "src-e71b19efea"
+  ],
+  "is_headline": true,
+  "pro_eligible": true
  }
 ]

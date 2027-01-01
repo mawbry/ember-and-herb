@@ -1,7 +1,7 @@
 {
  "built": "2027-01-01",
  "inputs": {
-  "bases:_sources.yaml": "14f869f6f55030ad340059302fa22d88a0f3f15caf13f9fe0d4590569e6ccbae",
+  "bases:_sources.yaml": "3277fbe67468eef320b4bcbe3b6ef0d83b2acd5b3cc0b265979c641968baa283",
   "bases:agave.yaml": "5cfef3f816e264de450e60edf6737b55cfceb50253a721e9f34b72fd0ad78189",
   "bases:almond.yaml": "d2d1928c6ab031c1fb884f10d695f7ac507af1a2306f906a608ba9ba086c9cd3",
   "bases:anchovy.yaml": "a115554884394f9c0c6c5d37b8961a96d77f34512273340e9224705b496b2a1e",
@@ -50,6 +50,7 @@
   "bases:green-mango.yaml": "bcd09fd768bd9d5e6494e700a035683321a6f141d2c70c35a9b604fcfc75ec1d",
   "bases:green-tomato.yaml": "d1771781658b6d6dd33f3154616d3865eeb1aa6a4ac539c0de5e000b3d450757",
   "bases:guava.yaml": "36315a2eea68c09a0c2623d6a0c6d21a80515e63442e78ad4c5474ee478e4012",
+  "bases:hoisin.yaml": "3a907f10a0c0135cac1fd0b8abd174b5afa461a3c59c25222b7ea43ffb805df5",
   "bases:honey.yaml": "7c1830bfe25f4705b7df17c6e88da8e2a1ebe263a4b962ae3c8aa3d19cef7434",
   "bases:ketchup.yaml": "6563714c619488534b47525740022ee8f2e99c335356e55e650ed9cbd23f3bff",
   "bases:kimchi.yaml": "4061da2f9de41fdd776396c52280030d3c4a24c4f49ea1da964525aabc139c43",
@@ -70,6 +71,7 @@
   "bases:olive.yaml": "8e314532e779021f761088862e7cb3230acf4d338052205bba8ebb5381076159",
   "bases:onion.yaml": "6c33924217c989345dda7dfeb7696166110df0ab2d568ad568a2494dc212191f",
   "bases:orange.yaml": "b62754673efcac674c3131ef1515d880850c42f977b0a88292732dd45c9cbfc3",
+  "bases:oyster-sauce.yaml": "721d07a1bb6cdd15398bec5490cbf2f212dab5b84e21047e1d4639599cff91ff",
   "bases:palm-sugar.yaml": "8b8048b7f83c640317eea5d2dfbc4350b45846a4996ca4336ddb8d48b4b8cc41",
   "bases:papaya.yaml": "d2f982a616de8d5883c2f3ff28b342de38fb88beb60617a9adf9b9f12d7d9450",
   "bases:passion-fruit.yaml": "921f4b140352dba6c36536c5877254dceb7ddba81bdc635430283dda0fe6e3c3",
@@ -89,6 +91,7 @@
   "bases:red-onion.yaml": "920a0ae6fad6ca4265f411470c218550bc784bedcac90217cf28b7cfa3fd231d",
   "bases:red-palm-oil.yaml": "690e032de52d44f63bcc67eb8c45a811b938f2d596c346b8a63f732692922c53",
   "bases:red-wine-vinegar.yaml": "20364b9a56d40b3aba6fbcf9fb66621a8e128a4ed88c0bd8774fc0ff01d62ebb",
+  "bases:red-wine.yaml": "822136867c62690a6bdfc949afdb81f2fc8e3efb95c2db8c066b5d3bbf255c5a",
   "bases:rice-vinegar.yaml": "2f874c6e74b100e5662bb1248ba343c0439edb08162b13e21e056304c105eb92",
   "bases:roasted-red-pepper.yaml": "e838b29b3082d7cd5ff3c8d71b9d8c89902ba2439b97ca260445aa882f81d23a",
   "bases:roasted-tomato.yaml": "78399ad3083f9ea619e0fb5717bb3dc87d2c967179e1876b232985bbcc0d8982",
@@ -99,11 +102,13 @@
   "bases:sherry-vinegar.yaml": "9675835df1b39193e15dec8ef86b3b7348b6fbe8ac8de215a52d26d818557fc0",
   "bases:sour-cream.yaml": "eeb5f9238c570175e3cfa4273a120cf48186072b7b5db93118bc14726b2c2877",
   "bases:soy-sauce.yaml": "1af3ce8d602d348dfd060cde25ffcf09bcc79db6485ffdc428348f6b8cfb5c60",
+  "bases:sriracha.yaml": "2c4ce4c619d2f88473dd19f8c0f0005133c2f9d9d58b09e00ff01a22a2f5d1f4",
   "bases:strawberry.yaml": "bc46e69228db79dbc7dbd3adb1e6fd591a0c7390048b8caaaed5098898436146",
   "bases:sweet-potato.yaml": "eb61ad42ec454b2b33765343ecdf6d3ce7251d8eb734c2966c0993edbcbafc89",
   "bases:tahini.yaml": "2a91a23837e04fb5e3d19ee2ea2d0b06186d9d64bbed37cfaec5a278005d9456",
   "bases:tamarind-paste.yaml": "dcaa7575557432db96097b9443cbce9484aa08c422431c5f232b3abd00809f7d",
   "bases:tequila.yaml": "d244045ca2c3e2d4193d958e59b14572fcf18ad103693ccce9c16aa751a33f9d",
+  "bases:teriyaki.yaml": "ba31b1972ebc3972ac9469199fe76ca885329e9ab455477a5b11a0cf43a2a5fc",
   "bases:toasted-sesame-oil.yaml": "5d498f3841ca3c669ffca4196da9371f5aaa2ab60a98f5a7dca4c18d7704e142",
   "bases:tomatillo.yaml": "a11d77434e1b2eff95c852d3a6730ef1ad4bdf75b1c3f84a96ffc03da838a242",
   "bases:tomato-paste.yaml": "62b20c5182cfb1fa8c2920f1e4aa36b4c836dee017ae57a660ac5f393ec3cca5",
@@ -539,17 +544,17 @@
   "spiceography:potency/zedoary.json": "2237e836999339fae74029b44364c4450c25018fcd60468648edc3261e85ca8e"
  },
  "counts": {
-  "ingredients": 463,
-  "claims": 730,
+  "ingredients": 468,
+  "claims": 731,
   "aroma_groups": 179,
-  "flavor_words": 1162,
+  "flavor_words": 1179,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
   "crosswalk": 9,
   "formulas": 158,
   "pairings": 521,
-  "flavor_profiles": 472,
-  "sources": 655
+  "flavor_profiles": 477,
+  "sources": 662
  }
 }

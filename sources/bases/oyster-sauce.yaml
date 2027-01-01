@@ -1,0 +1,25 @@
+id: sauce/oyster-sauce
+name: Oyster sauce
+aliases: []
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: oyster-sauce
+neutral: false
+words:
+- word: savory
+  quote: The reduced oysters in oyster sauce enable it to give a rich savory flavor to any dish
+  source: sp-oyster-sauce
+- word: briny
+  quote: While it does not taste fishy, it does have a briny aroma.
+  source: sp-oyster-sauce
+- word: salty
+  quote: Oyster sauce is salty but less salty than soy sauce and sweeter than it too.
+  source: sp-oyster-sauce
+- word: caramelized
+  quote: A pure oyster sauce should also have a strong caramelized flavor as a result of the reduction process.
+  source: sp-oyster-sauce
+held:
+- note: >-
+    "Rich" in "a rich savory flavor" describes the savory taste, not
+    creaminess, so Rich isn't recorded. "Sweeter" is only relative to soy
+    sauce, so Sweet comes from "caramelized" alone.

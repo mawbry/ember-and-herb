@@ -211,6 +211,10 @@
    "note": "The page calls gochujang spicy and lists sweet rice as an ingredient, but doesn't describe its taste as sweet, so Sweet isn't recorded. \"Spicy\" is chile heat, which the bench reads from SHU only."
   },
   {
+   "subject": "sauce/hoisin",
+   "note": "The showdown page says hoisin may have a mild heat from chili peppers, but there's no sourced SHU figure, so the bench counts it as adding no heat."
+  },
+  {
    "subject": "acid/lemon-juice",
    "direction": "Bright",
    "reason": "No source I opened calls lemon juice citrusy or bright in so many words (same gap as lime juice)."
@@ -219,6 +223,10 @@
    "subject": "acid/lime-juice",
    "direction": "Bright",
    "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
+  },
+  {
+   "subject": "sauce/oyster-sauce",
+   "note": "\"Rich\" in \"a rich savory flavor\" describes the savory taste, not creaminess, so Rich isn't recorded. \"Sweeter\" is only relative to soy sauce, so Sweet comes from \"caramelized\" alone."
   },
   {
    "subject": "liquid/pickle-brine",
@@ -239,11 +247,23 @@
    "note": "Source is the California raisin trade board, so it speaks for California raisins."
   },
   {
+   "subject": "spirit/red-wine",
+   "note": "No general source found yet for red wine's fruit notes. Wine guides describe single grapes (Chianti fruity and earthy, Zinfandel jammy), not red wine as a whole, so Fruity isn't recorded."
+  },
+  {
    "subject": "allium/shallot",
    "direction": "Bitter",
    "source": "illinois-onions",
    "quote": "They're mild in flavor and shouldn't be overcooked or they will turn bitter.",
    "reason": "Bitter only describes overcooked shallots, a cooking fault, so it isn't counted (the same call as carrot's stress bitterness)."
+  },
+  {
+   "subject": "sauce/teriyaki",
+   "note": "The showdown page calls teriyaki \"usually somewhat acidic\". Left out for now because it's the only sour note and reads as a claim about acid content, which the bench keeps away from."
+  },
+  {
+   "subject": "sauce/teriyaki",
+   "note": "Garlic's \"pungent earthiness\" applies only to versions made with garlic, so it isn't recorded."
   },
   {
    "subject": "spirit/white-wine",
