@@ -13342,6 +13342,54 @@
  },
  {
   "subject": "spirit/red-wine",
+  "word": "red fruit",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Red Fruit",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "black fruit",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Black Fruit",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "earthiness",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Earthiness",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
+  "word": "astringency",
+  "layer": "sourced",
+  "quote": "You can basically sum up the flavor of different red wines by the presence of the following traits: … Astringency",
+  "source_ids": [
+   "src-a3b5015ad7"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spirit/red-wine",
   "word": "tannins",
   "layer": "sourced",
   "quote": "The acid and tannins in cooking wine can help to soften the muscle fibers of the pot roast",
@@ -14022,6 +14070,43 @@
   ],
   "directions": [
    "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "citrus fruit",
+  "layer": "sourced",
+  "quote": "most white wine aromas can be categorized in the following 10 groups: … Citrus Fruit",
+  "source_ids": [
+   "src-59b96a7ecf"
+  ],
+  "directions": [
+   "Bright",
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "stone fruit",
+  "layer": "sourced",
+  "quote": "most white wine aromas can be categorized in the following 10 groups: … Stone Fruit",
+  "source_ids": [
+   "src-59b96a7ecf"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "acidic",
+  "layer": "sourced",
+  "quote": "the dry white wine used in this hearty stew leaves behind a mildly acidic flavor",
+  "source_ids": [
+   "src-a7ad8a2b97"
+  ],
+  "directions": [
+   "Sour"
   ]
  },
  {

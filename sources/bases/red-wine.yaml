@@ -7,6 +7,18 @@ hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
 words:
+- word: red fruit
+  quote: "You can basically sum up the flavor of different red wines by the presence of the following traits: … Red Fruit"
+  source: winefolly-red-profiles
+- word: black fruit
+  quote: "You can basically sum up the flavor of different red wines by the presence of the following traits: … Black Fruit"
+  source: winefolly-red-profiles
+- word: earthiness
+  quote: "You can basically sum up the flavor of different red wines by the presence of the following traits: … Earthiness"
+  source: winefolly-red-profiles
+- word: astringency
+  quote: "You can basically sum up the flavor of different red wines by the presence of the following traits: … Astringency"
+  source: winefolly-red-profiles
 - word: tannins
   quote: The acid and tannins in cooking wine can help to soften the muscle fibers of the pot roast
   source: sp-pot-roast-spices
@@ -15,6 +27,7 @@ words:
   source: sp-pot-roast-spices
 held:
 - note: >-
-    No general source found yet for red wine's fruit notes. Wine guides
-    describe single grapes (Chianti fruity and earthy, Zinfandel jammy), not
-    red wine as a whole, so Fruity isn't recorded.
+    General notes only: wine changes with the grape (Matt, 1 Jan 2027). Wine
+    Folly's list also has floral, herbaceous, pepper/spice, baking spice and
+    leathery traits. Those show up in some reds and not others, so only the
+    fruit, earthiness and astringency are recorded.

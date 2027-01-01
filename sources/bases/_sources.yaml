@@ -683,3 +683,24 @@ sp-pot-roast-spices:
   kind: owned
   license: owned
   license_note: "Matt's own site"
+winefolly-red-profiles:
+  title: "Flavor Profiles of Red Wines (Madeline Puckette, modified 21 Jun 2020)"
+  publisher: "Wine Folly"
+  url: "https://winefolly.com/deep-dive/red-wine-flavor-profiles/"
+  kind: publication
+  license: facts_only
+  license_note: "Publisher page; facts and a short quote only"
+winefolly-white-profiles:
+  title: "Flavor Profiles of White Wines (Madeline Puckette, modified 27 Nov 2019)"
+  publisher: "Wine Folly"
+  url: "https://winefolly.com/tips/flavor-profiles-of-white-wines/"
+  kind: publication
+  license: facts_only
+  license_note: "Publisher page; facts and a short quote only"
+foodnetwork-wine:
+  title: "Cooking with Wine (Ultimate Wine Guide)"
+  publisher: "Food Network"
+  url: "https://www.foodnetwork.com/recipes/packages/ultimate-wine-guide/cooking-with-wine"
+  kind: publication
+  license: facts_only
+  license_note: "Publisher page; facts and a short quote only"

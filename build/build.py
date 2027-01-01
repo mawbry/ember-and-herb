@@ -78,7 +78,7 @@ TERM_DIRECTIONS = [
     (r"(smok|charred|campfire|tarry)", ["Smoky"]),
     (r"(salt|briny|mineral)", ["Salty"]),
     (r"(sour|tart|tang|acid|vinegar)", ["Sour"]),
-    (r"(bitter|astringent|medicinal|medical|harsh|tannic|tannin)", ["Bitter"]),
+    (r"(bitter|astring|medicinal|medical|harsh|tannic|tannin)", ["Bitter"]),
     (r"(pungen|pepper|sharp|numb|tingl|biting|horseradish|radish|mustard|sulfur|sulphur|eggy|garlic|onion|allium|bite|ginger)", ["Pungent"]),
 ]
 HEAT_WORDS = r"(\bhot\b|heat|fiery|burn(?!t))"  # capsaicin-type heat: Pungent only for non-capsicum

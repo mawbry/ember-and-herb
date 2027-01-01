@@ -248,7 +248,7 @@
   },
   {
    "subject": "spirit/red-wine",
-   "note": "No general source found yet for red wine's fruit notes. Wine guides describe single grapes (Chianti fruity and earthy, Zinfandel jammy), not red wine as a whole, so Fruity isn't recorded."
+   "note": "General notes only: wine changes with the grape (Matt, 1 Jan 2027). Wine Folly's list also has floral, herbaceous, pepper/spice, baking spice and leathery traits. Those show up in some reds and not others, so only the fruit, earthiness and astringency are recorded."
   },
   {
    "subject": "allium/shallot",
@@ -267,7 +267,7 @@
   },
   {
    "subject": "spirit/white-wine",
-   "note": "Wine Folly's 'mineral' is left out because the word list would read it as Salty. No Sour word yet."
+   "note": "General notes only: wine changes with the grape (Matt, 1 Jan 2027). Wine Folly's list also has tropical fruit, honey, creaminess, minerality, bitterness, herbaceous and floral groups, which vary by wine, so only citrus and stone fruit are recorded. 'Mineral' is also left out because the word list would read it as Salty."
   }
  ]
 }

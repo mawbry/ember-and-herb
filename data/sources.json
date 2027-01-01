@@ -2544,6 +2544,18 @@
   "found_in": "spiceography:cloves"
  },
  {
+  "id": "src-59b96a7ecf",
+  "title": "Flavor Profiles of White Wines (Madeline Puckette, modified 27 Nov 2019)",
+  "publisher": "Wine Folly",
+  "url": "https://winefolly.com/tips/flavor-profiles-of-white-wines/",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Publisher page; facts and a short quote only",
+  "found_in": "bases:white-wine.yaml"
+ },
+ {
   "id": "src-59e40060ad",
   "title": "Is Paprika Spicy?",
   "publisher": "PepperScale",
@@ -4812,6 +4824,18 @@
   "found_in": "spiceography:lovage"
  },
  {
+  "id": "src-a3b5015ad7",
+  "title": "Flavor Profiles of Red Wines (Madeline Puckette, modified 21 Jun 2020)",
+  "publisher": "Wine Folly",
+  "url": "https://winefolly.com/deep-dive/red-wine-flavor-profiles/",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Publisher page; facts and a short quote only",
+  "found_in": "bases:red-wine.yaml"
+ },
+ {
   "id": "src-a402a6fa23",
   "title": "Homemade Rasam Powder (video recipe)",
   "publisher": "TarlaDalal.com",
@@ -4882,6 +4906,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:jerk-seasoning"
+ },
+ {
+  "id": "src-a7ad8a2b97",
+  "title": "Cooking with Wine (Ultimate Wine Guide)",
+  "publisher": "Food Network",
+  "url": "https://www.foodnetwork.com/recipes/packages/ultimate-wine-guide/cooking-with-wine",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Publisher page; facts and a short quote only",
+  "found_in": "bases:white-wine.yaml"
  },
  {
   "id": "src-a7fc58e224",

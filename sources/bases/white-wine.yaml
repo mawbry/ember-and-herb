@@ -10,6 +10,19 @@ words:
 - word: fruity
   quote: Crisp, dry white wines like Pinot Grigio add a fruity, mineral character
   source: winefolly-white
+- word: citrus fruit
+  quote: "most white wine aromas can be categorized in the following 10 groups: … Citrus Fruit"
+  source: winefolly-white-profiles
+- word: stone fruit
+  quote: "most white wine aromas can be categorized in the following 10 groups: … Stone Fruit"
+  source: winefolly-white-profiles
+- word: acidic
+  quote: the dry white wine used in this hearty stew leaves behind a mildly acidic flavor
+  source: foodnetwork-wine
 held:
-- note: Wine Folly's 'mineral' is left out because the word list would read it as Salty. No Sour word
-    yet.
+- note: >-
+    General notes only: wine changes with the grape (Matt, 1 Jan 2027). Wine
+    Folly's list also has tropical fruit, honey, creaminess, minerality,
+    bitterness, herbaceous and floral groups, which vary by wine, so only
+    citrus and stone fruit are recorded. 'Mineral' is also left out because
+    the word list would read it as Salty.

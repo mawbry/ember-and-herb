@@ -1,7 +1,7 @@
 {
  "built": "2027-01-01",
  "inputs": {
-  "bases:_sources.yaml": "3277fbe67468eef320b4bcbe3b6ef0d83b2acd5b3cc0b265979c641968baa283",
+  "bases:_sources.yaml": "36f15951a9fa07c2c16cc4bcb2fd03428705cf8ab2616e674c903d8efb8066a6",
   "bases:agave.yaml": "5cfef3f816e264de450e60edf6737b55cfceb50253a721e9f34b72fd0ad78189",
   "bases:almond.yaml": "d2d1928c6ab031c1fb884f10d695f7ac507af1a2306f906a608ba9ba086c9cd3",
   "bases:anchovy.yaml": "a115554884394f9c0c6c5d37b8961a96d77f34512273340e9224705b496b2a1e",
@@ -91,7 +91,7 @@
   "bases:red-onion.yaml": "920a0ae6fad6ca4265f411470c218550bc784bedcac90217cf28b7cfa3fd231d",
   "bases:red-palm-oil.yaml": "690e032de52d44f63bcc67eb8c45a811b938f2d596c346b8a63f732692922c53",
   "bases:red-wine-vinegar.yaml": "20364b9a56d40b3aba6fbcf9fb66621a8e128a4ed88c0bd8774fc0ff01d62ebb",
-  "bases:red-wine.yaml": "822136867c62690a6bdfc949afdb81f2fc8e3efb95c2db8c066b5d3bbf255c5a",
+  "bases:red-wine.yaml": "98b05a2fa12ac8974d03ad52d2f101158930c1d1b7c53df06174818f1149e84d",
   "bases:rice-vinegar.yaml": "2f874c6e74b100e5662bb1248ba343c0439edb08162b13e21e056304c105eb92",
   "bases:roasted-red-pepper.yaml": "e838b29b3082d7cd5ff3c8d71b9d8c89902ba2439b97ca260445aa882f81d23a",
   "bases:roasted-tomato.yaml": "78399ad3083f9ea619e0fb5717bb3dc87d2c967179e1876b232985bbcc0d8982",
@@ -117,7 +117,7 @@
   "bases:water.yaml": "ceb5880c8b55b42de9756c10506e0591da3aaed9c8e35ae3dba1965f10793752",
   "bases:watermelon.yaml": "6f6a8a7cb8b03ab9880f80773fa4ccbd7f1709075623e30d9134e273f05b35f9",
   "bases:white-wine-vinegar.yaml": "5d74912dd3a7ef372fb1ff1770c50e761b09f0f6909e80a334ba9c6337508121",
-  "bases:white-wine.yaml": "22e996a90786b912c69c9b57ea10a57af6d7b632d17bb1915ecbe88cd4de4dcd",
+  "bases:white-wine.yaml": "ff982ec008b2d65824ca6ce672921a0ed4c7a516970b217216ee57fd2df088a7",
   "bases:worcestershire-sauce.yaml": "9a223362af5fbae51da28068e5e3909bded0e6dfced945e6492d00d86e3cbf2e",
   "bases:yellow-mustard.yaml": "b03487ee189242a3921b92d0c220283183ab38c1255196413fce02e609f0b776",
   "bases:yogurt.yaml": "a53dbc7cabf8ce753f96180ba8b004d1281efa5240915bd2fb4080270b726536",
@@ -547,7 +547,7 @@
   "ingredients": 468,
   "claims": 731,
   "aroma_groups": 179,
-  "flavor_words": 1179,
+  "flavor_words": 1186,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
@@ -555,6 +555,6 @@
   "formulas": 158,
   "pairings": 521,
   "flavor_profiles": 477,
-  "sources": 662
+  "sources": 665
  }
 }
