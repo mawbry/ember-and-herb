@@ -1596,6 +1596,18 @@
   "found_in": "spiceography:garlic-salt"
  },
  {
+  "id": "src-363f8bf8cf",
+  "title": "Flavor & Functionality Information",
+  "publisher": "California Raisins (Raisin Administrative Committee)",
+  "url": "https://calraisins.org/professionals/culinary/flavor-information/",
+  "kind": "trade",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Trade board page; facts and a short quote only",
+  "found_in": "bases:raisin.yaml"
+ },
+ {
   "id": "src-365dcd6227",
   "title": "Large cardamom",
   "publisher": "ICAR-Indian Institute of Spices Research, Kozhikode",
@@ -3480,6 +3492,18 @@
   "found_in": "spiceography:panch-phoran"
  },
  {
+  "id": "src-7ed479fcae",
+  "title": "Dry White Wine for Cooking (Madeline Puckette, updated 7 Apr 2025)",
+  "publisher": "Wine Folly",
+  "url": "https://winefolly.com/tutorial/dry-white-wine-for-cooking/",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Publisher page; facts and a short quote only",
+  "found_in": "bases:white-wine.yaml"
+ },
+ {
   "id": "src-7ef3a434ef",
   "title": "US Plant Patent PP28,363: Mint plant named 'Jefferson Spearmint' (granted 5 Sep 2017)",
   "publisher": "United States Patent and Trademark Office, via Google Patents",
@@ -3742,6 +3766,18 @@
   "license": "cc_by_nc_sa",
   "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:allspice"
+ },
+ {
+  "id": "src-8ae87cd191",
+  "title": "SPICEography profile: Curing Salt: What Pink Curing Salt Is, Cure #1 vs. Cure #2, and How Much to Use",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/curing-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:curing-salt"
  },
  {
   "id": "src-8ae9e84530",
@@ -4102,6 +4138,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:summer-savory"
+ },
+ {
+  "id": "src-92b9340f9e",
+  "title": "Spaghetti With Green Tomato Sauce (Kristy Mucci, 24 Apr 2026)",
+  "publisher": "Saveur",
+  "url": "https://www.saveur.com/green-tomatoes",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Magazine page; facts and a short quote only",
+  "found_in": "bases:green-tomato.yaml"
  },
  {
   "id": "src-9357d0baac",
@@ -5532,6 +5580,18 @@
   "found_in": "spiceography:lemon-balm"
  },
  {
+  "id": "src-c07ad99912",
+  "title": "SPICEography profile: Pickling Salt: Why Canning Guides Call for It, and What It Replaces",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/pickling-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:pickling-salt"
+ },
+ {
   "id": "src-c107a67110",
   "title": "Poppy (Papaver somniferum L.), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -5578,6 +5638,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:advieh"
+ },
+ {
+  "id": "src-c332cdbb5c",
+  "title": "How to Use Leftover Pickle Brine",
+  "publisher": "America's Test Kitchen",
+  "url": "https://www.americastestkitchen.com/how_tos/11830-how-to-use-leftover-pickle-brine",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Publisher page; facts and a short quote only",
+  "found_in": "bases:pickle-brine.yaml"
  },
  {
   "id": "src-c3770a6319",

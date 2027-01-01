@@ -606,3 +606,31 @@ usu-plums:
   kind: extension
   license: facts_only
   license_note: "University extension page; facts and a short quote only"
+calraisins-flavor:
+  title: "Flavor & Functionality Information"
+  publisher: "California Raisins (Raisin Administrative Committee)"
+  url: "https://calraisins.org/professionals/culinary/flavor-information/"
+  kind: trade
+  license: facts_only
+  license_note: "Trade board page; facts and a short quote only"
+saveur-green-tomato:
+  title: "Spaghetti With Green Tomato Sauce (Kristy Mucci, 24 Apr 2026)"
+  publisher: "Saveur"
+  url: "https://www.saveur.com/green-tomatoes"
+  kind: publication
+  license: facts_only
+  license_note: "Magazine page; facts and a short quote only"
+winefolly-white:
+  title: "Dry White Wine for Cooking (Madeline Puckette, updated 7 Apr 2025)"
+  publisher: "Wine Folly"
+  url: "https://winefolly.com/tutorial/dry-white-wine-for-cooking/"
+  kind: publication
+  license: facts_only
+  license_note: "Publisher page; facts and a short quote only"
+atk-pickle-brine:
+  title: "How to Use Leftover Pickle Brine"
+  publisher: "America's Test Kitchen"
+  url: "https://www.americastestkitchen.com/how_tos/11830-how-to-use-leftover-pickle-brine"
+  kind: publication
+  license: facts_only
+  license_note: "Publisher page; facts and a short quote only"

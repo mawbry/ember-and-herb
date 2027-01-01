@@ -6555,6 +6555,18 @@
   ]
  },
  {
+  "subject": "salt/curing-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "It's ordinary salt with a small, measured amount of sodium nitrite",
+  "source_ids": [
+   "src-8ae87cd191"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "herb/curry-leaves",
   "word": "citrusy",
   "layer": "sourced",
@@ -9507,6 +9519,18 @@
   ]
  },
  {
+  "subject": "salt/pickling-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "ATK's tasters couldn't taste a difference between iodized and noniodized salt, so the case for pickling salt rests on clarity and color, not flavor.",
+  "source_ids": [
+   "src-c07ad99912"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "herb/pineapple-sage",
   "word": "pineapple",
   "layer": "sourced",
@@ -12237,6 +12261,30 @@
   ]
  },
  {
+  "subject": "vegetable/green-tomato",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Unripe and unabashedly tart, these firm summer fruits add bright, punchy notes to pasta",
+  "source_ids": [
+   "src-92b9340f9e"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "vegetable/green-tomato",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "Unripe and unabashedly tart, these firm summer fruits add bright, punchy notes to pasta",
+  "source_ids": [
+   "src-92b9340f9e"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
   "subject": "fruit/guava",
   "word": "sweet",
   "layer": "sourced",
@@ -12931,6 +12979,18 @@
   ]
  },
  {
+  "subject": "liquid/pickle-brine",
+  "word": "salty",
+  "layer": "sourced",
+  "quote": "some brines are extremely salty",
+  "source_ids": [
+   "src-c332cdbb5c"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "fruit/pineapple",
   "word": "bright",
   "layer": "sourced",
@@ -13010,6 +13070,30 @@
   "quote": "pumpkin seeds, pepitas (toasted seeds that meet the mulato’s nutty-roasted compounds)",
   "source_ids": [
    "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "fruit/raisin",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Sun-dried, naturally sweet California Raisins are always an excellent choice in the professional kitchen.",
+  "source_ids": [
+   "src-363f8bf8cf"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/raisin",
+  "word": "earthiness",
+  "layer": "sourced",
+  "quote": "They can exhibit a rich earthiness that adds surprising character and depth to dishes",
+  "source_ids": [
+   "src-363f8bf8cf"
   ],
   "directions": [
    "Earthy"
@@ -13722,6 +13806,18 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Crisp, dry white wines like Pinot Grigio add a fruity, mineral character",
+  "source_ids": [
+   "src-7ed479fcae"
+  ],
+  "directions": [
+   "Fruity"
   ]
  },
  {

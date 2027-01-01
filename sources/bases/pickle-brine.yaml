@@ -7,6 +7,10 @@ kind: liquid
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: salty
+  quote: some brines are extremely salty
+  source: atk-pickle-brine
 held:
-- note: No source I opened describes pickle brine flavor in general.
+- note: ATK names vinegar, salt and sugar as the main ingredients but only describes the taste as salty;
+    no source I opened calls it sour.

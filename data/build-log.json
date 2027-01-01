@@ -211,10 +211,6 @@
    "note": "The page calls gochujang spicy and lists sweet rice as an ingredient, but doesn't describe its taste as sweet, so Sweet isn't recorded. \"Spicy\" is chile heat, which the bench reads from SHU only."
   },
   {
-   "subject": "vegetable/green-tomato",
-   "note": "No source I opened describes green tomato flavor. The pairing tool's note for it is a derived suggestion, not the book."
-  },
-  {
    "subject": "acid/lemon-juice",
    "direction": "Bright",
    "reason": "No source I opened calls lemon juice citrusy or bright in so many words (same gap as lime juice)."
@@ -226,7 +222,7 @@
   },
   {
    "subject": "liquid/pickle-brine",
-   "note": "No source I opened describes pickle brine flavor in general."
+   "note": "ATK names vinegar, salt and sugar as the main ingredients but only describes the taste as salty; no source I opened calls it sour."
   },
   {
    "subject": "fruit/plum",
@@ -240,7 +236,7 @@
   },
   {
    "subject": "fruit/raisin",
-   "note": "No source I opened describes raisin flavor. Illinois Extension only says the sugars are concentrated, which isn't a flavor word."
+   "note": "Source is the California raisin trade board, so it speaks for California raisins."
   },
   {
    "subject": "allium/shallot",
@@ -251,7 +247,7 @@
   },
   {
    "subject": "spirit/white-wine",
-   "note": "The book mentions \"a herbaceous white wine\" as one style, not white wine in general."
+   "note": "Wine Folly's 'mineral' is left out because the word list would read it as Salty. No Sour word yet."
   }
  ]
 }
