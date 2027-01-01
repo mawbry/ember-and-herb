@@ -13,11 +13,13 @@
 
 export const FREE_SAVE_LIMIT = 10;
 export const PRO_PRICE = "$3 a month or $20 a year";
-// Zylvie product pages in the Flavor Architect store. After paying, Zylvie sends buyers
-// to /bench/?welcome=pro.
+// Zylvie cart links on our own checkout domain (checkout.flavorarchitect.com is a CNAME to
+// domains.zylvie.com, set as the Flavor Architect brand's custom domain in Zylvie > White
+// Label). They skip Zylvie's product pages; the product page is /pro/. After paying, Zylvie
+// sends buyers to /bench/?welcome=pro.
 export const PRO_CHECKOUT = {
-  monthly: "https://zylvie.com/flavorarchitect/p/pro-monthly",
-  yearly: "https://zylvie.com/flavorarchitect/p/pro-yearly",
+  monthly: "https://checkout.flavorarchitect.com/cart/add/6maBDR8W",
+  yearly: "https://checkout.flavorarchitect.com/cart/add/P0Kdn1m2",
 };
 
 const API_READY = true;

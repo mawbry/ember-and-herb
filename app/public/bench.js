@@ -1160,7 +1160,7 @@ function proLocked(what) {
   return el("div", { class: "pro-locked" },
     el("p", { text: what }),
     el("p", { class: "hint" }, `Part of Flavor Architect Pro (${PRO_PRICE}). `,
-      el("a", { href: "/#pricing", text: "Get Pro" })));
+      el("a", { href: "/pro/", text: "Get Pro" })));
 }
 
 function renderScaler(c) {

@@ -82,3 +82,4 @@ a.btn { display: inline-block; text-decoration: none; }
 .closing-inner { display: flex; align-items: center; justify-content: space-between; gap: 16px; flex-wrap: wrap; }
 .closing h2 { margin: 0; }
 .home-foot { padding-top: 24px; border-top: 1px solid var(--line); max-width: 1140px; }
+.pro-more { margin: 0 0 14px; }
