@@ -162,13 +162,17 @@ PEPPERSCALE_SOURCES = {
                   "publisher": "PepperScale", "url": "https://pepperscale.com/chili-flakes-substitute/"},
     "ps-how-hot-sriracha": {"title": "How Hot Is Sriracha?", "publisher": "PepperScale",
                             "url": "https://pepperscale.com/how-hot-is-sriracha/"},
+    "ps-sauce-ranges": {"title": "PepperScale heat ranges for bottled sauces with no published figure (supplied by Matt Bray, 1 Jan 2027)",
+                        "publisher": "PepperScale"},
     "ps-product-ranges": {"title": "PepperScale heat ranges for chile products (supplied by Matt Bray, 1 Jan 2027)",
                           "publisher": "PepperScale"},  # no URL: keeps it a separate source record
 }
 # Chile products with no spine row that still get a PepperScale headline range.
 # Supplied by Matt (PepperScale), 1 Jan 2027. PepperScale is authoritative on heat.
 # Bottled sauces (base rows) with a PepperScale heat range.
-BASE_SHU = {"sauce/sriracha": (1000, 2500, "ps-how-hot-sriracha")}
+BASE_SHU = {"sauce/sriracha": (1000, 2500, "ps-how-hot-sriracha"),
+            # No published figure; range supplied by Matt Bray, 1 Jan 2027.
+            "sauce/thai-sweet-chili-sauce": (500, 2500, "ps-sauce-ranges")}
 # Chile products a source calls flavor-neutral: they add heat, not a flavor
 # direction, and the bench says so instead of "no notes" (Matt, 1 Jan 2027).
 HEAT_ONLY = {"red-pepper-flakes": {

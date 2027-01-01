@@ -1,0 +1,20 @@
+id: sauce/liquid-smoke
+name: Liquid smoke
+aliases:
+- liquid smoke flavoring
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: smoky
+  quote: With a taste that's almost more smoky than smoke
+  source: tastingtable-liquid-smoke
+- word: meaty
+  quote: distinctive meaty, salty flavor
+  source: isu-liquid-smoke
+held:
+- note: >-
+    Iowa State also calls it salty, but many bottles are just smoke and water
+    (Tasting Table), so Salty isn't recorded. Flavor shifts with the wood
+    (hickory, mesquite, pecan).

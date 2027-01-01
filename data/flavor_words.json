@@ -12537,6 +12537,30 @@
   ]
  },
  {
+  "subject": "sauce/liquid-smoke",
+  "word": "smoky",
+  "layer": "sourced",
+  "quote": "With a taste that's almost more smoky than smoke",
+  "source_ids": [
+   "src-e71f56c805"
+  ],
+  "directions": [
+   "Smoky"
+  ]
+ },
+ {
+  "subject": "sauce/liquid-smoke",
+  "word": "meaty",
+  "layer": "sourced",
+  "quote": "distinctive meaty, salty flavor",
+  "source_ids": [
+   "src-ba8a74285e"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
   "subject": "acid/malt-vinegar",
   "word": "toasted",
   "layer": "sourced",
@@ -13795,6 +13819,42 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "sauce/thai-sweet-chili-sauce",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Sweet and tangy, with garlic, a little carrot sweetness and a mild chili kick.",
+  "source_ids": [
+   "src-723af67d6e"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "sauce/thai-sweet-chili-sauce",
+  "word": "tangy",
+  "layer": "sourced",
+  "quote": "Sweet and tangy, with garlic, a little carrot sweetness and a mild chili kick.",
+  "source_ids": [
+   "src-723af67d6e"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "sauce/thai-sweet-chili-sauce",
+  "word": "garlic",
+  "layer": "sourced",
+  "quote": "Sweet and tangy, with garlic, a little carrot sweetness and a mild chili kick.",
+  "source_ids": [
+   "src-723af67d6e"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
