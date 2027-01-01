@@ -251,6 +251,11 @@ def main():
             row["empty"] = p["empty_state"]
         if p.get("neutral"):
             row["neutral"] = True
+        if p.get("heat_only"):
+            ho = p["heat_only"]
+            srec = sources.get(ho["source_ids"][0]) if ho["source_ids"] else None
+            row["heatOnly"] = {"quote": ho["quote"], "url": srec.get("url") if srec else None,
+                               "publisher": srec.get("publisher") if srec else None}
         if site == "ember-and-herb":
             # Bases are authored here, so the bench credits their word sources directly.
             seen, cred = set(), []

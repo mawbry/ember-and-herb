@@ -119,7 +119,7 @@ function compute() {
     const s = share.get(it.key);
     if (ing && ing.words) covWords += s;
     else if (ing && ing.scores) covScores += s;
-    else if (ing && ing.neutral) { covNeutral += s; neutral.push(ing.name); }
+    else if (ing && (ing.neutral || ing.heatOnly)) { covNeutral += s; neutral.push(ing.name); }
     else { covNone += s; noData.push(ing ? ing.name : it.name); }
     if (!ing) continue;
     for (const d of DIRS) {
@@ -173,6 +173,9 @@ function renderRows(c) {
       heatChip(ing),
       ing && ing.empty ? el("span", { text: ing.empty }) : null,
       ing && ing.neutral ? el("span", { text: "Neutral: dilutes the mix, adds no flavor direction" }) : null,
+      ing && ing.heatOnly ? el("span", { title: `"${ing.heatOnly.quote}"` }, "Heat only: ",
+        ing.heatOnly.url ? el("a", { href: ing.heatOnly.url, target: "_blank", rel: "noopener", text: ing.heatOnly.publisher || "source" }) : "its source",
+        " calls its flavor neutral") : null,
       ing && ing.credit && ing.credit.length ? el("span", {}, "Notes from ",
         ing.credit.flatMap((c, i) => [i ? ", " : "", el("a", { href: c.url, target: "_blank", rel: "noopener", text: c.publisher })])) : null,
       it.note ? el("span", { class: "warn", text: `source: "${it.note}"` }) : null,
@@ -350,7 +353,7 @@ function renderCoverage(c) {
   const parts = [];
   if (c.cov.words) parts.push(`${fmtPct(c.cov.words)} has sourced notes`);
   if (c.cov.scores) parts.push(`${fmtPct(c.cov.scores)} has pepper scores`);
-  if (c.cov.neutral) parts.push(`${fmtPct(c.cov.neutral)} is neutral and adds no flavor direction (${c.cov.neutralNames.join(", ")})`);
+  if (c.cov.neutral) parts.push(`${fmtPct(c.cov.neutral)} is neutral in flavor and adds no flavor direction (${c.cov.neutralNames.join(", ")})`);
   if (c.cov.none) parts.push(`${fmtPct(c.cov.none)} has no flavor data yet (${c.cov.noData.join(", ")})`);
   fill(p, 
     el("span", { text: `Of this mix, ${parts.join("; ")}.` }),

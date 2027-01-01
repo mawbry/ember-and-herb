@@ -158,11 +158,18 @@ PEPPERSCALE_SOURCES = {
                            "publisher": "PepperScale", "url": "https://pepperscale.com/"},
     "ps-sauce-lab": {"title": "PepperScale Hot Sauce Lab, sauce label reviews", "publisher": "PepperScale",
                      "url": "https://pepperscale.com/"},
+    "ps-flakes": {"title": "What's A Good Chili Flakes Substitute? (Matt Bray, updated 24 Aug 2026)",
+                  "publisher": "PepperScale", "url": "https://pepperscale.com/chili-flakes-substitute/"},
     "ps-product-ranges": {"title": "PepperScale heat ranges for chile products (supplied by Matt Bray, 1 Jan 2027)",
                           "publisher": "PepperScale"},  # no URL: keeps it a separate source record
 }
 # Chile products with no spine row that still get a PepperScale headline range.
 # Supplied by Matt (PepperScale), 1 Jan 2027. PepperScale is authoritative on heat.
+# Chile products a source calls flavor-neutral: they add heat, not a flavor
+# direction, and the bench says so instead of "no notes" (Matt, 1 Jan 2027).
+HEAT_ONLY = {"red-pepper-flakes": {
+    "quote": "its flavor is rather neutral (like crushed red pepper) compared to other chilies",
+    "source": "ps-flakes"}}
 PRODUCT_SHU = {"chipotle-powder": (2500, 8000), "paprika": (100, 500), "gochugaru": (1500, 10000),
                "red-pepper-flakes": (15000, 30000), "smoked-paprika": (100, 500)}
 
@@ -665,6 +672,8 @@ def main():
         comp_by[c["subject"]].append(c)
     subjects = [i["id"] for i in out["ingredients"]] + [f["id"] for f in out["ingredient_forms"]]
     neutral_ids = {i["id"]: True for i in out["ingredients"] if i.get("neutral")}
+    heat_only = {f"capsicum/{k}": {"quote": v["quote"], "source_ids": [use(ps_src[v["source"]])]}
+                 for k, v in HEAT_ONLY.items()}
     for subj in subjects:
         sourced = {w["word"] for w in words_by[subj] if w["layer"] == "sourced"}
         tagged = {w["word"] for w in words_by[subj] if w["layer"] == "editorial_tag"}
@@ -703,7 +712,8 @@ def main():
             "heat_claims": [{"min": c["min"], "max": c["max"], "value_text": c["value_text"], "unit": c["unit"],
                              "kind": c["kind"], "scope": c["scope"], "source_ids": c["source_ids"]}
                             for c in shu] if heat_display in ("sources_differ", "single_source") else None,
-            "empty_state": None if (sourced or tagged or sc) else "No sourced flavor notes yet",
+            "empty_state": None if (sourced or tagged or sc or subj in heat_only) else "No sourced flavor notes yet",
+            "heat_only": heat_only.get(subj),
             "neutral": neutral_ids.get(subj, False),
         })
 

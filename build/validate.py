@@ -68,7 +68,7 @@ for p in load("flavor_profiles"):
     if p["subject"].startswith("capsicum/") and "#" not in p["subject"]:
         check(p["heat_display"] is not None, f"capsicum without heat_display: {p['subject']}")
         check((p["heat_display"] == "headline") == bool(p["heat_shu"]), f"heat_display mismatch on {p['subject']}")
-    has = p["sourced_word_counts"] or p["editorial_tag_counts"] or p["editorial_scores"]
+    has = p["sourced_word_counts"] or p["editorial_tag_counts"] or p["editorial_scores"] or p.get("heat_only")
     check(bool(has) != bool(p["empty_state"]), f"empty_state wrong on {p['subject']}")
 
 # Bases: sourced words only, paid-use license, no safety or acidity data
