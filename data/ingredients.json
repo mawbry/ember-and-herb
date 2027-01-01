@@ -6817,6 +6817,27 @@
   "hot_sauce_lab_id": null
  },
  {
+  "id": "sauce/liquid-smoke",
+  "name": "Liquid smoke",
+  "aliases": [
+   "liquid smoke flavoring"
+  ],
+  "kind": "sauce",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "liquid-smoke",
+  "profile_url": null,
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
   "id": "acid/malt-vinegar",
   "name": "Malt vinegar",
   "aliases": [],
@@ -7872,6 +7893,29 @@
   "home_site": "ember-and-herb",
   "home_slug": "teriyaki",
   "profile_url": "https://www.spiceography.com/teriyaki-sauce/",
+  "pod_form": null,
+  "is_base": true,
+  "neutral": false,
+  "hot_sauce_lab_id": null
+ },
+ {
+  "id": "sauce/thai-sweet-chili-sauce",
+  "name": "Thai sweet chili sauce",
+  "aliases": [
+   "thai chili sauce",
+   "sweet chili sauce",
+   "nam chim kai"
+  ],
+  "kind": "sauce",
+  "is_product": false,
+  "genus": null,
+  "species": null,
+  "family": null,
+  "origin": null,
+  "ornamental": false,
+  "home_site": "ember-and-herb",
+  "home_slug": "thai-sweet-chili-sauce",
+  "profile_url": null,
   "pod_form": null,
   "is_base": true,
   "neutral": false,

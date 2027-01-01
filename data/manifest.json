@@ -1,7 +1,7 @@
 {
  "built": "2027-01-01",
  "inputs": {
-  "bases:_sources.yaml": "36f15951a9fa07c2c16cc4bcb2fd03428705cf8ab2616e674c903d8efb8066a6",
+  "bases:_sources.yaml": "1e1558d7a867a26ee7e9300298d50ae9e25725da4d37efee938f00b61f5722d2",
   "bases:agave.yaml": "5cfef3f816e264de450e60edf6737b55cfceb50253a721e9f34b72fd0ad78189",
   "bases:almond.yaml": "d2d1928c6ab031c1fb884f10d695f7ac507af1a2306f906a608ba9ba086c9cd3",
   "bases:anchovy.yaml": "a115554884394f9c0c6c5d37b8961a96d77f34512273340e9224705b496b2a1e",
@@ -59,6 +59,7 @@
   "bases:lemon-zest.yaml": "421a894cc613b1c36dc5485f0f851f8ac4ffbf4b7f73036e110a38928e8c7c4c",
   "bases:lime-juice.yaml": "6a7cf78726ab6757fa923c476f91e8071b89f75a81da77ce2443a92c31c7e31d",
   "bases:lime-zest.yaml": "ab15161fd95730c2ec2bb92bc930c69debc1d387bd98f736ac1c7f64b15dc175",
+  "bases:liquid-smoke.yaml": "f526a7636e2b1e120b6543e6213727ec354df3eddaad488518b973dacf183f2d",
   "bases:malt-vinegar.yaml": "93b36e332d76ede9728c29adc792c2b22c81b3d832d61099f5471e7745733c67",
   "bases:mango.yaml": "ed573382769105380e482cb0c934e05c94fed68ddaeb4da698669d9e8845d300",
   "bases:maple-syrup.yaml": "77b2a157b3cde916838b2fe2f3d4ec7b9d6dc80c3a550bacccf4bd0075d52b70",
@@ -109,6 +110,7 @@
   "bases:tamarind-paste.yaml": "dcaa7575557432db96097b9443cbce9484aa08c422431c5f232b3abd00809f7d",
   "bases:tequila.yaml": "d244045ca2c3e2d4193d958e59b14572fcf18ad103693ccce9c16aa751a33f9d",
   "bases:teriyaki.yaml": "ba31b1972ebc3972ac9469199fe76ca885329e9ab455477a5b11a0cf43a2a5fc",
+  "bases:thai-sweet-chili-sauce.yaml": "bac6e1c5ead07f25edb2c1bc176ede4ca7a08916fa00b697ddd53cee721dbdd9",
   "bases:toasted-sesame-oil.yaml": "5d498f3841ca3c669ffca4196da9371f5aaa2ab60a98f5a7dca4c18d7704e142",
   "bases:tomatillo.yaml": "a11d77434e1b2eff95c852d3a6730ef1ad4bdf75b1c3f84a96ffc03da838a242",
   "bases:tomato-paste.yaml": "62b20c5182cfb1fa8c2920f1e4aa36b4c836dee017ae57a660ac5f393ec3cca5",
@@ -544,17 +546,17 @@
   "spiceography:potency/zedoary.json": "2237e836999339fae74029b44364c4450c25018fcd60468648edc3261e85ca8e"
  },
  "counts": {
-  "ingredients": 468,
-  "claims": 731,
+  "ingredients": 470,
+  "claims": 732,
   "aroma_groups": 179,
-  "flavor_words": 1186,
+  "flavor_words": 1191,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
   "crosswalk": 9,
   "formulas": 158,
   "pairings": 521,
-  "flavor_profiles": 477,
-  "sources": 665
+  "flavor_profiles": 479,
+  "sources": 669
  }
 }

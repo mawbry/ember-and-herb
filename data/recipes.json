@@ -578,7 +578,8 @@
    "sweetener/honey",
    "sweetener/molasses",
    "acid/cider-vinegar",
-   "sweetener/brown-sugar"
+   "sweetener/brown-sugar",
+   "sauce/liquid-smoke"
   ]
  },
  {
@@ -2185,7 +2186,8 @@
    "seed/cumin",
    "sauce/worcestershire-sauce",
    "capsicum/cayenne-pepper",
-   "peppercorn/black-pepper"
+   "peppercorn/black-pepper",
+   "sauce/liquid-smoke"
   ]
  },
  {
@@ -4959,7 +4961,8 @@
    "sweetener/brown-sugar",
    "acid/cider-vinegar",
    "herb/rosemary",
-   "herb/oregano"
+   "herb/oregano",
+   "sauce/liquid-smoke"
   ]
  },
  {
@@ -6753,7 +6756,8 @@
    "allium/garlic",
    "sweetener/brown-sugar",
    "root/ginger",
-   "capsicum/cayenne-pepper"
+   "capsicum/cayenne-pepper",
+   "sauce/liquid-smoke"
   ]
  },
  {
@@ -7200,7 +7204,8 @@
    "sauce/soy-sauce",
    "acid/cider-vinegar",
    "allium/garlic",
-   "capsicum/chipotle-powder"
+   "capsicum/chipotle-powder",
+   "sauce/liquid-smoke"
   ]
  },
  {
@@ -7617,7 +7622,8 @@
    "acid/red-wine-vinegar",
    "allium/garlic",
    "capsicum/paprika",
-   "capsicum/chipotle-powder"
+   "capsicum/chipotle-powder",
+   "sauce/liquid-smoke"
   ]
  },
  {
@@ -8403,7 +8409,7 @@
    "paste/tomato-paste",
    "allium/garlic",
    "sweetener/molasses",
-   "capsicum/thai-peppers",
+   "sauce/thai-sweet-chili-sauce",
    "sauce/fish-sauce",
    "acid/lime-juice",
    "sweetener/honey",

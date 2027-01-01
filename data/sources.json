@@ -1560,6 +1560,18 @@
   "found_in": "spiceography:chili-powder"
  },
  {
+  "id": "src-35a2a1e591",
+  "title": "PepperScale heat ranges for bottled sauces with no published figure (supplied by Matt Bray, 1 Jan 2027)",
+  "publisher": "PepperScale",
+  "url": null,
+  "kind": null,
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "pepperscale"
+ },
+ {
   "id": "src-35b6718cd4",
   "title": "Isothiocyanate (updated 29 Jun 2026)",
   "publisher": "Encyclopaedia Britannica",
@@ -3346,6 +3358,18 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "spiceography:summer-savory"
+ },
+ {
+  "id": "src-723af67d6e",
+  "title": "Sweet Thai Chili Sauce (updated 16 Oct 2026)",
+  "publisher": "PepperScale",
+  "url": "https://pepperscale.com/sweet-thai-chili-sauce/",
+  "kind": "owned",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site",
+  "found_in": "bases:thai-sweet-chili-sauce.yaml"
  },
  {
   "id": "src-727505905f",
@@ -5568,6 +5592,18 @@
   "found_in": "spiceography:grains-of-paradise"
  },
  {
+  "id": "src-ba8a74285e",
+  "title": "Liquid Smoke, a Controversial Condiment (Marlene Geiger, 18 Apr 2019)",
+  "publisher": "Iowa State University Extension",
+  "url": "https://blogs.extension.iastate.edu/answerline/2019/04/18/liquid-smoke-that-controversial-condiment/",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension blog; facts and a short quote only",
+  "found_in": "bases:liquid-smoke.yaml"
+ },
+ {
   "id": "src-bafdec6080",
   "title": "Antioxidant Effect and Medicinal Properties of Allspice Essential Oil (Andrade Avila, Cruz-Olivares & Pérez-Alonso), in Essential Oils: Advances in Extractions and Biological Applications, 2022",
   "publisher": "IntechOpen",
@@ -6910,6 +6946,18 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "pepperscale"
+ },
+ {
+  "id": "src-e71f56c805",
+  "title": "Yes, Liquid Smoke Is Made From Real Smoke. Here's How It Works (Kashmir Brummel, 10 May 2025)",
+  "publisher": "Tasting Table",
+  "url": "https://www.tastingtable.com/1850780/how-is-liquid-smoke-made/",
+  "kind": "publication",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Publisher page; facts and a short quote only",
+  "found_in": "bases:liquid-smoke.yaml"
  },
  {
   "id": "src-e79a321634",

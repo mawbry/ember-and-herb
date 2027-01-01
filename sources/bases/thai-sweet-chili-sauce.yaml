@@ -1,0 +1,28 @@
+id: sauce/thai-sweet-chili-sauce
+name: Thai sweet chili sauce
+aliases:
+- thai chili sauce
+- sweet chili sauce
+- nam chim kai
+kind: sauce
+hot_sauce_lab_id: null
+spiceography_slug: null
+neutral: false
+words:
+- word: sweet
+  quote: Sweet and tangy, with garlic, a little carrot sweetness and a mild chili kick.
+  source: ps-sweet-thai-chili-sauce
+- word: tangy
+  quote: Sweet and tangy, with garlic, a little carrot sweetness and a mild chili kick.
+  source: ps-sweet-thai-chili-sauce
+- word: garlic
+  quote: Sweet and tangy, with garlic, a little carrot sweetness and a mild chili kick.
+  source: ps-sweet-thai-chili-sauce
+held:
+- note: >-
+    The flavor line is from PepperScale's homemade recipe. "Carrot sweetness"
+    is left out because most bottles have no carrot.
+note: >-
+  No published heat figure was found, so the bench uses 500 to 2,500 SHU,
+  supplied by Matt Bray (PepperScale) on 1 Jan 2027. This is the sticky sweet
+  dipping sauce, not a hot Thai chili-garlic sauce.

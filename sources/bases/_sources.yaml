@@ -704,3 +704,24 @@ foodnetwork-wine:
   kind: publication
   license: facts_only
   license_note: "Publisher page; facts and a short quote only"
+ps-sweet-thai-chili-sauce:
+  title: "Sweet Thai Chili Sauce (Matt Bray, updated 16 Oct 2026)"
+  publisher: "PepperScale"
+  url: "https://pepperscale.com/sweet-thai-chili-sauce/"
+  kind: owned
+  license: owned
+  license_note: "Matt's own site"
+tastingtable-liquid-smoke:
+  title: "Yes, Liquid Smoke Is Made From Real Smoke. Here's How It Works (Kashmir Brummel, 10 May 2025)"
+  publisher: "Tasting Table"
+  url: "https://www.tastingtable.com/1850780/how-is-liquid-smoke-made/"
+  kind: publication
+  license: facts_only
+  license_note: "Publisher page; facts and a short quote only"
+isu-liquid-smoke:
+  title: "Liquid Smoke, a Controversial Condiment (Marlene Geiger, 18 Apr 2019)"
+  publisher: "Iowa State University Extension"
+  url: "https://blogs.extension.iastate.edu/answerline/2019/04/18/liquid-smoke-that-controversial-condiment/"
+  kind: extension
+  license: facts_only
+  license_note: "University extension blog; facts and a short quote only"

@@ -225,6 +225,10 @@
    "reason": "No source I opened calls lime juice citrusy or bright in so many words, so Bright stays empty for now rather than assumed."
   },
   {
+   "subject": "sauce/liquid-smoke",
+   "note": "Iowa State also calls it salty, but many bottles are just smoke and water (Tasting Table), so Salty isn't recorded. Flavor shifts with the wood (hickory, mesquite, pecan)."
+  },
+  {
    "subject": "sauce/oyster-sauce",
    "note": "\"Rich\" in \"a rich savory flavor\" describes the savory taste, not creaminess, so Rich isn't recorded. \"Sweeter\" is only relative to soy sauce, so Sweet comes from \"caramelized\" alone."
   },
@@ -264,6 +268,10 @@
   {
    "subject": "sauce/teriyaki",
    "note": "Garlic's \"pungent earthiness\" applies only to versions made with garlic, so it isn't recorded."
+  },
+  {
+   "subject": "sauce/thai-sweet-chili-sauce",
+   "note": "The flavor line is from PepperScale's homemade recipe. \"Carrot sweetness\" is left out because most bottles have no carrot."
   },
   {
    "subject": "spirit/white-wine",
