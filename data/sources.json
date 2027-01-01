@@ -276,6 +276,18 @@
   "found_in": "spiceography:thyme"
  },
  {
+  "id": "src-0b5ee77331",
+  "title": "SPICEography profile: Ceylon Cinnamon: The Sri Lankan Bark, Its Grades, Flavor and Low Coumarin",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/ceylon-cinnamon/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:ceylon-cinnamon"
+ },
+ {
   "id": "src-0b81ba2a3d",
   "title": "Illicium verum (PROSEA), Vu Ngoc Lô",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -1030,6 +1042,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:sand-ginger"
+ },
+ {
+  "id": "src-2b800be82f",
+  "title": "SPICEography profile: Cassia Cinnamon: Species, Flavor, Coumarin and How It Is Used",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/cassia-cinnamon/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:cassia-cinnamon"
  },
  {
   "id": "src-2c1e743375",
@@ -3144,6 +3168,18 @@
   "found_in": "spiceography:zedoary"
  },
  {
+  "id": "src-81e208d175",
+  "title": "SPICEography profile: Nutmeg: Flavor, Chemistry, the Banda Islands and Safe Use",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/nutmeg/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:nutmeg"
+ },
+ {
   "id": "src-844dbbf2b4",
   "title": "Comparative evaluation of North American commercially available Ocimum basil cultivars (Table 1), Perspectives on New Crops and New Uses, 1999, p. 499",
   "publisher": "Purdue University Center for New Crops and Plant Products (NewCROP)",
@@ -3562,6 +3598,18 @@
   "license": "public_domain_us_gov",
   "license_note": "US federal government work",
   "found_in": "spiceography:anglesey-sea-salt"
+ },
+ {
+  "id": "src-92a0761aaa",
+  "title": "SPICEography profile: Cinnamon: Species, Flavor, Coumarin and Lead Alerts",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/cinnamon/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:cinnamon"
  },
  {
   "id": "src-92ab69eec3",
@@ -4186,6 +4234,18 @@
   "license": "public_domain_us_gov",
   "license_note": "US federal government work",
   "found_in": "spiceography:cumin"
+ },
+ {
+  "id": "src-a50e19a58e",
+  "title": "SPICEography profile: Saigon Cinnamon: Vietnamese Cassia, Its Oil, Coumarin and Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/saigon-cinnamon/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:saigon-cinnamon"
  },
  {
   "id": "src-a60ad61110",
@@ -6574,6 +6634,18 @@
   "license": "cc_by_nc_sa",
   "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:black-pepper"
+ },
+ {
+  "id": "src-f4d1a1af76",
+  "title": "SPICEography profile: Allspice: One Berry, Not a Blend. Flavor, Chemistry and Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/allspice/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:allspice"
  },
  {
   "id": "src-f56d713d8f",

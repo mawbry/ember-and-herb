@@ -4810,6 +4810,54 @@
   ]
  },
  {
+  "subject": "spice/allspice",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "In the pot it comes across warm, clove-forward and faintly peppery.",
+  "source_ids": [
+   "src-f4d1a1af76"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "clove-forward",
+  "layer": "sourced",
+  "quote": "In the pot it comes across warm, clove-forward and faintly peppery.",
+  "source_ids": [
+   "src-f4d1a1af76"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "cinnamon",
+  "layer": "sourced",
+  "quote": "Katzer describes the dried berries as powerfully aromatic, like cloves with a hint of cinnamon and nutmeg, and tasting much the same with some peppery heat.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "nutmeg",
+  "layer": "sourced",
+  "quote": "Katzer describes the dried berries as powerfully aromatic, like cloves with a hint of cinnamon and nutmeg, and tasting much the same with some peppery heat.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
   "subject": "fruit/anardana",
   "word": "sour",
   "layer": "sourced",
@@ -5279,6 +5327,54 @@
   ]
  },
  {
+  "subject": "spice/cassia-cinnamon",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Cassia tastes stronger, hotter and more single-minded than Ceylon cinnamon.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "It's sweet and a little peppery, with a candy-like punch, where Ceylon is milder and more layered.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "It's sweet and a little peppery, with a candy-like punch, where Ceylon is milder and more layered.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "candy-like",
+  "layer": "sourced",
+  "quote": "It's sweet and a little peppery, with a candy-like punch, where Ceylon is milder and more layered.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "capsicum/cayenne-pepper#powder",
   "word": "peppery",
   "layer": "sourced",
@@ -5354,6 +5450,54 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "clove-like",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Warm"
   ]
  },
  {
@@ -5556,6 +5700,30 @@
   ],
   "directions": [
    "Warm"
+  ]
+ },
+ {
+  "subject": "spice/cinnamon",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "Cinnamon tastes sweet, warm and woody, with a slightly hot edge on the tongue.",
+  "source_ids": [
+   "src-92a0761aaa"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spice/cinnamon",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Cinnamon tastes sweet, warm and woody, with a slightly hot edge on the tongue.",
+  "source_ids": [
+   "src-92a0761aaa"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
@@ -7601,6 +7769,54 @@
   ]
  },
  {
+  "subject": "spice/nutmeg",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "Nutmeg has a distinctive pungent fragrance and a warm, slightly sweet taste.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Nutmeg has a distinctive pungent fragrance and a warm, slightly sweet taste.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Nutmeg has a distinctive pungent fragrance and a warm, slightly sweet taste.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "In cooking it comes across as warm, woody and faintly sweet, and it turns harsh if you overdo it.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
   "subject": "herb/orange-mint",
   "word": "citrus",
   "layer": "sourced",
@@ -7848,6 +8064,54 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
