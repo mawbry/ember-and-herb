@@ -65,7 +65,7 @@ DIRECTIONS = ["Sweet", "Fruity", "Bright", "Sour", "Green", "Floral", "Warm",
 #     "nutlike"/"barrel" -> Earthy; "burnt" no longer counts as capsaicin heat
 #   - Rich added 18 Dec 2026 as a 15th direction (Matt): creamy, rich, milky, buttery
 TERM_DIRECTIONS = [
-    (r"^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry)", ["Warm"]),
+    (r"^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry|nutmeg)", ["Warm"]),
     (r"(citrus|lemon|lime|orange|zest|bright|bergamot|grapefruit|tangerine)", ["Bright"]),
     (r"(floral|flower|\brose\b|lavender|perfum|violet|jasmine|soapy|cologne)", ["Floral"]),
     (r"(sweet|anise|licorice|liquorice|vanilla|honey|caramel|maple|molasses|marshmallow|tonka|almond|marzipan|chocolate|coffee|butterscotch|candy|sugar)", ["Sweet"]),
@@ -365,12 +365,21 @@ def main():
             page_cache[slug] = {s["id"]: s for s in (frontmatter(p).get("sources") or [])} if os.path.exists(p) else {}
         return page_cache[slug]
 
+    def page_title(slug):
+        p = os.path.join(SP, "content-review", f"{slug}.md")
+        return frontmatter(p).get("title") or slug
+
     def resolve(slug, ids, ctx):
         ps = page_sources(slug)
         res = []
         for i in ids:
             if i in ps:
                 res.append(src.add(ps[i], f"spiceography:{slug}"))
+            elif i == "page":
+                # SPICEography's own description on that page (Matt, 1 Jan 2027)
+                res.append(src.add({"title": f"SPICEography profile: {page_title(slug)}", "publisher": "SPICEography",
+                                    "url": f"https://www.spiceography.com/{slug}/", "kind": "editorial"},
+                                   f"spiceography:{slug}"))
             else:
                 warn.append(f"{ctx}: source {i} not in content-review/{slug}.md; dropped from row")
         return res

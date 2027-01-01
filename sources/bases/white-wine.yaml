@@ -6,6 +6,10 @@ kind: spirit
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: fruity
+  quote: Crisp, dry white wines like Pinot Grigio add a fruity, mineral character
+  source: winefolly-white
 held:
-- note: The book mentions "a herbaceous white wine" as one style, not white wine in general.
+- note: Wine Folly's 'mineral' is left out because the word list would read it as Salty. No Sour word
+    yet.

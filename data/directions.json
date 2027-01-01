@@ -19,7 +19,7 @@
  "heat": "Separate scale, from SHU claims only; never counted in Pungent.",
  "word_dictionary": [
   {
-   "pattern": "^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry)",
+   "pattern": "^(warm|warming|spicy|spicier|spice-like|cinnamon|cassia|clove|clove-like|cinnamon-like|baking spice|curry|nutmeg)",
    "directions": [
     "Warm"
    ]

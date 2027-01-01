@@ -7,7 +7,13 @@ kind: fruit
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: sweet
+  quote: Sun-dried, naturally sweet California Raisins are always an excellent choice in the professional
+    kitchen.
+  source: calraisins-flavor
+- word: earthiness
+  quote: They can exhibit a rich earthiness that adds surprising character and depth to dishes
+  source: calraisins-flavor
 held:
-- note: No source I opened describes raisin flavor. Illinois Extension only says the sugars are concentrated,
-    which isn't a flavor word.
+- note: Source is the California raisin trade board, so it speaks for California raisins.

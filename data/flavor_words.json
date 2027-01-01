@@ -4774,6 +4774,162 @@
   ]
  },
  {
+  "subject": "salt/alaea-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "Alaea salt is sea salt, and America's Test Kitchen found that sea salts vary in color but only slightly in flavor, and taste no different from table salt once mixed into food.",
+  "source_ids": [
+   "src-bfad0070a0"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "spice/alligator-pepper",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Katzer describes the taste as spicy, hot, warm and a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-095b49469e"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/alligator-pepper",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Katzer describes the taste as spicy, hot, warm and a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-095b49469e"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/alligator-pepper",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Katzer describes the taste as spicy, hot, warm and a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-095b49469e"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/alligator-pepper",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "The aroma is resinous and faintly citrus and cardamom-like, and the heat builds slowly.",
+  "source_ids": [
+   "src-095b49469e"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "spice/alligator-pepper",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "The aroma is resinous and faintly citrus and cardamom-like, and the heat builds slowly.",
+  "source_ids": [
+   "src-095b49469e"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "clove-like",
+  "layer": "sourced",
+  "quote": "He calls the aroma clove-like and the spice pungent and aromatic.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Katzer describes the dried berries as powerfully aromatic, like cloves with a hint of cinnamon and nutmeg, and tasting much the same with some peppery heat.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "He calls the aroma clove-like and the spice pungent and aromatic.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "In the pot it comes across warm, clove-forward and faintly peppery.",
+  "source_ids": [
+   "src-f4d1a1af76"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "clove-forward",
+  "layer": "sourced",
+  "quote": "In the pot it comes across warm, clove-forward and faintly peppery.",
+  "source_ids": [
+   "src-f4d1a1af76"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "cinnamon",
+  "layer": "sourced",
+  "quote": "Katzer describes the dried berries as powerfully aromatic, like cloves with a hint of cinnamon and nutmeg, and tasting much the same with some peppery heat.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "nutmeg",
+  "layer": "sourced",
+  "quote": "Katzer describes the dried berries as powerfully aromatic, like cloves with a hint of cinnamon and nutmeg, and tasting much the same with some peppery heat.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
   "subject": "fruit/anardana",
   "word": "sour",
   "layer": "sourced",
@@ -4812,6 +4968,66 @@
   ]
  },
  {
+  "subject": "herb/angelica",
+  "word": "musky",
+  "layer": "sourced",
+  "quote": "Angelica smells musky, green and slightly sweet, somewhere between celery, carrot tops and juniper, with a bitter edge in the root.",
+  "source_ids": [
+   "src-d81468705d"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "herb/angelica",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "Angelica smells musky, green and slightly sweet, somewhere between celery, carrot tops and juniper, with a bitter edge in the root.",
+  "source_ids": [
+   "src-d81468705d"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/angelica",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Angelica smells musky, green and slightly sweet, somewhere between celery, carrot tops and juniper, with a bitter edge in the root.",
+  "source_ids": [
+   "src-d81468705d"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/angelica",
+  "word": "celery",
+  "layer": "sourced",
+  "quote": "Angelica smells musky, green and slightly sweet, somewhere between celery, carrot tops and juniper, with a bitter edge in the root.",
+  "source_ids": [
+   "src-d81468705d"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/angelica",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Angelica smells musky, green and slightly sweet, somewhere between celery, carrot tops and juniper, with a bitter edge in the root.",
+  "source_ids": [
+   "src-d81468705d"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
   "subject": "salt/anglesey-sea-salt",
   "word": "clean",
   "layer": "sourced",
@@ -4820,6 +5036,18 @@
    "src-9240028ae7"
   ],
   "directions": []
+ },
+ {
+  "subject": "salt/anglesey-sea-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "The specification credits the salt with a clean taste without the bitterness that too much calcium can cause, and caps calcium at 0.08 to 0.15%.",
+  "source_ids": [
+   "src-9240028ae7"
+  ],
+  "directions": [
+   "Salty"
+  ]
  },
  {
   "subject": "seed/anise-seed",
@@ -4906,6 +5134,30 @@
   ]
  },
  {
+  "subject": "fruit/barberry",
+  "word": "sour",
+  "layer": "sourced",
+  "quote": "Barberries taste sour first, with a little fruitiness behind the acid.",
+  "source_ids": [
+   "src-194014c9af"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/barberry",
+  "word": "fruitiness",
+  "layer": "sourced",
+  "quote": "Barberries taste sour first, with a little fruitiness behind the acid.",
+  "source_ids": [
+   "src-194014c9af"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
   "subject": "herb/basil",
   "word": "bitter",
   "layer": "sourced",
@@ -4927,6 +5179,162 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/bay-leaves",
+  "word": "herbal",
+  "layer": "sourced",
+  "quote": "Atlas Obscura describes bay laurel's flavor as herbal, bitter and slightly piney, and points out that the leaves taste unpleasantly intense if you chew them.",
+  "source_ids": [
+   "src-4a45828260"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/bay-leaves",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Atlas Obscura describes bay laurel's flavor as herbal, bitter and slightly piney, and points out that the leaves taste unpleasantly intense if you chew them.",
+  "source_ids": [
+   "src-4a45828260"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "herb/bay-leaves",
+  "word": "piney",
+  "layer": "sourced",
+  "quote": "Atlas Obscura describes bay laurel's flavor as herbal, bitter and slightly piney, and points out that the leaves taste unpleasantly intense if you chew them.",
+  "source_ids": [
+   "src-4a45828260"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/bay-leaves",
+  "word": "tea",
+  "layer": "sourced",
+  "quote": "A long-simmered pot with bay in it smells faintly of tea and eucalyptus.",
+  "source_ids": [
+   "src-4a45828260"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/bay-leaves",
+  "word": "eucalyptus",
+  "layer": "sourced",
+  "quote": "A long-simmered pot with bay in it smells faintly of tea and eucalyptus.",
+  "source_ids": [
+   "src-4a45828260"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "capsicum/bell-pepper#powder",
+  "word": "sweeter",
+  "layer": "sourced",
+  "quote": "Red powder tastes sweeter and fruitier.",
+  "source_ids": [
+   "src-14028273bb"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "capsicum/bell-pepper#powder",
+  "word": "fruitier",
+  "layer": "sourced",
+  "quote": "Red powder tastes sweeter and fruitier.",
+  "source_ids": [
+   "src-14028273bb"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "capsicum/bell-pepper#powder",
+  "word": "vegetable",
+  "layer": "sourced",
+  "quote": "In the kitchen, the difference is this: paprika tastes of dried, often toasted red pepper, while bell pepper powder tastes more like the fresh vegetable.",
+  "source_ids": [
+   "src-14028273bb"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/bergamot",
+  "word": "spicy",
+  "layer": "sourced",
+  "quote": "The fragrance is spicy, citrusy, peppery and minty, and the minty smell makes it a common potpourri plant.",
+  "source_ids": [
+   "src-832cd2e43b"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "herb/bergamot",
+  "word": "citrusy",
+  "layer": "sourced",
+  "quote": "The fragrance is spicy, citrusy, peppery and minty, and the minty smell makes it a common potpourri plant.",
+  "source_ids": [
+   "src-832cd2e43b"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/bergamot",
+  "word": "minty",
+  "layer": "sourced",
+  "quote": "The fragrance is spicy, citrusy, peppery and minty, and the minty smell makes it a common potpourri plant.",
+  "source_ids": [
+   "src-832cd2e43b"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "herb/bergamot",
+  "word": "oregano",
+  "layer": "sourced",
+  "quote": "As a tea, it tastes like a cross between oregano, thyme and mint with a citrus lift.",
+  "source_ids": [
+   "src-832cd2e43b"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/bergamot",
+  "word": "thyme",
+  "layer": "sourced",
+  "quote": "As a tea, it tastes like a cross between oregano, thyme and mint with a citrus lift.",
+  "source_ids": [
+   "src-832cd2e43b"
+  ],
+  "directions": [
+   "Green"
   ]
  },
  {
@@ -5219,6 +5627,42 @@
   ]
  },
  {
+  "subject": "seed/caraway-seeds",
+  "word": "anise",
+  "layer": "sourced",
+  "quote": "Caraway's aroma is reminiscent of anise, with a warm, slightly sharp taste.",
+  "source_ids": [
+   "src-16d483aad0"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "seed/caraway-seeds",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Caraway's aroma is reminiscent of anise, with a warm, slightly sharp taste.",
+  "source_ids": [
+   "src-16d483aad0"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "seed/caraway-seeds",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Caraway's aroma is reminiscent of anise, with a warm, slightly sharp taste.",
+  "source_ids": [
+   "src-16d483aad0"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
   "subject": "spice/cardamom",
   "word": "sweet",
   "layer": "sourced",
@@ -5231,6 +5675,18 @@
   ]
  },
  {
+  "subject": "seed/carom-seeds",
+  "word": "thyme",
+  "layer": "sourced",
+  "quote": "Carom seeds, sold in India as ajwain, smell and taste like a louder, rougher thyme.",
+  "source_ids": [
+   "src-2644a873c8"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
   "subject": "spice/cassia-buds",
   "word": "cinnamon",
   "layer": "sourced",
@@ -5240,6 +5696,54 @@
   ],
   "directions": [
    "Warm"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Cassia tastes stronger, hotter and more single-minded than Ceylon cinnamon.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "It's sweet and a little peppery, with a candy-like punch, where Ceylon is milder and more layered.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "It's sweet and a little peppery, with a candy-like punch, where Ceylon is milder and more layered.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/cassia-cinnamon",
+  "word": "candy-like",
+  "layer": "sourced",
+  "quote": "It's sweet and a little peppery, with a candy-like punch, where Ceylon is milder and more layered.",
+  "source_ids": [
+   "src-2b800be82f"
+  ],
+  "directions": [
+   "Sweet"
   ]
  },
  {
@@ -5299,6 +5803,18 @@
   ]
  },
  {
+  "subject": "fruit/cedar-berries",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "Look for whole, plump, blue to purple berries with a resinous smell.",
+  "source_ids": [
+   "src-03a63a6625"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
   "subject": "other/celery-flakes",
   "word": "mild",
   "layer": "sourced",
@@ -5307,6 +5823,114 @@
    "src-afe3bc5153"
   ],
   "directions": []
+ },
+ {
+  "subject": "other/celery-flakes",
+  "word": "celery",
+  "layer": "sourced",
+  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
+  "source_ids": [
+   "src-fd0e51cdd6"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "other/celery-flakes",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
+  "source_ids": [
+   "src-fd0e51cdd6"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "other/celery-flakes",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
+  "source_ids": [
+   "src-fd0e51cdd6"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "other/celery-flakes",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Celery flakes taste like a softer version of cooked celery: green, savory and a little bitter.",
+  "source_ids": [
+   "src-fd0e51cdd6"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "herb/celery-leaves",
+  "word": "celery",
+  "layer": "sourced",
+  "quote": "Celery leaves taste like celery stalk with a sharper, more herbal and slightly bitter edge.",
+  "source_ids": [
+   "src-c4720c47d0"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/celery-leaves",
+  "word": "herbal",
+  "layer": "sourced",
+  "quote": "Celery leaves taste like celery stalk with a sharper, more herbal and slightly bitter edge.",
+  "source_ids": [
+   "src-c4720c47d0"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/celery-leaves",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Celery leaves taste like celery stalk with a sharper, more herbal and slightly bitter edge.",
+  "source_ids": [
+   "src-c4720c47d0"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "seed/celery-powder",
+  "word": "celery",
+  "layer": "sourced",
+  "quote": "A powder made from the vegetable tastes like celery stalk and leaf.",
+  "source_ids": [
+   "src-fb5ae09387"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "seed/celery-powder",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "One made from seed tastes of celery seed, which is more concentrated and a little bitter.",
+  "source_ids": [
+   "src-fb5ae09387"
+  ],
+  "directions": [
+   "Bitter"
+  ]
  },
  {
   "subject": "seed/celery-seeds",
@@ -5318,6 +5942,114 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "salt/celtic-sea-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "On taste, America's Test Kitchen found that sea salts vary in color but only slightly in flavor, and that they taste no different from table salt once mixed into food.",
+  "source_ids": [
+   "src-662f06f752"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spice/ceylon-cinnamon",
+  "word": "clove-like",
+  "layer": "sourced",
+  "quote": "Ceylon cinnamon tastes sweet, warm and gently woody, with a softer bite than cassia and a faint clove-like edge.",
+  "source_ids": [
+   "src-0b5ee77331"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "herb/chervil",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Think of a soft cross between parsley and tarragon, sweet and green with a faint anise scent, and you've got chervil.",
+  "source_ids": [
+   "src-143c065599"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/chervil",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "Think of a soft cross between parsley and tarragon, sweet and green with a faint anise scent, and you've got chervil.",
+  "source_ids": [
+   "src-143c065599"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/chervil",
+  "word": "anise",
+  "layer": "sourced",
+  "quote": "Think of a soft cross between parsley and tarragon, sweet and green with a faint anise scent, and you've got chervil.",
+  "source_ids": [
+   "src-143c065599"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/chervil",
+  "word": "parsley",
+  "layer": "sourced",
+  "quote": "Think of a soft cross between parsley and tarragon, sweet and green with a faint anise scent, and you've got chervil.",
+  "source_ids": [
+   "src-143c065599"
+  ],
+  "directions": [
+   "Green"
   ]
  },
  {
@@ -5497,6 +6229,30 @@
   ]
  },
  {
+  "subject": "herb/cinnamon-basil",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Cinnamon basil smells warm and spicy instead of like anise and clove, but the cinnamon in the name is a resemblance, not shared chemistry.",
+  "source_ids": [
+   "src-2637102344"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "herb/cinnamon-basil",
+  "word": "spicy",
+  "layer": "sourced",
+  "quote": "Cinnamon basil smells warm and spicy instead of like anise and clove, but the cinnamon in the name is a resemblance, not shared chemistry.",
+  "source_ids": [
+   "src-2637102344"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
   "subject": "spice/cinnamon",
   "word": "sweet",
   "layer": "sourced",
@@ -5520,6 +6276,30 @@
   ],
   "directions": [
    "Warm"
+  ]
+ },
+ {
+  "subject": "spice/cinnamon",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "Cinnamon tastes sweet, warm and woody, with a slightly hot edge on the tongue.",
+  "source_ids": [
+   "src-92a0761aaa"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "spice/cinnamon",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Cinnamon tastes sweet, warm and woody, with a slightly hot edge on the tongue.",
+  "source_ids": [
+   "src-92a0761aaa"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
@@ -5775,6 +6555,18 @@
   ]
  },
  {
+  "subject": "salt/curing-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "It's ordinary salt with a small, measured amount of sodium nitrite",
+  "source_ids": [
+   "src-8ae87cd191"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "herb/curry-leaves",
   "word": "citrusy",
   "layer": "sourced",
@@ -5805,6 +6597,54 @@
   "quote": "Curry leaves give off a mix of citrusy, grassy and burnt, sulfur-like aromas that get stronger when the leaves are fried.",
   "source_ids": [
    "src-5ce7ef5d34"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/dill",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Dill's flavor is warm and slightly sharp, somewhat like caraway, with a pleasant aromatic smell but a slightly bitter and pungent taste.",
+  "source_ids": [
+   "src-90a3bb6694"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "herb/dill",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Dill's flavor is warm and slightly sharp, somewhat like caraway, with a pleasant aromatic smell but a slightly bitter and pungent taste.",
+  "source_ids": [
+   "src-90a3bb6694"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/dill",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Dill's flavor is warm and slightly sharp, somewhat like caraway, with a pleasant aromatic smell but a slightly bitter and pungent taste.",
+  "source_ids": [
+   "src-90a3bb6694"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "herb/dill",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "Dill's flavor is warm and slightly sharp, somewhat like caraway, with a pleasant aromatic smell but a slightly bitter and pungent taste.",
+  "source_ids": [
+   "src-90a3bb6694"
   ],
   "directions": [
    "Pungent"
@@ -6028,6 +6868,66 @@
   ]
  },
  {
+  "subject": "salt/fleur-de-sel",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "Fleur de sel tastes of salt.",
+  "source_ids": [
+   "src-6385347fc7"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "root/galangal",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Galangal looks like a paler, harder, more fibrous ginger, but it tastes sharper, more peppery and more resinous.",
+  "source_ids": [
+   "src-b02e0d5526"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "root/galangal",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "Galangal looks like a paler, harder, more fibrous ginger, but it tastes sharper, more peppery and more resinous.",
+  "source_ids": [
+   "src-b02e0d5526"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "root/galangal",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "It's similar to ginger but with notes of citrus, pepper and pine.",
+  "source_ids": [
+   "src-b02e0d5526"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "root/galangal",
+  "word": "pine",
+  "layer": "sourced",
+  "quote": "It's similar to ginger but with notes of citrus, pepper and pine.",
+  "source_ids": [
+   "src-b02e0d5526"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
   "subject": "allium/garlic-chives",
   "word": "garlicky",
   "layer": "sourced",
@@ -6049,6 +6949,90 @@
   ],
   "directions": [
    "Green"
+  ]
+ },
+ {
+  "subject": "allium/garlic-powder",
+  "word": "garlic",
+  "layer": "sourced",
+  "quote": "Straight from the jar, garlic powder smells of garlic but tastes flatter and sweeter than a fresh clove.",
+  "source_ids": [
+   "src-22ec68c0f2"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "allium/garlic-powder",
+  "word": "sweeter",
+  "layer": "sourced",
+  "quote": "Straight from the jar, garlic powder smells of garlic but tastes flatter and sweeter than a fresh clove.",
+  "source_ids": [
+   "src-22ec68c0f2"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "salt/garlic-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "In the jar, garlic salt tastes of salt first and garlic second.",
+  "source_ids": [
+   "src-e03d84eb0e"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "salt/garlic-salt",
+  "word": "garlic",
+  "layer": "sourced",
+  "quote": "In the jar, garlic salt tastes of salt first and garlic second.",
+  "source_ids": [
+   "src-e03d84eb0e"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "allium/garlic-scapes",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "They taste green and fresh, somewhere between garlic and a young green vegetable like asparagus or green beans, and they get sweeter and softer the longer they cook.",
+  "source_ids": [
+   "src-368885a179"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "allium/garlic-scapes",
+  "word": "fresh",
+  "layer": "sourced",
+  "quote": "They taste green and fresh, somewhere between garlic and a young green vegetable like asparagus or green beans, and they get sweeter and softer the longer they cook.",
+  "source_ids": [
+   "src-368885a179"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "allium/garlic-scapes",
+  "word": "garlic",
+  "layer": "sourced",
+  "quote": "They taste green and fresh, somewhere between garlic and a young green vegetable like asparagus or green beans, and they get sweeter and softer the longer they cook.",
+  "source_ids": [
+   "src-368885a179"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
@@ -6134,6 +7118,18 @@
   "directions": []
  },
  {
+  "subject": "herb/ginger-mint",
+  "word": "spearmint",
+  "layer": "sourced",
+  "quote": "In the kitchen you can treat it as a spearmint.",
+  "source_ids": [
+   "src-ed408a4398"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
   "subject": "root/ginger",
   "word": "pungent",
   "layer": "sourced",
@@ -6182,6 +7178,78 @@
   ],
   "directions": [
    "Sweet"
+  ]
+ },
+ {
+  "subject": "seed/grains-of-paradise",
+  "word": "spicy",
+  "layer": "sourced",
+  "quote": "The taste is spicy, hot and warm, a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-ba11b2e86f"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "seed/grains-of-paradise",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "The taste is spicy, hot and warm, a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-ba11b2e86f"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "seed/grains-of-paradise",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "The taste is spicy, hot and warm, a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-ba11b2e86f"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "seed/grains-of-paradise",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "The taste is spicy, hot and warm, a little bitter, with heat that's less strong than pepper's and more subtle.",
+  "source_ids": [
+   "src-ba11b2e86f"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "seed/grains-of-paradise",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "The aroma is resinous and faintly citrusy, a little like cardamom, and the heat builds slowly and lingers without burning.",
+  "source_ids": [
+   "src-ba11b2e86f"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "seed/grains-of-paradise",
+  "word": "citrusy",
+  "layer": "sourced",
+  "quote": "The aroma is resinous and faintly citrusy, a little like cardamom, and the heat builds slowly and lingers without burning.",
+  "source_ids": [
+   "src-ba11b2e86f"
+  ],
+  "directions": [
+   "Bright"
   ]
  },
  {
@@ -6482,6 +7550,30 @@
   ]
  },
  {
+  "subject": "salt/hawaiian-sea-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "America's Test Kitchen found that sea salts vary in color but only slightly in flavor, and taste no different from table salt once mixed into food.",
+  "source_ids": [
+   "src-6e18fc3213"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "salt/himalayan-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "Himalayan salt tastes like salt.",
+  "source_ids": [
+   "src-cea6ae6ba3"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "herb/holy-basil",
   "word": "astringent",
   "layer": "sourced",
@@ -6648,6 +7740,78 @@
   ]
  },
  {
+  "subject": "herb/huacatay",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "Fresh huacatay smells loud and resinous, somewhere between mint, basil, tarragon and citrus peel, with a musky marigold edge.",
+  "source_ids": [
+   "src-4fd6dc7357"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/huacatay",
+  "word": "mint",
+  "layer": "sourced",
+  "quote": "Fresh huacatay smells loud and resinous, somewhere between mint, basil, tarragon and citrus peel, with a musky marigold edge.",
+  "source_ids": [
+   "src-4fd6dc7357"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "herb/huacatay",
+  "word": "basil",
+  "layer": "sourced",
+  "quote": "Fresh huacatay smells loud and resinous, somewhere between mint, basil, tarragon and citrus peel, with a musky marigold edge.",
+  "source_ids": [
+   "src-4fd6dc7357"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/huacatay",
+  "word": "tarragon",
+  "layer": "sourced",
+  "quote": "Fresh huacatay smells loud and resinous, somewhere between mint, basil, tarragon and citrus peel, with a musky marigold edge.",
+  "source_ids": [
+   "src-4fd6dc7357"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/huacatay",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "Fresh huacatay smells loud and resinous, somewhere between mint, basil, tarragon and citrus peel, with a musky marigold edge.",
+  "source_ids": [
+   "src-4fd6dc7357"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/huacatay",
+  "word": "musky",
+  "layer": "sourced",
+  "quote": "Fresh huacatay smells loud and resinous, somewhere between mint, basil, tarragon and citrus peel, with a musky marigold edge.",
+  "source_ids": [
+   "src-4fd6dc7357"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
   "subject": "herb/hyssop",
   "word": "aromatic",
   "layer": "sourced",
@@ -6716,6 +7880,90 @@
   ],
   "directions": [
    "Green"
+  ]
+ },
+ {
+  "subject": "fruit/juniper-berries",
+  "word": "piney",
+  "layer": "sourced",
+  "quote": "Juniper tastes slightly piney, with touches of fruitiness and pepperiness and a sweet accent.",
+  "source_ids": [
+   "src-4eee1dabf9"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "fruit/juniper-berries",
+  "word": "fruitiness",
+  "layer": "sourced",
+  "quote": "Juniper tastes slightly piney, with touches of fruitiness and pepperiness and a sweet accent.",
+  "source_ids": [
+   "src-4eee1dabf9"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "fruit/juniper-berries",
+  "word": "pepperiness",
+  "layer": "sourced",
+  "quote": "Juniper tastes slightly piney, with touches of fruitiness and pepperiness and a sweet accent.",
+  "source_ids": [
+   "src-4eee1dabf9"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "fruit/juniper-berries",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Juniper tastes slightly piney, with touches of fruitiness and pepperiness and a sweet accent.",
+  "source_ids": [
+   "src-4eee1dabf9"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/juniper-berries",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "It's resinous and clean, with a faint citrus note, and it turns bitter if you use too much.",
+  "source_ids": [
+   "src-4eee1dabf9"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/kaffir-lime-leaves",
+  "word": "lime",
+  "layer": "sourced",
+  "quote": "The leaves smell intensely of lime peel with a floral, almost lemongrass-like edge, and a little goes a long way.",
+  "source_ids": [
+   "src-2860229b4f"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/kaffir-lime-leaves",
+  "word": "floral",
+  "layer": "sourced",
+  "quote": "The leaves smell intensely of lime peel with a floral, almost lemongrass-like edge, and a little goes a long way.",
+  "source_ids": [
+   "src-2860229b4f"
+  ],
+  "directions": [
+   "Floral"
   ]
  },
  {
@@ -6825,6 +8073,102 @@
   ]
  },
  {
+  "subject": "fruit/kokum",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Dried kokum tastes sharply tart, with a fruity, slightly astringent finish.",
+  "source_ids": [
+   "src-2d9dc9385a"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "fruit/kokum",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Dried kokum tastes sharply tart, with a fruity, slightly astringent finish.",
+  "source_ids": [
+   "src-2d9dc9385a"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "fruit/kokum",
+  "word": "astringent",
+  "layer": "sourced",
+  "quote": "Dried kokum tastes sharply tart, with a fruity, slightly astringent finish.",
+  "source_ids": [
+   "src-2d9dc9385a"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "herb/korean-mint",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Fresh leaves have a sweet anise or licorice scent with a cool, minty background, and a strong, slightly coarse taste that's easy to overdo.",
+  "source_ids": [
+   "src-54265d8e5b"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/korean-mint",
+  "word": "anise",
+  "layer": "sourced",
+  "quote": "Fresh leaves have a sweet anise or licorice scent with a cool, minty background, and a strong, slightly coarse taste that's easy to overdo.",
+  "source_ids": [
+   "src-54265d8e5b"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/korean-mint",
+  "word": "licorice",
+  "layer": "sourced",
+  "quote": "Fresh leaves have a sweet anise or licorice scent with a cool, minty background, and a strong, slightly coarse taste that's easy to overdo.",
+  "source_ids": [
+   "src-54265d8e5b"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/korean-mint",
+  "word": "cool",
+  "layer": "sourced",
+  "quote": "Fresh leaves have a sweet anise or licorice scent with a cool, minty background, and a strong, slightly coarse taste that's easy to overdo.",
+  "source_ids": [
+   "src-54265d8e5b"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "herb/korean-mint",
+  "word": "minty",
+  "layer": "sourced",
+  "quote": "Fresh leaves have a sweet anise or licorice scent with a cool, minty background, and a strong, slightly coarse taste that's easy to overdo.",
+  "source_ids": [
+   "src-54265d8e5b"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
   "subject": "spice/korintje-cinnamon",
   "word": "sweet",
   "layer": "sourced",
@@ -6846,6 +8190,18 @@
   ],
   "directions": [
    "Warm"
+  ]
+ },
+ {
+  "subject": "salt/kosher-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "Weight for weight, kosher salt tastes like any other salt.",
+  "source_ids": [
+   "src-80fadacc3a"
+  ],
+  "directions": [
+   "Salty"
   ]
  },
  {
@@ -6993,6 +8349,42 @@
   ]
  },
  {
+  "subject": "herb/lemon-balm",
+  "word": "lemon",
+  "layer": "sourced",
+  "quote": "Fresh lemon balm smells clearly of lemon, with a soft, green, faintly minty background and none of the fruit's sourness.",
+  "source_ids": [
+   "src-805dcd074c"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/lemon-balm",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "Fresh lemon balm smells clearly of lemon, with a soft, green, faintly minty background and none of the fruit's sourness.",
+  "source_ids": [
+   "src-805dcd074c"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/lemon-balm",
+  "word": "minty",
+  "layer": "sourced",
+  "quote": "Fresh lemon balm smells clearly of lemon, with a soft, green, faintly minty background and none of the fruit's sourness.",
+  "source_ids": [
+   "src-805dcd074c"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
   "subject": "herb/lemon-basil",
   "word": "lemon",
   "layer": "sourced",
@@ -7110,6 +8502,90 @@
   ],
   "directions": [
    "Bright"
+  ]
+ },
+ {
+  "subject": "herb/lemon-thyme",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "Lemon thyme adds a citrus overtone to the usual thyme flavor.",
+  "source_ids": [
+   "src-5bca32cb46"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/lemon-thyme",
+  "word": "thyme",
+  "layer": "sourced",
+  "quote": "Lemon thyme adds a citrus overtone to the usual thyme flavor.",
+  "source_ids": [
+   "src-5bca32cb46"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/lemon-thyme",
+  "word": "sweeter",
+  "layer": "sourced",
+  "quote": "Next to common thyme it tastes softer and sweeter, with less of that sharp, medicinal edge.",
+  "source_ids": [
+   "src-5bca32cb46"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/lemon-verbena",
+  "word": "lemon",
+  "layer": "sourced",
+  "quote": "Lemon verbena has the loudest lemon scent of the common lemon herbs: sweet, sharp and perfumed, with a light floral edge and no sourness.",
+  "source_ids": [
+   "src-56353b87ec"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/lemon-verbena",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Lemon verbena has the loudest lemon scent of the common lemon herbs: sweet, sharp and perfumed, with a light floral edge and no sourness.",
+  "source_ids": [
+   "src-56353b87ec"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/lemon-verbena",
+  "word": "perfumed",
+  "layer": "sourced",
+  "quote": "Lemon verbena has the loudest lemon scent of the common lemon herbs: sweet, sharp and perfumed, with a light floral edge and no sourness.",
+  "source_ids": [
+   "src-56353b87ec"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "herb/lemon-verbena",
+  "word": "floral",
+  "layer": "sourced",
+  "quote": "Lemon verbena has the loudest lemon scent of the common lemon herbs: sweet, sharp and perfumed, with a light floral edge and no sourness.",
+  "source_ids": [
+   "src-56353b87ec"
+  ],
+  "directions": [
+   "Floral"
   ]
  },
  {
@@ -7242,6 +8718,54 @@
   ],
   "directions": [
    "Bright"
+  ]
+ },
+ {
+  "subject": "herb/lovage",
+  "word": "celery",
+  "layer": "sourced",
+  "quote": "Lovage tastes like celery leaf turned up, with a sweet, slightly musky, almost curry-like note and a finish that lingers.",
+  "source_ids": [
+   "src-377845bae2"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/lovage",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Lovage tastes like celery leaf turned up, with a sweet, slightly musky, almost curry-like note and a finish that lingers.",
+  "source_ids": [
+   "src-377845bae2"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/lovage",
+  "word": "musky",
+  "layer": "sourced",
+  "quote": "Lovage tastes like celery leaf turned up, with a sweet, slightly musky, almost curry-like note and a finish that lingers.",
+  "source_ids": [
+   "src-377845bae2"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "herb/lovage",
+  "word": "curry-like",
+  "layer": "sourced",
+  "quote": "Lovage tastes like celery leaf turned up, with a sweet, slightly musky, almost curry-like note and a finish that lingers.",
+  "source_ids": [
+   "src-377845bae2"
+  ],
+  "directions": [
+   "Warm"
   ]
  },
  {
@@ -7469,6 +8993,90 @@
   ]
  },
  {
+  "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
+  "word": "oregano",
+  "layer": "sourced",
+  "quote": "Mexican oregano tastes recognizably of oregano, only louder: more resinous and peppery, with a citrusy edge Mediterranean oregano doesn't have.",
+  "source_ids": [
+   "src-ef775db672"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "Mexican oregano tastes recognizably of oregano, only louder: more resinous and peppery, with a citrusy edge Mediterranean oregano doesn't have.",
+  "source_ids": [
+   "src-ef775db672"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Mexican oregano tastes recognizably of oregano, only louder: more resinous and peppery, with a citrusy edge Mediterranean oregano doesn't have.",
+  "source_ids": [
+   "src-ef775db672"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor",
+  "word": "citrusy",
+  "layer": "sourced",
+  "quote": "Mexican oregano tastes recognizably of oregano, only louder: more resinous and peppery, with a citrusy edge Mediterranean oregano doesn't have.",
+  "source_ids": [
+   "src-ef775db672"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/mint",
+  "word": "fresh",
+  "layer": "sourced",
+  "quote": "Both main mints taste fresh and sweet with a cooling finish, but they're easy to tell apart.",
+  "source_ids": [
+   "src-d7858ad5b5"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/mint",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Both main mints taste fresh and sweet with a cooling finish, but they're easy to tell apart.",
+  "source_ids": [
+   "src-d7858ad5b5"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/mint",
+  "word": "cooling",
+  "layer": "sourced",
+  "quote": "Both main mints taste fresh and sweet with a cooling finish, but they're easy to tell apart.",
+  "source_ids": [
+   "src-d7858ad5b5"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
   "subject": "other/monosodium-glutamate",
   "word": "umami",
   "layer": "sourced",
@@ -7562,6 +9170,114 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "Nutmeg has a distinctive pungent fragrance and a warm, slightly sweet taste.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Nutmeg has a distinctive pungent fragrance and a warm, slightly sweet taste.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Nutmeg has a distinctive pungent fragrance and a warm, slightly sweet taste.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/nutmeg",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "In cooking it comes across as warm, woody and faintly sweet, and it turns harsh if you overdo it.",
+  "source_ids": [
+   "src-81e208d175"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "allium/onion-powder",
+  "word": "sweeter",
+  "layer": "sourced",
+  "quote": "Onion powder tastes sweeter, rounder and less sharp than raw onion, with a slightly toasted note.",
+  "source_ids": [
+   "src-1085b2eed0"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "allium/onion-powder",
+  "word": "toasted",
+  "layer": "sourced",
+  "quote": "Onion powder tastes sweeter, rounder and less sharp than raw onion, with a slightly toasted note.",
+  "source_ids": [
+   "src-1085b2eed0"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "allium/onion-powder",
+  "word": "onion",
+  "layer": "sourced",
+  "quote": "Onion powder tastes sweeter, rounder and less sharp than raw onion, with a slightly toasted note.",
+  "source_ids": [
+   "src-1085b2eed0"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "salt/onion-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "It tastes of salt first, then cooked onion, without the sharpness of raw onion.",
+  "source_ids": [
+   "src-b87f873e3e"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "salt/onion-salt",
+  "word": "onion",
+  "layer": "sourced",
+  "quote": "It tastes of salt first, then cooked onion, without the sharpness of raw onion.",
+  "source_ids": [
+   "src-b87f873e3e"
+  ],
+  "directions": [
+   "Pungent"
   ]
  },
  {
@@ -7695,6 +9411,42 @@
   "directions": []
  },
  {
+  "subject": "herb/parsley",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "Parsley tastes green and fresh with a light bitterness, and that bitterness can sharpen other flavors the way a squeeze of lemon does.",
+  "source_ids": [
+   "src-08f609e7ca"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/parsley",
+  "word": "fresh",
+  "layer": "sourced",
+  "quote": "Parsley tastes green and fresh with a light bitterness, and that bitterness can sharpen other flavors the way a squeeze of lemon does.",
+  "source_ids": [
+   "src-08f609e7ca"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/parsley",
+  "word": "bitterness",
+  "layer": "sourced",
+  "quote": "Parsley tastes green and fresh with a light bitterness, and that bitterness can sharpen other flavors the way a squeeze of lemon does.",
+  "source_ids": [
+   "src-08f609e7ca"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
   "subject": "capsicum/pasilla-pepper#powder",
   "word": "mild",
   "layer": "sourced",
@@ -7719,6 +9471,103 @@
   ]
  },
  {
+  "subject": "herb/peppermint",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Peppermint tastes sharp, sweet and intensely cool, with a slightly medicinal finish.",
+  "source_ids": [
+   "src-b51b39e07a"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/peppermint",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Peppermint tastes sharp, sweet and intensely cool, with a slightly medicinal finish.",
+  "source_ids": [
+   "src-b51b39e07a"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/peppermint",
+  "word": "cool",
+  "layer": "sourced",
+  "quote": "Peppermint tastes sharp, sweet and intensely cool, with a slightly medicinal finish.",
+  "source_ids": [
+   "src-b51b39e07a"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "herb/peppermint",
+  "word": "medicinal",
+  "layer": "sourced",
+  "quote": "Peppermint tastes sharp, sweet and intensely cool, with a slightly medicinal finish.",
+  "source_ids": [
+   "src-b51b39e07a"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "salt/pickling-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "ATK's tasters couldn't taste a difference between iodized and noniodized salt, so the case for pickling salt rests on clarity and color, not flavor.",
+  "source_ids": [
+   "src-c07ad99912"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "herb/pineapple-sage",
+  "word": "pineapple",
+  "layer": "sourced",
+  "quote": "Crush a leaf of pineapple sage and the name explains itself: it smells like pineapple.",
+  "source_ids": [
+   "src-9be171f9b2"
+  ],
+  "directions": [
+   "Fruity",
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/pineapple-sage",
+  "word": "sage-like",
+  "layer": "sourced",
+  "quote": "The leaves themselves taste mildly sage-like and green, with the fruit mostly in the smell.",
+  "source_ids": [
+   "src-9be171f9b2"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/pineapple-sage",
+  "word": "green",
+  "layer": "sourced",
+  "quote": "The leaves themselves taste mildly sage-like and green, with the fruit mostly in the smell.",
+  "source_ids": [
+   "src-9be171f9b2"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
   "subject": "peppercorn/pink-pepper",
   "word": "sweet",
   "layer": "sourced",
@@ -7740,6 +9589,54 @@
   ],
   "directions": [
    "Earthy"
+  ]
+ },
+ {
+  "subject": "salt/rock-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "Food-grade rock salt tastes like salt.",
+  "source_ids": [
+   "src-4748c66cf7"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "flower/rose-petals",
+  "word": "flowery",
+  "layer": "sourced",
+  "quote": "The petals taste flowery, perfume-like, sweet and very pleasant.",
+  "source_ids": [
+   "src-64f549844c"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "flower/rose-petals",
+  "word": "perfume-like",
+  "layer": "sourced",
+  "quote": "The petals taste flowery, perfume-like, sweet and very pleasant.",
+  "source_ids": [
+   "src-64f549844c"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "flower/rose-petals",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "The petals taste flowery, perfume-like, sweet and very pleasant.",
+  "source_ids": [
+   "src-64f549844c"
+  ],
+  "directions": [
+   "Sweet"
   ]
  },
  {
@@ -7803,6 +9700,18 @@
   ]
  },
  {
+  "subject": "flower/saffron",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Saffron has a strong aroma and a bitter taste.",
+  "source_ids": [
+   "src-1582ad6e92"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
   "subject": "herb/sage",
   "word": "bitter",
   "layer": "sourced",
@@ -7812,6 +9721,66 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "hot",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/saigon-cinnamon",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Saigon cinnamon tastes like supermarket cinnamon turned up: intensely sweet and hot, with a slightly bitter, almost peppery finish.",
+  "source_ids": [
+   "src-a50e19a58e"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/salad-burnet",
+  "word": "cucumber",
+  "layer": "sourced",
+  "quote": "Crush a leaf and it smells like cucumber, and it tastes that way too.",
+  "source_ids": [
+   "src-eb90c2ed63"
+  ],
+  "directions": [
+   "Green"
   ]
  },
  {
@@ -7875,6 +9844,90 @@
   ]
  },
  {
+  "subject": "herb/sassafras",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Filé tastes sweet, earthy, peppery and thyme-like, and green leaves dried in the dark taste of lemon and coriander.",
+  "source_ids": [
+   "src-3105006abd"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/sassafras",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "Filé tastes sweet, earthy, peppery and thyme-like, and green leaves dried in the dark taste of lemon and coriander.",
+  "source_ids": [
+   "src-3105006abd"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "herb/sassafras",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Filé tastes sweet, earthy, peppery and thyme-like, and green leaves dried in the dark taste of lemon and coriander.",
+  "source_ids": [
+   "src-3105006abd"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/sassafras",
+  "word": "thyme-like",
+  "layer": "sourced",
+  "quote": "Filé tastes sweet, earthy, peppery and thyme-like, and green leaves dried in the dark taste of lemon and coriander.",
+  "source_ids": [
+   "src-3105006abd"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/sassafras",
+  "word": "lemony",
+  "layer": "sourced",
+  "quote": "Sassafras leaves have a weak but fresh, lemony smell.",
+  "source_ids": [
+   "src-3105006abd"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/saw-leaf",
+  "word": "coriander",
+  "layer": "sourced",
+  "quote": "The smell is strong and very close to fresh coriander leaves, with a similar but even stronger taste.",
+  "source_ids": [
+   "src-64a0d5d8b0"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "salt/sea-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "In America's Test Kitchen's testing, sea salt's flakes varied in color but only slightly in flavor, and once mixed into food it tasted no different from table salt.",
+  "source_ids": [
+   "src-95e1b84c67"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "seed/sesame-seeds",
   "word": "sweet",
   "layer": "sourced",
@@ -7896,6 +9949,78 @@
   ],
   "directions": [
    "Earthy"
+  ]
+ },
+ {
+  "subject": "herb/shiso",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "Green shiso is bright and herbal, with hints of mint, basil, cumin and citrus and a slightly astringent finish.",
+  "source_ids": [
+   "src-eae9efbed8"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/shiso",
+  "word": "herbal",
+  "layer": "sourced",
+  "quote": "Green shiso is bright and herbal, with hints of mint, basil, cumin and citrus and a slightly astringent finish.",
+  "source_ids": [
+   "src-eae9efbed8"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/shiso",
+  "word": "mint",
+  "layer": "sourced",
+  "quote": "Green shiso is bright and herbal, with hints of mint, basil, cumin and citrus and a slightly astringent finish.",
+  "source_ids": [
+   "src-eae9efbed8"
+  ],
+  "directions": [
+   "Cooling"
+  ]
+ },
+ {
+  "subject": "herb/shiso",
+  "word": "basil",
+  "layer": "sourced",
+  "quote": "Green shiso is bright and herbal, with hints of mint, basil, cumin and citrus and a slightly astringent finish.",
+  "source_ids": [
+   "src-eae9efbed8"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/shiso",
+  "word": "citrus",
+  "layer": "sourced",
+  "quote": "Green shiso is bright and herbal, with hints of mint, basil, cumin and citrus and a slightly astringent finish.",
+  "source_ids": [
+   "src-eae9efbed8"
+  ],
+  "directions": [
+   "Bright"
+  ]
+ },
+ {
+  "subject": "herb/shiso",
+  "word": "astringent",
+  "layer": "sourced",
+  "quote": "Green shiso is bright and herbal, with hints of mint, basil, cumin and citrus and a slightly astringent finish.",
+  "source_ids": [
+   "src-eae9efbed8"
+  ],
+  "directions": [
+   "Bitter"
   ]
  },
  {
@@ -8075,6 +10200,54 @@
   ]
  },
  {
+  "subject": "spice/star-anise",
+  "word": "licorice",
+  "layer": "sourced",
+  "quote": "Star anise smells and tastes of licorice, sweet and penetrating, with a slightly bitter, woody edge.",
+  "source_ids": [
+   "src-879f6f01da"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/star-anise",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Star anise smells and tastes of licorice, sweet and penetrating, with a slightly bitter, woody edge.",
+  "source_ids": [
+   "src-879f6f01da"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "spice/star-anise",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Star anise smells and tastes of licorice, sweet and penetrating, with a slightly bitter, woody edge.",
+  "source_ids": [
+   "src-879f6f01da"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "spice/star-anise",
+  "word": "woody",
+  "layer": "sourced",
+  "quote": "Star anise smells and tastes of licorice, sweet and penetrating, with a slightly bitter, woody edge.",
+  "source_ids": [
+   "src-879f6f01da"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
   "subject": "spice/sumac",
   "word": "sour",
   "layer": "sourced",
@@ -8112,12 +10285,96 @@
   ]
  },
  {
+  "subject": "herb/summer-savory",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "It tastes sharp and warm, a bit like thyme with a peppery edge, and its smell comes mostly from carvacrol and γ-terpinene, two compounds it shares with oregano and thyme.",
+  "source_ids": [
+   "src-71b66fcc91"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/summer-savory",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "It tastes sharp and warm, a bit like thyme with a peppery edge, and its smell comes mostly from carvacrol and γ-terpinene, two compounds it shares with oregano and thyme.",
+  "source_ids": [
+   "src-71b66fcc91"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "herb/summer-savory",
+  "word": "thyme",
+  "layer": "sourced",
+  "quote": "It tastes sharp and warm, a bit like thyme with a peppery edge, and its smell comes mostly from carvacrol and γ-terpinene, two compounds it shares with oregano and thyme.",
+  "source_ids": [
+   "src-71b66fcc91"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/summer-savory",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "It tastes sharp and warm, a bit like thyme with a peppery edge, and its smell comes mostly from carvacrol and γ-terpinene, two compounds it shares with oregano and thyme.",
+  "source_ids": [
+   "src-71b66fcc91"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
   "subject": "herb/sweet-cicely",
   "word": "sweetness",
   "layer": "sourced",
   "quote": "the leaves' natural sweetness has been used to cut sugar in recipes, especially when stewing tart fruit",
   "source_ids": [
    "src-7167e1c5f2"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/sweet-woodruff",
+  "word": "hay",
+  "layer": "sourced",
+  "quote": "The dried herb smells of hay and vanilla with an almond-like sweetness, while the fresh leaves smell of very little.",
+  "source_ids": [
+   "src-f520610be1"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/sweet-woodruff",
+  "word": "vanilla",
+  "layer": "sourced",
+  "quote": "The dried herb smells of hay and vanilla with an almond-like sweetness, while the fresh leaves smell of very little.",
+  "source_ids": [
+   "src-f520610be1"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/sweet-woodruff",
+  "word": "almond-like",
+  "layer": "sourced",
+  "quote": "The dried herb smells of hay and vanilla with an almond-like sweetness, while the fresh leaves smell of very little.",
+  "source_ids": [
+   "src-f520610be1"
   ],
   "directions": [
    "Sweet"
@@ -8133,6 +10390,55 @@
   ],
   "directions": [
    "Bright"
+  ]
+ },
+ {
+  "subject": "salt/table-salt",
+  "word": "salty",
+  "layer": "sourced",
+  "quote": "Salt does more than make food taste salty.",
+  "source_ids": [
+   "src-8ed4629dec"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "herb/tarragon",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "The leaves, fresh or dried, have a sweet anise-like scent and a peculiar bittersweet flavor.",
+  "source_ids": [
+   "src-9274ece2ec"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/tarragon",
+  "word": "anise-like",
+  "layer": "sourced",
+  "quote": "The leaves, fresh or dried, have a sweet anise-like scent and a peculiar bittersweet flavor.",
+  "source_ids": [
+   "src-9274ece2ec"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "herb/tarragon",
+  "word": "bittersweet",
+  "layer": "sourced",
+  "quote": "The leaves, fresh or dried, have a sweet anise-like scent and a peculiar bittersweet flavor.",
+  "source_ids": [
+   "src-9274ece2ec"
+  ],
+  "directions": [
+   "Sweet",
+   "Bitter"
   ]
  },
  {
@@ -8217,6 +10523,30 @@
   ],
   "directions": [
    "Green"
+  ]
+ },
+ {
+  "subject": "spice/thai-cardamom",
+  "word": "sharper",
+  "layer": "sourced",
+  "quote": "Thai cardamom is a little sharper and more eucalyptus-like than green cardamom, with less of its sweet, floral roundness.",
+  "source_ids": [
+   "src-e69c77dbab"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/thai-cardamom",
+  "word": "eucalyptus-like",
+  "layer": "sourced",
+  "quote": "Thai cardamom is a little sharper and more eucalyptus-like than green cardamom, with less of its sweet, floral roundness.",
+  "source_ids": [
+   "src-e69c77dbab"
+  ],
+  "directions": [
+   "Cooling"
   ]
  },
  {
@@ -8355,6 +10685,150 @@
   ]
  },
  {
+  "subject": "salt/truffle-salt",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "Truffle salt smells earthy, musky and a little garlicky, and the salt tastes like salt.",
+  "source_ids": [
+   "src-d74af9e31b"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "salt/truffle-salt",
+  "word": "musky",
+  "layer": "sourced",
+  "quote": "Truffle salt smells earthy, musky and a little garlicky, and the salt tastes like salt.",
+  "source_ids": [
+   "src-d74af9e31b"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "salt/truffle-salt",
+  "word": "garlicky",
+  "layer": "sourced",
+  "quote": "Truffle salt smells earthy, musky and a little garlicky, and the salt tastes like salt.",
+  "source_ids": [
+   "src-d74af9e31b"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "salt/truffle-salt",
+  "word": "salt",
+  "layer": "sourced",
+  "quote": "Truffle salt smells earthy, musky and a little garlicky, and the salt tastes like salt.",
+  "source_ids": [
+   "src-d74af9e31b"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
+  "subject": "root/turmeric",
+  "word": "earthy",
+  "layer": "sourced",
+  "quote": "Ground turmeric tastes earthy and bitter with a faint sweetness, plus a raw, slightly musty edge when it hasn't been cooked.",
+  "source_ids": [
+   "src-b28e152c21"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "root/turmeric",
+  "word": "bitter",
+  "layer": "sourced",
+  "quote": "Ground turmeric tastes earthy and bitter with a faint sweetness, plus a raw, slightly musty edge when it hasn't been cooked.",
+  "source_ids": [
+   "src-b28e152c21"
+  ],
+  "directions": [
+   "Bitter"
+  ]
+ },
+ {
+  "subject": "root/turmeric",
+  "word": "sweetness",
+  "layer": "sourced",
+  "quote": "Ground turmeric tastes earthy and bitter with a faint sweetness, plus a raw, slightly musty edge when it hasn't been cooked.",
+  "source_ids": [
+   "src-b28e152c21"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "other/vanilla-sugar",
+  "word": "sugar",
+  "layer": "sourced",
+  "quote": "Bean-based vanilla sugar tastes of sugar first, then the warm, floral, slightly smoky perfume of vanilla, with no alcohol edge.",
+  "source_ids": [
+   "src-e967ac457b"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "other/vanilla-sugar",
+  "word": "warm",
+  "layer": "sourced",
+  "quote": "Bean-based vanilla sugar tastes of sugar first, then the warm, floral, slightly smoky perfume of vanilla, with no alcohol edge.",
+  "source_ids": [
+   "src-e967ac457b"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "other/vanilla-sugar",
+  "word": "floral",
+  "layer": "sourced",
+  "quote": "Bean-based vanilla sugar tastes of sugar first, then the warm, floral, slightly smoky perfume of vanilla, with no alcohol edge.",
+  "source_ids": [
+   "src-e967ac457b"
+  ],
+  "directions": [
+   "Floral"
+  ]
+ },
+ {
+  "subject": "other/vanilla-sugar",
+  "word": "smoky",
+  "layer": "sourced",
+  "quote": "Bean-based vanilla sugar tastes of sugar first, then the warm, floral, slightly smoky perfume of vanilla, with no alcohol edge.",
+  "source_ids": [
+   "src-e967ac457b"
+  ],
+  "directions": [
+   "Smoky"
+  ]
+ },
+ {
+  "subject": "other/vanilla-sugar",
+  "word": "vanilla",
+  "layer": "sourced",
+  "quote": "Bean-based vanilla sugar tastes of sugar first, then the warm, floral, slightly smoky perfume of vanilla, with no alcohol edge.",
+  "source_ids": [
+   "src-e967ac457b"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "spice/vanilla",
   "word": "dark",
   "layer": "sourced",
@@ -8449,6 +10923,42 @@
   ]
  },
  {
+  "subject": "other/vinegar-powder",
+  "word": "vinegar",
+  "layer": "sourced",
+  "quote": "Vinegar powder tastes like the vinegar it was made from: tart, sharp and pure.",
+  "source_ids": [
+   "src-effca3d292"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "other/vinegar-powder",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Vinegar powder tastes like the vinegar it was made from: tart, sharp and pure.",
+  "source_ids": [
+   "src-effca3d292"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "other/vinegar-powder",
+  "word": "sharp",
+  "layer": "sourced",
+  "quote": "Vinegar powder tastes like the vinegar it was made from: tart, sharp and pure.",
+  "source_ids": [
+   "src-effca3d292"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
   "subject": "root/wasabi",
   "word": "pungency",
   "layer": "sourced",
@@ -8496,6 +11006,66 @@
   ],
   "directions": [
    "Cooling"
+  ]
+ },
+ {
+  "subject": "seed/wattleseed",
+  "word": "coffee",
+  "layer": "sourced",
+  "quote": "The roasted seed smells of roasted coffee, sweet spice, raisin and chocolate, and it tastes savory, nutty and like a wheat biscuit.",
+  "source_ids": [
+   "src-3d33c1fe36"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "seed/wattleseed",
+  "word": "raisin",
+  "layer": "sourced",
+  "quote": "The roasted seed smells of roasted coffee, sweet spice, raisin and chocolate, and it tastes savory, nutty and like a wheat biscuit.",
+  "source_ids": [
+   "src-3d33c1fe36"
+  ],
+  "directions": [
+   "Fruity"
+  ]
+ },
+ {
+  "subject": "seed/wattleseed",
+  "word": "chocolate",
+  "layer": "sourced",
+  "quote": "The roasted seed smells of roasted coffee, sweet spice, raisin and chocolate, and it tastes savory, nutty and like a wheat biscuit.",
+  "source_ids": [
+   "src-3d33c1fe36"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "seed/wattleseed",
+  "word": "savory",
+  "layer": "sourced",
+  "quote": "The roasted seed smells of roasted coffee, sweet spice, raisin and chocolate, and it tastes savory, nutty and like a wheat biscuit.",
+  "source_ids": [
+   "src-3d33c1fe36"
+  ],
+  "directions": [
+   "Savory"
+  ]
+ },
+ {
+  "subject": "seed/wattleseed",
+  "word": "nutty",
+  "layer": "sourced",
+  "quote": "The roasted seed smells of roasted coffee, sweet spice, raisin and chocolate, and it tastes savory, nutty and like a wheat biscuit.",
+  "source_ids": [
+   "src-3d33c1fe36"
+  ],
+  "directions": [
+   "Earthy"
   ]
  },
  {
@@ -8587,6 +11157,42 @@
   "quote": "Ramsons tastes similar to garlic but less strong, with a hint of chives.",
   "source_ids": [
    "src-b3a4f6fef8"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/winter-savory",
+  "word": "resinous",
+  "layer": "sourced",
+  "quote": "Its smell is resinous and peppery, closer to thyme than to mint.",
+  "source_ids": [
+   "src-dd3344594c"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "herb/winter-savory",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Its smell is resinous and peppery, closer to thyme than to mint.",
+  "source_ids": [
+   "src-dd3344594c"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "herb/winter-savory",
+  "word": "thyme",
+  "layer": "sourced",
+  "quote": "Its smell is resinous and peppery, closer to thyme than to mint.",
+  "source_ids": [
+   "src-dd3344594c"
   ],
   "directions": [
    "Green"
@@ -9496,6 +12102,30 @@
   ]
  },
  {
+  "subject": "fruit/fig",
+  "word": "resin-like",
+  "layer": "sourced",
+  "quote": "The unfertilized ovaries provide the resin-like flavor associated with fruit of fig.",
+  "source_ids": [
+   "src-1829121902"
+  ],
+  "directions": [
+   "Green"
+  ]
+ },
+ {
+  "subject": "fruit/fig",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "The fruit is sweet with few seeds.",
+  "source_ids": [
+   "src-1829121902"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
   "subject": "spirit/fino-sherry",
   "word": "savory-mineral-clean",
   "layer": "sourced",
@@ -9628,6 +12258,30 @@
   "directions": [
    "Sour",
    "Pungent"
+  ]
+ },
+ {
+  "subject": "vegetable/green-tomato",
+  "word": "tart",
+  "layer": "sourced",
+  "quote": "Unripe and unabashedly tart, these firm summer fruits add bright, punchy notes to pasta",
+  "source_ids": [
+   "src-92b9340f9e"
+  ],
+  "directions": [
+   "Sour"
+  ]
+ },
+ {
+  "subject": "vegetable/green-tomato",
+  "word": "bright",
+  "layer": "sourced",
+  "quote": "Unripe and unabashedly tart, these firm summer fruits add bright, punchy notes to pasta",
+  "source_ids": [
+   "src-92b9340f9e"
+  ],
+  "directions": [
+   "Bright"
   ]
  },
  {
@@ -10325,6 +12979,18 @@
   ]
  },
  {
+  "subject": "liquid/pickle-brine",
+  "word": "salty",
+  "layer": "sourced",
+  "quote": "some brines are extremely salty",
+  "source_ids": [
+   "src-c332cdbb5c"
+  ],
+  "directions": [
+   "Salty"
+  ]
+ },
+ {
   "subject": "fruit/pineapple",
   "word": "bright",
   "layer": "sourced",
@@ -10355,6 +13021,18 @@
   "quote": "naturally sweet, making it a satisfying and healthful snack",
   "source_ids": [
    "src-060bc0d745"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/plum",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "dark blue European plum is very sweet",
+  "source_ids": [
+   "src-827d61d330"
   ],
   "directions": [
    "Sweet"
@@ -10392,6 +13070,30 @@
   "quote": "pumpkin seeds, pepitas (toasted seeds that meet the mulato’s nutty-roasted compounds)",
   "source_ids": [
    "src-3ac3fe7fef"
+  ],
+  "directions": [
+   "Earthy"
+  ]
+ },
+ {
+  "subject": "fruit/raisin",
+  "word": "sweet",
+  "layer": "sourced",
+  "quote": "Sun-dried, naturally sweet California Raisins are always an excellent choice in the professional kitchen.",
+  "source_ids": [
+   "src-363f8bf8cf"
+  ],
+  "directions": [
+   "Sweet"
+  ]
+ },
+ {
+  "subject": "fruit/raisin",
+  "word": "earthiness",
+  "layer": "sourced",
+  "quote": "They can exhibit a rich earthiness that adds surprising character and depth to dishes",
+  "source_ids": [
+   "src-363f8bf8cf"
   ],
   "directions": [
    "Earthy"
@@ -11104,6 +13806,18 @@
   ],
   "directions": [
    "Bitter"
+  ]
+ },
+ {
+  "subject": "spirit/white-wine",
+  "word": "fruity",
+  "layer": "sourced",
+  "quote": "Crisp, dry white wines like Pinot Grigio add a fruity, mineral character",
+  "source_ids": [
+   "src-7ed479fcae"
+  ],
+  "directions": [
+   "Fruity"
   ]
  },
  {
