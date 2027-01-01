@@ -384,10 +384,10 @@ function renderTable(c) {
 // Top-level on purpose: one plain line per pair saying why they go together.
 // The Capsaicin Code is an optional "go deeper" link; nothing here needs the book.
 const BOOKS = {
-  code: { title: "The Capsaicin Code", url: "https://shop.pepperscale.com/p/the-capsaicin-code" },
-  sauces: { title: "50 Spicy Sauces & Salsas", url: "https://shop.pepperscale.com/p/spicy-salsas-and-sauces" },
-  jalapeno: { title: "50 Easy Jalape\u00f1o Recipes", url: "https://shop.pepperscale.com/p/easy-jalapeno-recipes" },
-  global: { title: "100 Spicy Recipes from Around the World", url: "https://shop.pepperscale.com/p/100-spicy-recipes-from-around-the-world" },
+  code: { title: "The Capsaicin Code", url: "https://pepperscale.com/shop/" },
+  sauces: { title: "50 Spicy Sauces & Salsas", url: "https://pepperscale.com/shop/" },
+  jalapeno: { title: "50 Easy Jalape\u00f1o Recipes", url: "https://pepperscale.com/shop/" },
+  global: { title: "100 Spicy Recipes from Around the World", url: "https://pepperscale.com/shop/" },
 };
 const BOOK_URL = BOOKS.code.url;
 const PAIRING_URL = "https://pepperscale.com/chili-pepper-flavor-pairing/";
