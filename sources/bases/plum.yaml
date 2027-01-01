@@ -6,7 +6,10 @@ kind: fruit
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: sweet
+  quote: dark blue European plum is very sweet
+  source: usu-plums
 held:
-- note: UMaine's plum section describes juiciness, not flavor, and no other source I opened names plum
-    flavor in general.
+- note: '''Sweet'' is USU''s description of the Italian Prune cultivar (Elephant Heart is also ''extremely
+    sweet''); USU calls another cultivar, President, lacking in flavor, so sweetness varies by variety.'

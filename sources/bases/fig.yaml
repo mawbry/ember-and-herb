@@ -7,6 +7,13 @@ kind: fruit
 hot_sauce_lab_id: null
 spiceography_slug: null
 neutral: false
-words: []
+words:
+- word: resin-like
+  quote: The unfertilized ovaries provide the resin-like flavor associated with fruit of fig.
+  source: ufifas-fig
+- word: sweet
+  quote: The fruit is sweet with few seeds.
+  source: ufifas-fig
 held:
-- note: No source I opened describes fig flavor.
+- note: '''Sweet'' is from UF/IFAS cultivar descriptions (Osborn Prolific; Alma and Pasquale are described
+    the same way), not a statement about every fig.'

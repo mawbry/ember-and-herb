@@ -72,6 +72,18 @@
   "found_in": "spiceography:tandoori-masala"
  },
  {
+  "id": "src-03a63a6625",
+  "title": "SPICEography profile: Cedar Berries: The American Junipers Sold Under a Cedar Name",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/cedar-berries/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:cedar-berries"
+ },
+ {
   "id": "src-04847a67eb",
   "title": "Sage (Salvia officinalis L.), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -214,6 +226,30 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:chives"
+ },
+ {
+  "id": "src-08f609e7ca",
+  "title": "SPICEography profile: Parsley: Curly vs. Flat-Leaf, Flavor Chemistry, Uses and Safety",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/parsley/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:parsley"
+ },
+ {
+  "id": "src-095b49469e",
+  "title": "SPICEography profile: Alligator Pepper: West Africa's Name for Grains of Paradise",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/alligator-pepper/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:alligator-pepper"
  },
  {
   "id": "src-09ed8a4494",
@@ -372,6 +408,18 @@
   "found_in": "bases:tahini.yaml"
  },
  {
+  "id": "src-1085b2eed0",
+  "title": "SPICEography profile: Onion Powder: What It Is, How It Tastes, and How Much Replaces an Onion",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/onion-powder/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:onion-powder"
+ },
+ {
   "id": "src-10869bb356",
   "title": "Spearmint",
   "publisher": "Encyclopaedia Britannica",
@@ -444,6 +492,30 @@
   "found_in": "spiceography:cayenne-pepper"
  },
  {
+  "id": "src-14028273bb",
+  "title": "SPICEography profile: Bell Pepper Powder: Sweet Pepper Flavor Without the Heat",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/bell-pepper-powder/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:bell-pepper-powder"
+ },
+ {
+  "id": "src-143c065599",
+  "title": "SPICEography profile: Chervil: The Anise-Scented Fines Herbe, Its Chemistry and Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/chervil/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:chervil"
+ },
+ {
   "id": "src-148bc23109",
   "title": "Baccatum Bacchanalia! Growing and Cooking with Ají Chiles (Dave DeWitt, 29 Nov 2008)",
   "publisher": "Fiery Foods & Barbecue Central",
@@ -480,6 +552,18 @@
   "found_in": "spiceography:cassia-cinnamon"
  },
  {
+  "id": "src-1582ad6e92",
+  "title": "SPICEography profile: Saffron: Origin, Grades, Adulteration and Uses of the Most Expensive Spice",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/saffron/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:saffron"
+ },
+ {
   "id": "src-15857017f8",
   "title": "Cayenne Peppers: Heat, Flavor, Ingredient Pairings (updated August 9, 2026)",
   "publisher": "PepperScale",
@@ -514,6 +598,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:anardana"
+ },
+ {
+  "id": "src-16d483aad0",
+  "title": "SPICEography profile: Caraway Seeds: Flavor, Carvone Chemistry, History and Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/caraway-seeds/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:caraway-seeds"
  },
  {
   "id": "src-172faeaf57",
@@ -600,6 +696,18 @@
   "found_in": "spiceography:truffle-salt"
  },
  {
+  "id": "src-1829121902",
+  "title": "HS27/MG214: The Fig (Ali Sarkhosh and Peter C. Andersen)",
+  "publisher": "University of Florida IFAS Extension (EDIS)",
+  "url": "https://edis.ifas.ufl.edu/mg214",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension publication; facts and a short quote only",
+  "found_in": "bases:fig.yaml"
+ },
+ {
   "id": "src-18c1c93948",
   "title": "Artemisia dracunculus (PROSEA), C.C. de Guzman & R.A. Reglos",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -610,6 +718,18 @@
   "license": "cc_by_nc_sa",
   "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:tarragon"
+ },
+ {
+  "id": "src-194014c9af",
+  "title": "SPICEography profile: Barberry: The Tart Berry of Persian Rice, and a Host of Wheat Stem Rust",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/barberry/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:barberry"
  },
  {
   "id": "src-1985dccc29",
@@ -912,6 +1032,18 @@
   "found_in": "spiceography:ceylon-cinnamon"
  },
  {
+  "id": "src-22ec68c0f2",
+  "title": "SPICEography profile: Garlic Powder: How It's Made, How It Tastes, and How Much Equals a Clove",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/garlic-powder/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:garlic-powder"
+ },
+ {
   "id": "src-2302b3847c",
   "title": "Zanthoxylum bungeanum Maxim. (Rutaceae): A Systematic Review of Its Traditional Uses, Botany, Phytochemistry, Pharmacology, Pharmacokinetics, and Toxicology (Zhang et al., 2017)",
   "publisher": "International Journal of Molecular Sciences 18(10):2172, MDPI",
@@ -972,6 +1104,30 @@
   "found_in": "spiceography:panch-phoran"
  },
  {
+  "id": "src-2637102344",
+  "title": "SPICEography profile: Cinnamon Basil: The Sweet Basil That Smells of Cinnamon",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/cinnamon-basil/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:cinnamon-basil"
+ },
+ {
+  "id": "src-2644a873c8",
+  "title": "SPICEography profile: Carom Seeds (Ajwain): The Thymol Spice of Indian Cooking",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/carom-seeds/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:carom-seeds"
+ },
+ {
   "id": "src-2651a92ae6",
   "title": "Cahier des charges du Label Rouge n° LA 02/03 « Herbes de Provence » (modification request, INAO national committee, 16 Oct 2014)",
   "publisher": "Institut national de l'origine et de la qualité (INAO)",
@@ -1006,6 +1162,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:turmeric"
+ },
+ {
+  "id": "src-2860229b4f",
+  "title": "SPICEography profile: Kaffir Lime Leaves (Makrut Lime): Flavor, Chemistry, Uses and the Name",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/kaffir-lime-leaves/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:kaffir-lime-leaves"
  },
  {
   "id": "src-2aeded1977",
@@ -1102,6 +1270,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:nanami-togarashi"
+ },
+ {
+  "id": "src-2d9dc9385a",
+  "title": "SPICEography profile: Kokum: The Sour Purple Rind of India's Konkan Coast",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/kokum/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:kokum"
  },
  {
   "id": "src-2dbd186a40",
@@ -1260,6 +1440,18 @@
   "found_in": "spiceography:lampong-pepper"
  },
  {
+  "id": "src-3105006abd",
+  "title": "SPICEography profile: Sassafras: The Tree Behind Filé Powder, Root Beer and a 1960 Food Ban",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/sassafras/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:sassafras"
+ },
+ {
   "id": "src-3124b0fe85",
   "title": "Mentha × piperita f. citrata (eau de Cologne mint)",
   "publisher": "Royal Horticultural Society",
@@ -1416,6 +1608,18 @@
   "found_in": "spiceography:black-cardamom"
  },
  {
+  "id": "src-368885a179",
+  "title": "SPICEography profile: Garlic Scapes: What They Are, When to Find Them and How to Cook Them",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/garlic-scapes/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:garlic-scapes"
+ },
+ {
   "id": "src-371c66b3c6",
   "title": "Biosynthesis of linalyl acetate and other terpenes in lemon mint (Mentha aquatica var. citrata, Lamiaceae) glandular trichomes (Zaks, Davidovich-Rikanati, Bar, Inbar and Lewinsohn, Israel Journal of Plant Sciences 56(3):233-244, 2008), abstract",
   "publisher": "Israel Journal of Plant Sciences, via University of Haifa research portal",
@@ -1426,6 +1630,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:orange-mint"
+ },
+ {
+  "id": "src-377845bae2",
+  "title": "SPICEography profile: Lovage: The Celery-Flavored Herb, Its Origins, Uses and Safety",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/lovage/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:lovage"
  },
  {
   "id": "src-37fd99bbed",
@@ -1534,6 +1750,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:kokum"
+ },
+ {
+  "id": "src-3d33c1fe36",
+  "title": "SPICEography profile: Wattleseed: The Roasted Acacia Seed With a Coffee-and-Chocolate Aroma",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/wattleseed/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:wattleseed"
  },
  {
   "id": "src-3e3c24cfc5",
@@ -1716,6 +1944,18 @@
   "found_in": "spiceography:barberry"
  },
  {
+  "id": "src-4748c66cf7",
+  "title": "SPICEography profile: Rock Salt: Mined Salt, Food-Grade vs. Ice Cream and De-Icing Salt",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/rock-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:rock-salt"
+ },
+ {
   "id": "src-476f6448d3",
   "title": "Comparison between essential oil compositions of Zanthoxylum armatum DC. fruits grown at different altitudes and populations in Nepal (International Journal of Food Properties, January 2020)",
   "publisher": "Taylor & Francis (DOAJ record)",
@@ -1836,6 +2076,18 @@
   "found_in": "spiceography:lemon-myrtle"
  },
  {
+  "id": "src-4a45828260",
+  "title": "SPICEography profile: Bay Leaves: What They Are, What They Taste Like, and the Other Bays",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/bay-leaves/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:bay-leaves"
+ },
+ {
   "id": "src-4a9bb5e674",
   "title": "Cucumbers - Food Source Information (Brewton & Van Tubbergen)",
   "publisher": "Colorado State University, College of Health and Human Sciences",
@@ -1906,6 +2158,30 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:asafoetida"
+ },
+ {
+  "id": "src-4eee1dabf9",
+  "title": "SPICEography profile: Juniper Berries: The Cone Behind Gin, Sauerkraut and Game Cooking",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/juniper-berries/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:juniper-berries"
+ },
+ {
+  "id": "src-4fd6dc7357",
+  "title": "SPICEography profile: Huacatay (Peruvian Black Mint): The Marigold Behind Ocopa",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/huacatay/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:huacatay"
  },
  {
   "id": "src-5053df5149",
@@ -2064,6 +2340,18 @@
   "found_in": "spiceography:harissa-powder"
  },
  {
+  "id": "src-54265d8e5b",
+  "title": "SPICEography profile: Korean Mint (Agastache rugosa): Flavor, Chemistry and Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/korean-mint/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:korean-mint"
+ },
+ {
   "id": "src-5484313190",
   "title": "Palm Oil: An African Cooking Oil",
   "publisher": "SPICEography",
@@ -2122,6 +2410,18 @@
   "license": "public_domain_us_gov",
   "license_note": "US federal government work",
   "found_in": "spiceography:table-salt"
+ },
+ {
+  "id": "src-56353b87ec",
+  "title": "SPICEography profile: Lemon Verbena: The South American Shrub With the Strongest Lemon Scent",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/lemon-verbena/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:lemon-verbena"
  },
  {
   "id": "src-5662803cd3",
@@ -2328,6 +2628,18 @@
   "found_in": "spiceography:juniper-berries"
  },
  {
+  "id": "src-5bca32cb46",
+  "title": "SPICEography profile: Lemon Thyme: Hybrid or Species, What's in Its Oil, and How to Cook With It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/lemon-thyme/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:lemon-thyme"
+ },
+ {
   "id": "src-5bf0e98718",
   "title": "Pickling Spices Blend (product page)",
   "publisher": "The Spice House",
@@ -2520,6 +2832,18 @@
   "found_in": "spiceography:sambar-powder"
  },
  {
+  "id": "src-6385347fc7",
+  "title": "SPICEography profile: Fleur de Sel: How the Flower of Salt Is Harvested, and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/fleur-de-sel/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:fleur-de-sel"
+ },
+ {
   "id": "src-643126186b",
   "title": "Profiling of Primary Metabolites and Volatile Determinants in Mahlab Cherry (Prunus mahaleb L.) Seeds in the Context of Its Different Varieties and Roasting as Analyzed Using Chemometric Tools (Farag, Khattab, Shamma & Afifi, Foods 10(4):728, 2021)",
   "publisher": "MDPI Foods",
@@ -2530,6 +2854,18 @@
   "license": "cc_by_typical",
   "license_note": "Open-access journal, usually CC BY 4.0; article license not checked",
   "found_in": "spiceography:mahlab"
+ },
+ {
+  "id": "src-64a0d5d8b0",
+  "title": "SPICEography profile: Saw Leaf Herb (Ngò Gai): The Serrated, Cilantro-Scented Leaf of Vietnamese and Caribbean Cooking",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/saw-leaf/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:saw-leaf"
  },
  {
   "id": "src-64d2518a53",
@@ -2554,6 +2890,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:safflower"
+ },
+ {
+  "id": "src-64f549844c",
+  "title": "SPICEography profile: Rose Petals: Damask Rose, Rose Water and the Petals in Persian and Middle Eastern Cooking",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/rose-petals/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:rose-petals"
  },
  {
   "id": "src-650cfa6b98",
@@ -2590,6 +2938,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:chervil"
+ },
+ {
+  "id": "src-662f06f752",
+  "title": "SPICEography profile: Celtic Sea Salt: The Brand, the Gray Salt Behind It, and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/celtic-sea-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:celtic-sea-salt"
  },
  {
   "id": "src-66ffac9367",
@@ -2808,6 +3168,18 @@
   "found_in": "bases:celery.yaml"
  },
  {
+  "id": "src-6e18fc3213",
+  "title": "Salt Types and Measurements",
+  "publisher": "America's Test Kitchen",
+  "url": "https://www.americastestkitchen.com/how_tos/5799-salt-types-and-measurements",
+  "kind": "publication",
+  "accessed": "2026-10-13",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "Assumed all rights reserved; facts only (not checked)",
+  "found_in": "spiceography:hawaiian-sea-salt"
+ },
+ {
   "id": "src-6e2f7af363",
   "title": "Guajillo Pepper Guide: Heat, Flavor, Pairings, And More (updated June 17, 2026)",
   "publisher": "PepperScale",
@@ -2902,6 +3274,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:sweet-cicely"
+ },
+ {
+  "id": "src-71b66fcc91",
+  "title": "SPICEography profile: Summer Savory: Flavor, Carvacrol Chemistry, History and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/summer-savory/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:summer-savory"
  },
  {
   "id": "src-727505905f",
@@ -3132,6 +3516,18 @@
   "found_in": "spiceography:genovese-basil"
  },
  {
+  "id": "src-805dcd074c",
+  "title": "SPICEography profile: Lemon Balm: Flavor, Citral, Kitchen Uses and What the Evidence Says",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/lemon-balm/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:lemon-balm"
+ },
+ {
   "id": "src-80b71e2826",
   "title": "Mahaleb Cherry (Prunus mahaleb L.)",
   "publisher": "Gernot Katzer's Spice Pages",
@@ -3156,6 +3552,18 @@
   "found_in": "spiceography:costmary"
  },
  {
+  "id": "src-80fadacc3a",
+  "title": "SPICEography profile: Kosher Salt: What It Is, Morton vs. Diamond Crystal, and How to Measure It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/kosher-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:kosher-salt"
+ },
+ {
   "id": "src-817a13fac8",
   "title": "Zedoary (Curcuma zedoaria)",
   "publisher": "Gernot Katzer's Spice Pages",
@@ -3178,6 +3586,30 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "spiceography:nutmeg"
+ },
+ {
+  "id": "src-827d61d330",
+  "title": "Plum/Prune Varieties for Box Elder County",
+  "publisher": "Utah State University Extension",
+  "url": "https://extension.usu.edu/boxelder/agriculture/fruit-trees/plums-prunes",
+  "kind": "extension",
+  "accessed": null,
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "University extension page; facts and a short quote only",
+  "found_in": "bases:plum.yaml"
+ },
+ {
+  "id": "src-832cd2e43b",
+  "title": "SPICEography profile: Bergamot Herb (Bee Balm): The North American Tea Herb Named for a Citrus",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/bergamot/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:bergamot"
  },
  {
   "id": "src-844dbbf2b4",
@@ -3250,6 +3682,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:lemon-thyme"
+ },
+ {
+  "id": "src-879f6f01da",
+  "title": "SPICEography profile: Star Anise: Flavor, Anethole, Uses and the Japanese Star Anise Danger",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/star-anise/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:star-anise"
  },
  {
   "id": "src-87c4c9b13d",
@@ -3408,6 +3852,18 @@
   "found_in": "spiceography:madras-curry-powder"
  },
  {
+  "id": "src-8ed4629dec",
+  "title": "SPICEography profile: Table Salt: What It Is, What's Added to It, and Why It's Iodized",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/table-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:table-salt"
+ },
+ {
   "id": "src-8eee8bc977",
   "title": "Borage (Borago officinalis)",
   "publisher": "Gernot Katzer's Spice Pages",
@@ -3466,6 +3922,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:apple-mint-the-fruity-mint"
+ },
+ {
+  "id": "src-90a3bb6694",
+  "title": "SPICEography profile: Dill: Leaf and Seed, the Compounds Behind Each, and How to Cook With It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/dill/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:dill"
  },
  {
   "id": "src-90a9eba3c8",
@@ -3600,6 +4068,18 @@
   "found_in": "spiceography:anglesey-sea-salt"
  },
  {
+  "id": "src-9274ece2ec",
+  "title": "SPICEography profile: Tarragon: French vs. Russian, the Estragole Behind the Anise Note, and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/tarragon/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:tarragon"
+ },
+ {
   "id": "src-92a0761aaa",
   "title": "SPICEography profile: Cinnamon: Species, Flavor, Coumarin and Lead Alerts",
   "publisher": "SPICEography",
@@ -3730,6 +4210,18 @@
   "license": "facts_only",
   "license_note": "University extension page; facts and a short quote only",
   "found_in": "bases:apricot.yaml"
+ },
+ {
+  "id": "src-95e1b84c67",
+  "title": "SPICEography profile: Sea Salt: What It Is, How It's Made, and How It Compares to Table Salt",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/sea-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:sea-salt"
  },
  {
   "id": "src-9619ad9a90",
@@ -3910,6 +4402,18 @@
   "license": "cc_by_nc_sa",
   "license_note": "PROSEA texts are CC BY-NC-SA 3.0 Netherlands (prosea.prota4u.org, checked 18 Dec 2026). Not for paid use: facts are kept with credit, but no flavor word rests on it and its wording is not carried",
   "found_in": "spiceography:celery-flakes"
+ },
+ {
+  "id": "src-9be171f9b2",
+  "title": "SPICEography profile: Pineapple Sage: The Mexican Salvia With Fruit-Scented Leaves and Edible Red Flowers",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/pineapple-sage/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:pineapple-sage"
  },
  {
   "id": "src-9c29c477af",
@@ -4596,6 +5100,18 @@
   "found_in": "spiceography:taco-seasoning"
  },
  {
+  "id": "src-b02e0d5526",
+  "title": "SPICEography profile: Galangal: What It Is, How It Tastes and How It's Used",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/galangal/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:galangal"
+ },
+ {
   "id": "src-b02f5e081d",
   "title": "Bouquet garni",
   "publisher": "Encyclopaedia Britannica",
@@ -4644,6 +5160,18 @@
   "found_in": "spiceography:pink-pepper"
  },
  {
+  "id": "src-b28e152c21",
+  "title": "SPICEography profile: Turmeric: Flavor, Uses, Health Evidence and Lead Safety",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/turmeric/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:turmeric"
+ },
+ {
   "id": "src-b2b0124888",
   "title": "Standard for Black, White and Green Peppers (CXS 326-2017)",
   "publisher": "Codex Alimentarius Commission, FAO/WHO",
@@ -4690,6 +5218,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:pumpkin-pie-spice"
+ },
+ {
+  "id": "src-b51b39e07a",
+  "title": "SPICEography profile: Peppermint: The Menthol Mint, Its Oil, History and Uses",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/peppermint/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:peppermint"
  },
  {
   "id": "src-b5e2fb6a3f",
@@ -4836,6 +5376,18 @@
   "found_in": "bases:avocado.yaml"
  },
  {
+  "id": "src-b87f873e3e",
+  "title": "SPICEography profile: Onion Salt: What It Is, How Much Sodium It Carries, and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/onion-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:onion-salt"
+ },
+ {
   "id": "src-b8ce6c3216",
   "title": "What Is Fennel Pollen And How Can It Be Used? (Lucy Clark, 25 Dec 2022)",
   "publisher": "Tasting Table",
@@ -4846,6 +5398,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:fennel-pollen"
+ },
+ {
+  "id": "src-ba11b2e86f",
+  "title": "SPICEography profile: Grains of Paradise: West Africa's Peppery Ginger-Family Seed",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/grains-of-paradise/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:grains-of-paradise"
  },
  {
   "id": "src-bafdec6080",
@@ -4944,6 +5508,18 @@
   "found_in": "spiceography:bronze-fennel"
  },
  {
+  "id": "src-bfad0070a0",
+  "title": "SPICEography profile: Alaea Salt: Hawaiian Red Salt, How It's Made, and What You're Buying",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/alaea-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:alaea-salt"
+ },
+ {
   "id": "src-bfae2fb4d6",
   "title": "Minerals, Essential Oils, and Biological Properties of Melissa officinalis L. (Abdellatif et al., Plants 10(6):1066, 2021)",
   "publisher": "Plants (MDPI), via PubMed Central",
@@ -5014,6 +5590,18 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "pepperscale"
+ },
+ {
+  "id": "src-c4720c47d0",
+  "title": "SPICEography profile: Celery Leaves: Flavor, Nutrition and How to Use the Top of the Plant",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/celery-leaves/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:celery-leaves"
  },
  {
   "id": "src-c4d10c10d3",
@@ -5340,6 +5928,18 @@
   "found_in": "spiceography:holy-basil"
  },
  {
+  "id": "src-cea6ae6ba3",
+  "title": "SPICEography profile: Himalayan Salt: Where It Comes From, What's in It, and What the Claims Are Worth",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/himalayan-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:himalayan-salt"
+ },
+ {
   "id": "src-cebfc27554",
   "title": "Sensory analysis of olive oil: method for the organoleptic assessment of virgin olive oil, COI/T.20/Doc. No 15/Rev. 11 (June 2024), section 4.3",
   "publisher": "International Olive Council",
@@ -5604,6 +6204,18 @@
   "found_in": "bases:toasted-sesame-oil.yaml"
  },
  {
+  "id": "src-d74af9e31b",
+  "title": "SPICEography profile: Truffle Salt: What's Really in It, How It Tastes and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/truffle-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:truffle-salt"
+ },
+ {
   "id": "src-d7530a951e",
   "title": "Quality Assessment of Saffron by UV-Vis Spectroscopy in Accordance with ISO 3632 (application note, 2025)",
   "publisher": "Agilent Technologies",
@@ -5628,6 +6240,18 @@
   "found_in": "spiceography:achiote-powder"
  },
  {
+  "id": "src-d7858ad5b5",
+  "title": "SPICEography profile: Mint: Peppermint, Spearmint, the Compounds Behind the Cool, and How to Cook With It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/mint/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:mint"
+ },
+ {
   "id": "src-d7ff333754",
   "title": "Basil (Ocimum basilicum L.), Gernot Katzer's Spice Pages",
   "publisher": "Gernot Katzer",
@@ -5638,6 +6262,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:basil"
+ },
+ {
+  "id": "src-d81468705d",
+  "title": "SPICEography profile: Angelica: The Gin Botanical and Candied Stem, Its Aroma Compounds, and the Furocoumarin Question",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/angelica/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:angelica"
  },
  {
   "id": "src-d838116696",
@@ -5844,6 +6480,18 @@
   "found_in": "spiceography:seasoned-salt"
  },
  {
+  "id": "src-dd3344594c",
+  "title": "SPICEography profile: Winter Savory: The Perennial Bean and Game Herb, Its Flavor and Chemistry",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/winter-savory/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:winter-savory"
+ },
+ {
   "id": "src-dd51d9b2cc",
   "title": "Sour Cream: History, Flavor, Benefits, Uses",
   "publisher": "SPICEography",
@@ -5878,6 +6526,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:cinnamon"
+ },
+ {
+  "id": "src-e03d84eb0e",
+  "title": "SPICEography profile: Garlic Salt: What's in the Jar, How Much Sodium It Carries, and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/garlic-salt/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:garlic-salt"
  },
  {
   "id": "src-e08104f381",
@@ -6034,6 +6694,18 @@
   "license": "facts_only",
   "license_note": "No license found; facts and short attributed quotes only",
   "found_in": "spiceography:gumbo-file-powder"
+ },
+ {
+  "id": "src-e69c77dbab",
+  "title": "SPICEography profile: Thai Cardamom (Krawan): The Round, Cineole-Rich Cardamom of Thailand and Cambodia",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/thai-cardamom/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:thai-cardamom"
  },
  {
   "id": "src-e79a321634",
@@ -6216,6 +6888,18 @@
   "found_in": "bases:doenjang.yaml"
  },
  {
+  "id": "src-e967ac457b",
+  "title": "SPICEography profile: Vanilla Sugar: What It Is, Vanilla vs. Vanillin, and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/vanilla-sugar/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:vanilla-sugar"
+ },
+ {
   "id": "src-ea16bac2bd",
   "title": "Myristica fragrans (PROSEA), M. Flach and M. Tjeenk Willink",
   "publisher": "Plant Resources of South-East Asia, via Pl@ntUse",
@@ -6252,6 +6936,18 @@
   "found_in": "spiceography:chipotle-powder"
  },
  {
+  "id": "src-eae9efbed8",
+  "title": "SPICEography profile: Shiso (Perilla): Green and Red Leaves, the Compounds Behind the Aroma, and How It Is Used",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/shiso/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:shiso"
+ },
+ {
   "id": "src-eaf9e63b4c",
   "title": "Medicinal properties of 'true' cinnamon (Cinnamomum zeylanicum): a systematic review (Ranasinghe et al., 2013)",
   "publisher": "BMC Complementary and Alternative Medicine",
@@ -6286,6 +6982,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:mojo-seasoning"
+ },
+ {
+  "id": "src-eb90c2ed63",
+  "title": "SPICEography profile: Salad Burnet: The Cucumber-Scented Herb of Salads and Frankfurt Green Sauce",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/salad-burnet/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:salad-burnet"
  },
  {
   "id": "src-ebaef370f5",
@@ -6358,6 +7066,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:hawaij"
+ },
+ {
+  "id": "src-ed408a4398",
+  "title": "SPICEography profile: Ginger Mint (Scotch Spearmint): What It Is and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/ginger-mint/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:ginger-mint"
  },
  {
   "id": "src-ed4a155594",
@@ -6466,6 +7186,30 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:tikka-masala"
+ },
+ {
+  "id": "src-ef775db672",
+  "title": "SPICEography profile: Mexican Oregano: A Different Plant With a Familiar Flavor",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:mexican-oregano-a-mexican-herb-with-a-mediterranean-flavor"
+ },
+ {
+  "id": "src-effca3d292",
+  "title": "SPICEography profile: Vinegar Powder: What It Is, How It's Made and How to Use It",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/vinegar-powder/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:vinegar-powder"
  },
  {
   "id": "src-f044dde15e",
@@ -6646,6 +7390,18 @@
   "license": "owned",
   "license_note": "Matt's own site; disclose common ownership",
   "found_in": "spiceography:allspice"
+ },
+ {
+  "id": "src-f520610be1",
+  "title": "SPICEography profile: Sweet Woodruff: The Hay-Scented Herb of German May Wine, and Its Coumarin",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/sweet-woodruff/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:sweet-woodruff"
  },
  {
   "id": "src-f56d713d8f",
@@ -6840,6 +7596,18 @@
   "found_in": "spiceography:jerk-seasoning"
  },
  {
+  "id": "src-fb5ae09387",
+  "title": "SPICEography profile: Celery Powder: The Seasoning, and the Nitrate Source Behind \"Uncured\" Meats",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/celery-powder/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:celery-powder"
+ },
+ {
   "id": "src-fb5eb0eb70",
   "title": "Volatile Compounds and Biological Activity of the Essential Oil of Aloysia citrodora Paláu: Comparison of Hydrodistillation and Microwave-Assisted Hydrodistillation (Sprea et al., Molecules 28(11):4528, 2023)",
   "publisher": "Molecules (MDPI)",
@@ -6934,6 +7702,18 @@
   "license": "facts_only",
   "license_note": "Assumed all rights reserved; facts only (not checked)",
   "found_in": "spiceography:taco-seasoning"
+ },
+ {
+  "id": "src-fd0e51cdd6",
+  "title": "SPICEography profile: Celery Flakes: Dried Celery, How to Use It and What to Check on the Label",
+  "publisher": "SPICEography",
+  "url": "https://www.spiceography.com/celery-flakes/",
+  "kind": "editorial",
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "spiceography:celery-flakes"
  },
  {
   "id": "src-fd9af56937",

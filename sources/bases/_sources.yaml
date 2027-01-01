@@ -592,3 +592,17 @@ sp-palm-oil:
   kind: owned
   license: owned
   license_note: Matt's own site; page not yet through the SPICEography content review
+ufifas-fig:
+  title: "HS27/MG214: The Fig (Ali Sarkhosh and Peter C. Andersen)"
+  publisher: "University of Florida IFAS Extension (EDIS)"
+  url: "https://edis.ifas.ufl.edu/mg214"
+  kind: extension
+  license: facts_only
+  license_note: "University extension publication; facts and a short quote only"
+usu-plums:
+  title: "Plum/Prune Varieties for Box Elder County"
+  publisher: "Utah State University Extension"
+  url: "https://extension.usu.edu/boxelder/agriculture/fruit-trees/plums-prunes"
+  kind: extension
+  license: facts_only
+  license_note: "University extension page; facts and a short quote only"
