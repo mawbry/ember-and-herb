@@ -6240,6 +6240,18 @@
   "found_in": "spiceography:hawaij"
  },
  {
+  "id": "src-ec3baca938",
+  "title": "PepperScale heat ranges for chile products (supplied by Matt Bray, 1 Jan 2027)",
+  "publisher": "PepperScale",
+  "url": null,
+  "kind": null,
+  "accessed": null,
+  "owned_by_matt": true,
+  "license": "owned",
+  "license_note": "Matt's own site; disclose common ownership",
+  "found_in": "pepperscale"
+ },
+ {
   "id": "src-ecb276a256",
   "title": "Saffron",
   "publisher": "Encyclopaedia Britannica",

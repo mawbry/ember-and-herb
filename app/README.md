@@ -22,7 +22,7 @@ npm run deploy    # needs `npx wrangler login` to a Cloudflare account first
 `scripts/build_bench_data.py` turns the merged dataset in `../data` into one slim file, `public/data/bench.json` (about 300 KB, smaller gzipped). It keeps the dataset's rules:
 
 - **Heat** comes from SHU only. Each pepper uses PepperScale's range. A powder (e.g. ancho powder) has no headline of its own, so it uses its parent pepper's PepperScale range and says so; its other published figures are shown beside it.
-- **Chile products with no PepperScale row** (chipotle powder, gochugaru, paprika, smoked paprika, red pepper flakes) are left out of the heat estimate, with a note naming the figures that differ.
+- **Chile products with no PepperScale spine row** (chipotle powder, gochugaru, paprika, smoked paprika, red pepper flakes) use PepperScale ranges Matt supplied on 1 Jan 2027 (`PRODUCT_SHU` in `build/build.py`).
 - **Two flavor layers, never added together.** "Sourced flavor notes" is the share of the mix (by parts) whose reviewed SPICEography page names a flavor in that direction. It says whether a note is there, not how strong. "Pepper scores" is PepperScale's 0-10 scores weighted by each pepper's share. The bench shows no "editorial estimate" label on them (Matt, 17 Dec 2026); the dataset still carries the label. The tooltip says whether a score is hand-set or from the locked formula.
 - **Ingredients with no flavor data** are counted in the coverage line ("40% has no flavor data yet") instead of being guessed.
 - **Classic blends:** ckbk versions are left out. Versions with a named source's amounts load with credit and a link. Spoon amounts become teaspoons used as parts by volume. Amounts counted in pieces ("4 whole cloves") are flagged for the user to set.
