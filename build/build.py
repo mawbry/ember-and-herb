@@ -158,7 +158,12 @@ PEPPERSCALE_SOURCES = {
                            "publisher": "PepperScale", "url": "https://pepperscale.com/"},
     "ps-sauce-lab": {"title": "PepperScale Hot Sauce Lab, sauce label reviews", "publisher": "PepperScale",
                      "url": "https://pepperscale.com/"},
+    "ps-product-ranges": {"title": "PepperScale heat ranges for chile products (supplied by Matt Bray, 1 Jan 2027)",
+                          "publisher": "PepperScale"},  # no URL: keeps it a separate source record
 }
+# Chile products with no spine row that still get a PepperScale headline range.
+# Supplied by Matt (PepperScale), 1 Jan 2027. PepperScale is authoritative on heat.
+PRODUCT_SHU = {"chipotle-powder": (2500, 8000), "paprika": (100, 500)}
 
 
 # ---------------------------------------------------------------------------
@@ -528,9 +533,22 @@ def main():
                 "approximate": approx, "is_headline": False, "note": r.get("note"), "pro_eligible": True,
             })
 
+    # PepperScale ranges for chile products without a spine row
+    for slug, (mn, mx) in PRODUCT_SHU.items():
+        iid = f"capsicum/{slug}"
+        if not any(i["id"] == iid for i in out["ingredients"]):
+            warn.append(f"{iid}: PRODUCT_SHU has a range but no such ingredient")
+            continue
+        out["claims"].append({
+            "subject": iid, "measure": "shu", "label": "Pungency (Scoville)",
+            "min": mn, "max": mx, "value_text": f"{mn:,}–{mx:,}", "unit": "SHU",
+            "kind": "attributed_range", "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
+            "source_ids": [use(ps_src["ps-product-ranges"])], "is_headline": True, "pro_eligible": True,
+        })
+
     # Headline check: capsicum products with SHU claims but no PepperScale row
     for ing in out["ingredients"]:
-        if ing["kind"] == "capsicum" and ing["home_site"] == "spiceography":
+        if ing["kind"] == "capsicum" and ing["home_site"] == "spiceography" and ing["id"].split("/", 1)[1] not in PRODUCT_SHU:
             n = sum(1 for c in out["claims"] if c["subject"] == ing["id"] and c["measure"] == "shu")
             warn.append(f"{ing['id']}: no PepperScale range; bench shows {'sources differ' if n >= 2 else 'the sourced figure' if n else 'no heat figure'} ({n} sourced SHU claims).")
 

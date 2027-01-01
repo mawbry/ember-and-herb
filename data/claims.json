@@ -12695,5 +12695,37 @@
   "is_headline": false,
   "note": "No published percentages for individual sesquiterpenes were found.",
   "pro_eligible": true
+ },
+ {
+  "subject": "capsicum/chipotle-powder",
+  "measure": "shu",
+  "label": "Pungency (Scoville)",
+  "min": 2500,
+  "max": 8000,
+  "value_text": "2,500–8,000",
+  "unit": "SHU",
+  "kind": "attributed_range",
+  "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
+  "source_ids": [
+   "src-ec3baca938"
+  ],
+  "is_headline": true,
+  "pro_eligible": true
+ },
+ {
+  "subject": "capsicum/paprika",
+  "measure": "shu",
+  "label": "Pungency (Scoville)",
+  "min": 100,
+  "max": 500,
+  "value_text": "100–500",
+  "unit": "SHU",
+  "kind": "attributed_range",
+  "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
+  "source_ids": [
+   "src-ec3baca938"
+  ],
+  "is_headline": true,
+  "pro_eligible": true
  }
 ]
