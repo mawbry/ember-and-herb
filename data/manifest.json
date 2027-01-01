@@ -181,7 +181,7 @@
   "spiceography:lab/specimens/aji-amarillo-powder.json": "c73a7d0c74101b9c6b2f0859f3872b8b7fe2b1a5a1114fda5013d0989d9f94ae",
   "spiceography:lab/specimens/alaea-salt.json": "808af5253eee43020d62d6502ffbe7ecd5254146820d8452022268611cc67cc6",
   "spiceography:lab/specimens/alligator-pepper.json": "756dabe96e255c52da0a4372ae71fa267a542bb6374058a39795b410ea88672f",
-  "spiceography:lab/specimens/allspice.json": "ff221e7d5a642a739f8cd5b22ff25573eef424c8f09e04a4bc21ee291de730c0",
+  "spiceography:lab/specimens/allspice.json": "db16365d33afbda2dac4f2c12ca0dddb5acfe578496bb1b18839dd7c75a79035",
   "spiceography:lab/specimens/anardana.json": "33166b5012b6be52bd5848a61a2483ee4525f7485f0caeb45997a52436a74437",
   "spiceography:lab/specimens/ancho-powder.json": "6bc9f0cff2a998350cdf8f8c7be41cb51089d550c06638e36b92cc8c6985b7c0",
   "spiceography:lab/specimens/angelica.json": "547051989987fe709c134f830104fc5cb2da939270e4fca8121864b89718a81e",
@@ -542,7 +542,7 @@
   "ingredients": 463,
   "claims": 730,
   "aroma_groups": 179,
-  "flavor_words": 936,
+  "flavor_words": 939,
   "flavor_scores": 1433,
   "compounds": 566,
   "ingredient_forms": 9,
@@ -550,6 +550,6 @@
   "formulas": 158,
   "pairings": 521,
   "flavor_profiles": 472,
-  "sources": 576
+  "sources": 577
  }
 }

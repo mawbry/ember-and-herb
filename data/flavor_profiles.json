@@ -8827,7 +8827,23 @@
  },
  {
   "subject": "spice/allspice",
-  "sourced_word_counts": null,
+  "sourced_word_counts": {
+   "Sweet": 0,
+   "Fruity": 0,
+   "Bright": 0,
+   "Sour": 0,
+   "Green": 0,
+   "Floral": 0,
+   "Warm": 1,
+   "Cooling": 0,
+   "Earthy": 0,
+   "Savory": 0,
+   "Rich": 0,
+   "Smoky": 0,
+   "Salty": 0,
+   "Bitter": 0,
+   "Pungent": 2
+  },
   "editorial_tag_counts": null,
   "editorial_scores": null,
   "editorial_scores_label": null,
@@ -8835,7 +8851,7 @@
   "heat_shu": null,
   "heat_display": null,
   "heat_claims": null,
-  "empty_state": "No sourced flavor notes yet",
+  "empty_state": null,
   "neutral": false
  },
  {

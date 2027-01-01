@@ -3492,6 +3492,18 @@
   "found_in": "bases:blueberry.yaml"
  },
  {
+  "id": "src-916a3d4c95",
+  "title": "Allspice (Pimenta dioica/officinalis), Gernot Katzer's Spice Pages",
+  "publisher": "Gernot Katzer",
+  "url": "https://gernot-katzers-spice-pages.com/engl/Pime_dio.html",
+  "kind": "reference",
+  "accessed": "2027-01-01",
+  "owned_by_matt": false,
+  "license": "facts_only",
+  "license_note": "No license found; facts and short attributed quotes only",
+  "found_in": "spiceography:allspice"
+ },
+ {
   "id": "src-91e725f8ca",
   "title": "Apple Pie Spice (product page)",
   "publisher": "King Arthur Baking Company",

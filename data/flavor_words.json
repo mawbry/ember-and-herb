@@ -4774,6 +4774,42 @@
   ]
  },
  {
+  "subject": "spice/allspice",
+  "word": "clove-like",
+  "layer": "sourced",
+  "quote": "He calls the aroma clove-like and the spice pungent and aromatic.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Warm"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "peppery",
+  "layer": "sourced",
+  "quote": "Katzer describes the dried berries as powerfully aromatic, like cloves with a hint of cinnamon and nutmeg, and tasting much the same with some peppery heat.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
+  "subject": "spice/allspice",
+  "word": "pungent",
+  "layer": "sourced",
+  "quote": "He calls the aroma clove-like and the spice pungent and aromatic.",
+  "source_ids": [
+   "src-916a3d4c95"
+  ],
+  "directions": [
+   "Pungent"
+  ]
+ },
+ {
   "subject": "fruit/anardana",
   "word": "sour",
   "layer": "sourced",
