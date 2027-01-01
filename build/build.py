@@ -163,7 +163,8 @@ PEPPERSCALE_SOURCES = {
 }
 # Chile products with no spine row that still get a PepperScale headline range.
 # Supplied by Matt (PepperScale), 1 Jan 2027. PepperScale is authoritative on heat.
-PRODUCT_SHU = {"chipotle-powder": (2500, 8000), "paprika": (100, 500)}
+PRODUCT_SHU = {"chipotle-powder": (2500, 8000), "paprika": (100, 500), "gochugaru": (1500, 10000),
+               "red-pepper-flakes": (15000, 30000), "smoked-paprika": (100, 500)}
 
 
 # ---------------------------------------------------------------------------

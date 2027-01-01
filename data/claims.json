@@ -12727,5 +12727,53 @@
   ],
   "is_headline": true,
   "pro_eligible": true
+ },
+ {
+  "subject": "capsicum/gochugaru",
+  "measure": "shu",
+  "label": "Pungency (Scoville)",
+  "min": 1500,
+  "max": 10000,
+  "value_text": "1,500–10,000",
+  "unit": "SHU",
+  "kind": "attributed_range",
+  "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
+  "source_ids": [
+   "src-ec3baca938"
+  ],
+  "is_headline": true,
+  "pro_eligible": true
+ },
+ {
+  "subject": "capsicum/red-pepper-flakes",
+  "measure": "shu",
+  "label": "Pungency (Scoville)",
+  "min": 15000,
+  "max": 30000,
+  "value_text": "15,000–30,000",
+  "unit": "SHU",
+  "kind": "attributed_range",
+  "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
+  "source_ids": [
+   "src-ec3baca938"
+  ],
+  "is_headline": true,
+  "pro_eligible": true
+ },
+ {
+  "subject": "capsicum/smoked-paprika",
+  "measure": "shu",
+  "label": "Pungency (Scoville)",
+  "min": 100,
+  "max": 500,
+  "value_text": "100–500",
+  "unit": "SHU",
+  "kind": "attributed_range",
+  "scope": "chile product, PepperScale range supplied by Matt Bray (1 Jan 2027)",
+  "source_ids": [
+   "src-ec3baca938"
+  ],
+  "is_headline": true,
+  "pro_eligible": true
  }
 ]

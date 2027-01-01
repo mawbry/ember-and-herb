@@ -10385,43 +10385,13 @@
   "editorial_scores": null,
   "editorial_scores_label": null,
   "editorial_scores_source": null,
-  "heat_shu": null,
-  "heat_display": "sources_differ",
-  "heat_claims": [
-   {
-    "min": null,
-    "max": 1000,
-    "value_text": "under 1,000",
-    "unit": "SHU",
-    "kind": "attributed_range",
-    "scope": "Kwon et al. abstract; no samples or method stated",
-    "source_ids": [
-     "src-625d4c1918"
-    ]
-   },
-   {
-    "min": 1500,
-    "max": 10000,
-    "value_text": "1,500 to 10,000",
-    "unit": "SHU (about)",
-    "kind": "attributed_range",
-    "scope": "gochugaru as a category, conventional range as published by PepperScale's gochugaru profile; no samples or method stated",
-    "source_ids": [
-     "src-8ae9e84530"
-    ]
-   },
-   {
-    "min": 4000,
-    "max": 8000,
-    "value_text": "4,000 to 8,000",
-    "unit": "SHU",
-    "kind": "attributed_range",
-    "scope": "gochugaru as a category, conventional range as published by PepperScale's gochugaru substitutes guide; no samples or method stated",
-    "source_ids": [
-     "src-67ed6a3efb"
-    ]
-   }
-  ],
+  "heat_shu": {
+   "min": 1500,
+   "max": 10000,
+   "source": "PepperScale"
+  },
+  "heat_display": "headline",
+  "heat_claims": null,
   "empty_state": null,
   "neutral": false
  },
@@ -11679,8 +11649,12 @@
   "editorial_scores": null,
   "editorial_scores_label": null,
   "editorial_scores_source": null,
-  "heat_shu": null,
-  "heat_display": "no_sourced_figure",
+  "heat_shu": {
+   "min": 15000,
+   "max": 30000,
+   "source": "PepperScale"
+  },
+  "heat_display": "headline",
   "heat_claims": null,
   "empty_state": "No sourced flavor notes yet",
   "neutral": false
@@ -11999,8 +11973,12 @@
   "editorial_scores": null,
   "editorial_scores_label": null,
   "editorial_scores_source": null,
-  "heat_shu": null,
-  "heat_display": "no_sourced_figure",
+  "heat_shu": {
+   "min": 100,
+   "max": 500,
+   "source": "PepperScale"
+  },
+  "heat_display": "headline",
   "heat_claims": null,
   "empty_state": null,
   "neutral": false
